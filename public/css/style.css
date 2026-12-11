@@ -2,3 +2,33 @@
 @media(max-width:760px){.shell{padding:20px 13px 35px}.auth-layout{grid-template-columns:1fr;gap:12px;margin:3vh auto}.hero{padding:12px 5px;text-align:center}.hero-rune{font-size:50px}.hero-copy{display:none}.auth-panel{padding:20px}.game-layout{grid-template-columns:1fr}.sidebar{position:static;padding:14px}.player-mini{padding-bottom:10px}.side-stats{display:none}.nav{display:flex;overflow-x:auto;margin:12px 0}.nav-btn{white-space:nowrap;padding:10px 12px}.nav-btn span{margin-left:4px}.sidebar>.quiet{width:auto;padding:7px 12px}.form-grid{grid-template-columns:1fr}.content-grid{grid-template-columns:1fr}.welcome h2{font-size:21px}.welcome{align-items:flex-start}.create-screen{padding:22px 17px}.feature-symbol{font-size:55px}}
 
 .portrait{display:block;width:100%;max-width:180px;margin:auto;height:auto}.avatar .portrait{width:100%;height:100%}.look-preview{padding:12px;background:#111321;border-radius:12px;margin:12px 0}.look-fields{margin-top:16px}.avatar{overflow:hidden}
+
+/* World visual update */
+body{background:#101525 url('/art/guild.svg') center/cover fixed no-repeat}
+body[data-scene=explore]{background-image:url('/art/field.svg')}
+body[data-scene=dungeon]{background-image:url('/art/dungeon.svg')}
+body[data-scene=status],body[data-scene=ranking]{background-image:url('/art/status.svg')}
+.card{background:linear-gradient(145deg,rgba(20,27,47,.94),rgba(25,28,49,.88));border-color:#81745b66;box-shadow:0 8px 28px #080b1880}
+.feature-banner{position:relative;isolation:isolate;overflow:hidden;min-height:280px;background:linear-gradient(90deg,#0b1227ed,#10172b50),url('/art/guild.svg') center/cover}
+body[data-scene=explore] .feature-banner{background-image:linear-gradient(90deg,#0b1227ed,#10172b20),url('/art/field.svg')}
+body[data-scene=dungeon] .feature-banner{background-image:linear-gradient(90deg,#0b1227ed,#10172b20),url('/art/dungeon.svg')}
+.feature-banner h3{font-size:clamp(22px,3vw,38px);text-shadow:0 2px 12px #000}
+.feature-banner>div:first-child{position:relative;z-index:2}
+.hero-portrait{width:clamp(100px,26vw,240px);align-self:flex-end;flex-shrink:0;filter:drop-shadow(0 0 18px #c0b1ff44)}
+.anime-portrait{max-width:260px;filter:drop-shadow(0 8px 12px #0008)}
+.avatar .portrait{width:100%;height:100%;object-fit:contain}
+.aura-ring{transform-origin:130px 155px;animation:orbit 24s linear infinite}
+.wing{transform-origin:130px 190px;animation:wing 4s ease-in-out infinite}
+@keyframes orbit{to{transform:rotate(360deg)}}@keyframes wing{50%{transform:scaleX(.93)}}
+.ambient{opacity:.3;background-image:radial-gradient(circle,#f5e1ac 0 1px,transparent 2px);background-size:93px 127px;animation:drift 18s linear infinite}
+@keyframes drift{to{background-position:93px -127px}}
+#viewContent>.card,#viewContent>.content-grid{animation:enter .35s ease-out}
+@keyframes enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.battle{background:linear-gradient(#11172b80,#11172bf5),url('/art/dungeon.svg') center/cover}
+.enemy-icon{animation:float 2.6s ease-in-out infinite;text-shadow:0 0 28px #e2a1ff}
+@keyframes float{50%{transform:translateY(-8px)}}
+.music-panel{position:fixed;bottom:12px;right:12px;z-index:30;display:flex;align-items:center;gap:8px;background:#111728ef;border:1px solid #9e8a62;border-radius:12px;padding:8px;color:#f4e4bd;font-size:12px;box-shadow:0 4px 20px #0007}
+.music-panel button{background:#30344a;color:#f4e4bd;border:1px solid #8d7958;border-radius:8px;padding:7px;cursor:pointer}
+.music-panel input{width:65px;accent-color:#d9b76e}body{padding-bottom:64px}
+@media(max-width:600px){.feature-banner{min-height:220px}.hero-portrait{width:100px}.music-panel{bottom:5px;right:5px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
