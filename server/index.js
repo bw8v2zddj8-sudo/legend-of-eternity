@@ -13,18 +13,13 @@ const hash=(p,s)=>crypto.scryptSync(p,s,64).toString('hex');
 function userFor(req,db){const token=cookies(req).sid;const sess=db.sessions.find(s=>s.token===token&&s.expires>Date.now());return sess?db.users.find(u=>u.id===sess.userId):null;}
 async function api(req,res,url){
  const method=req.method;
- if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'2.3'});
+ if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'3.0',revision:'2d-world'});
  const db=await read();
  if(method==='POST'&&req.headers.origin){try{if(new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'不正なリクエストです。'});}catch{return send(res,403,{error:'不正なリクエストです。'});}}
  if(method==='POST'&&url.pathname==='/api/register'){const b=await body(req);const username=String(b.username||'').trim();const password=String(b.password||'');if(!/^[\p{L}\p{N}_-]{3,16}$/u.test(username))return send(res,400,{error:'ユーザー名は3〜16文字（文字・数字・_・-）です。'});if(password.length<8||password.length>72)return send(res,400,{error:'パスワードは8〜72文字にしてください。'});if(db.users.some(u=>u.username.toLowerCase()===username.toLowerCase()))return send(res,409,{error:'そのユーザー名は既に使われています。'});const salt=crypto.randomBytes(16).toString('hex');const passwordHash=hash(password,salt);const token=crypto.randomBytes(32).toString('hex');const user=await update(d=>{if(d.users.some(x=>x.username.toLowerCase()===username.toLowerCase()))throw Object.assign(new Error('そのユーザー名は既に使われています。'),{status:409});const created={id:d.nextId++,username,passwordHash,salt,character:null,updatedAt:Date.now()};d.users.push(created);d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({token,userId:created.id,expires:Date.now()+30*86400000});return created;});return send(res,201,{user:G.publicUser(user)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
  if(method==='POST'&&url.pathname==='/api/login'){const ip=req.socket.remoteAddress||'unknown';const now=Date.now();let bucket=attempts.get(ip)||{count:0,reset:now+600000};if(now>bucket.reset)bucket={count:0,reset:now+600000};if(bucket.count>=10)return send(res,429,{error:'ログイン試行が多すぎます。10分ほど待ってください。'});const b=await body(req);let u=db.users.find(x=>x.username.toLowerCase()===String(b.username||'').trim().toLowerCase());if(!u||hash(String(b.password||''),u.salt)!==u.passwordHash){bucket.count++;attempts.set(ip,bucket);return send(res,401,{error:'ユーザー名またはパスワードが違います。'});}attempts.delete(ip);const token=crypto.randomBytes(32).toString('hex');u=await update(d=>{d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({token,userId:u.id,expires:Date.now()+30*86400000});return migrate(d.users.find(x=>x.id===u.id));});return send(res,200,{user:G.publicUser(u)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
  let u=userFor(req,db);
  const owner=isOwner(u);
- if(method==='GET'&&url.pathname==='/api/avatar-model'){
-   if(!owner||!u.character)return send(res,403,{error:'モデルを利用できません。'});
-   const data=await fs.readFile(path.join(__dirname,'models','hook.vrm'));
-   res.writeHead(200,{'Content-Type':'model/gltf-binary','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'});return res.end(data);
- }
  if(u&&u.character&&(!u.character.equipment||u.character.balanceVersion!==4||!u.character.aptitude||u.character.worldVersion!==20||(owner&&u.character.originVersion!==14))){
    u=await update(d=>{const x=d.users.find(x=>x.id===u.id);return migrate(x);});
  }
