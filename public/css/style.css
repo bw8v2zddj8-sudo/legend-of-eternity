@@ -32,3 +32,5 @@ body[data-scene=dungeon] .feature-banner{background-image:linear-gradient(90deg,
 .music-panel input{width:65px;accent-color:#d9b76e}body{padding-bottom:64px}
 @media(max-width:600px){.feature-banner{min-height:220px}.hero-portrait{width:100px}.music-panel{bottom:5px;right:5px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+
+.origin-art{width:100%;max-width:260px;object-fit:cover;border-radius:12px;animation:portraitBreath 5s ease-in-out infinite;box-shadow:0 0 24px #a78bfa55}@keyframes portraitBreath{50%{transform:translateY(-3px)}}
