@@ -1,5 +1,5 @@
 const http=require('node:http');const fs=require('node:fs/promises');const path=require('node:path');const crypto=require('node:crypto');
-const {read,update}=require('./store');const G=require('./game');const W=require('./world');
+const {read,update}=require('./store');const G=require('./game');const W=require('./world');const E=require('./equipment');
 const ROOT=path.join(__dirname,'..','public');const PORT=process.env.PORT||3000;const prod=process.env.NODE_ENV==='production';
 const MIME={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp'};
 const attempts=new Map();
@@ -13,14 +13,14 @@ const hash=(p,s)=>crypto.scryptSync(p,s,64).toString('hex');
 function userFor(req,db){const token=cookies(req).sid;const sess=db.sessions.find(s=>s.token===token&&s.expires>Date.now());return sess?db.users.find(u=>u.id===sess.userId):null;}
 async function api(req,res,url){
  const method=req.method;
- if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'2.0-r3'});
+ if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'2.1'});
  const db=await read();
  if(method==='POST'&&req.headers.origin){try{if(new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'不正なリクエストです。'});}catch{return send(res,403,{error:'不正なリクエストです。'});}}
  if(method==='POST'&&url.pathname==='/api/register'){const b=await body(req);const username=String(b.username||'').trim();const password=String(b.password||'');if(!/^[\p{L}\p{N}_-]{3,16}$/u.test(username))return send(res,400,{error:'ユーザー名は3〜16文字（文字・数字・_・-）です。'});if(password.length<8||password.length>72)return send(res,400,{error:'パスワードは8〜72文字にしてください。'});if(db.users.some(u=>u.username.toLowerCase()===username.toLowerCase()))return send(res,409,{error:'そのユーザー名は既に使われています。'});const salt=crypto.randomBytes(16).toString('hex');const passwordHash=hash(password,salt);const token=crypto.randomBytes(32).toString('hex');const user=await update(d=>{if(d.users.some(x=>x.username.toLowerCase()===username.toLowerCase()))throw Object.assign(new Error('そのユーザー名は既に使われています。'),{status:409});const created={id:d.nextId++,username,passwordHash,salt,character:null,updatedAt:Date.now()};d.users.push(created);d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({token,userId:created.id,expires:Date.now()+30*86400000});return created;});return send(res,201,{user:G.publicUser(user)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
  if(method==='POST'&&url.pathname==='/api/login'){const ip=req.socket.remoteAddress||'unknown';const now=Date.now();let bucket=attempts.get(ip)||{count:0,reset:now+600000};if(now>bucket.reset)bucket={count:0,reset:now+600000};if(bucket.count>=10)return send(res,429,{error:'ログイン試行が多すぎます。10分ほど待ってください。'});const b=await body(req);let u=db.users.find(x=>x.username.toLowerCase()===String(b.username||'').trim().toLowerCase());if(!u||hash(String(b.password||''),u.salt)!==u.passwordHash){bucket.count++;attempts.set(ip,bucket);return send(res,401,{error:'ユーザー名またはパスワードが違います。'});}attempts.delete(ip);const token=crypto.randomBytes(32).toString('hex');u=await update(d=>{d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({token,userId:u.id,expires:Date.now()+30*86400000});return migrate(d.users.find(x=>x.id===u.id));});return send(res,200,{user:G.publicUser(u)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
  let u=userFor(req,db);
  const owner=isOwner(u);
- if(u&&u.character&&(!u.character.aptitude||u.character.worldVersion!==20||(owner&&u.character.originVersion!==14))){
+ if(u&&u.character&&(!u.character.equipment||u.character.balanceVersion!==4||!u.character.aptitude||u.character.worldVersion!==20||(owner&&u.character.originVersion!==14))){
    u=await update(d=>{const x=d.users.find(x=>x.id===u.id);return migrate(x);});
  }
  if(method==='GET'&&url.pathname==='/api/ranking'){const list=db.users.filter(x=>x.character).sort((a,b)=>b.character.level-a.character.level||b.character.exp-a.character.exp).slice(0,20).map((x,i)=>({rank:i+1,name:x.character.name,job:x.character.job,level:x.character.level}));return send(res,200,{ranking:list});}
@@ -41,6 +41,7 @@ async function api(req,res,url){
  return send(res,200,{character:c});
  }
  if(method==='GET'&&url.pathname==='/api/state')return send(res,200,{character:u.character,username:u.username});
+ if(method==='POST'&&url.pathname==='/api/equipment'){const b=await body(req);const c=await update(d=>{const x=d.users.find(x=>x.id===u.id);if(!x.character)throw Object.assign(new Error('キャラクターがありません'),{status:400});return E.action(W.migrate(x.character),b.action,b.id);});return send(res,200,{character:c});}
  if(method==='POST'&&url.pathname==='/api/world'){const b=await body(req);const c=await update(d=>{const x=d.users.find(x=>x.id===u.id);if(!x.character)throw Object.assign(new Error('キャラクターがありません'),{status:400});return W.action(x.character,b.action);});return send(res,200,{character:c});}
  if(method==='POST'&&url.pathname==='/api/battle'){const b=await body(req);const result=await update(d=>{const x=d.users.find(x=>x.id===u.id);if(!x.character)throw Object.assign(new Error('キャラクターがありません'),{status:400});const c=x.character;const mode=['field','dungeon','raid'].includes(b.mode)?b.mode:'field';const floor=mode==='dungeon'?c.floor:mode==='raid'?Math.max(5,c.world.region):c.world.region;return W.battle(c,b.action,floor,mode);});return send(res,200,result);}
  if(method==='POST'&&url.pathname==='/api/upgrade'){const b=await body(req);const stat=Object.hasOwn(W.stats,b.stat)?b.stat:null;if(!stat)return send(res,400,{error:'能力値が不正です。'});if(!u.character||u.character.points<1)return send(res,400,{error:'能力ポイントがありません。'});await update(d=>{const x=d.users.find(x=>x.id===u.id);if(x.character.points<1)throw Object.assign(new Error("能力ポイントがありません"),{status:400});x.character[stat]+=x.character.talent.name==='万象創世'?783:100;x.character.points--;x.updatedAt=Date.now();});const fresh=(await read()).users.find(x=>x.id===u.id);return send(res,200,{character:fresh.character});}
