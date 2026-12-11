@@ -8,12 +8,20 @@ const TALENTS = [
   {name:'神話の継承者',rarity:'Mythic',weight:1,desc:'極めて稀な才能。'}
 ];
 function talentRoll() { let n=Math.floor(Math.random()*10000); for (const t of TALENTS) { if(n<t.weight) return {name:t.name,rarity:t.rarity,description:t.desc}; n-=t.weight; } return {name:TALENTS[0].name,rarity:'Common',description:TALENTS[0].desc}; }
+const looks={hair:['漆黒','銀','金','栗色','蒼'],style:['短髪','長髪','束ね髪'],eye:['紅','白','蒼','金','緑'],outfit:['旅人','騎士','魔導士'],aura:['なし','蒼','金','紫']};
+function appearance(input={}) {
+ return Object.fromEntries(Object.entries(looks).map(([k,v])=>[k,v.includes(input?.[k])?input[k]:v[0]]));
+}
+function awaken(c) {
+ if(c.talent?.name==='万象創世') return c;
+ return {...c,appearance:{hair:'漆黒',style:'短髪',eye:'紅',leftEye:'白',outfit:'騎士',aura:'紫'},form:0,talent:{name:'万象創世',rarity:'Origin',description:'世界の理を学び、未知の可能性を創造する。'},atk:c.atk+48,def:c.def+40,mag:c.mag+60,agi:c.agi+35,maxHp:c.maxHp+400,hp:c.hp+400,maxMp:c.maxMp+150,mp:c.mp+150};
+}
 function makeCharacter(input) {
   const name=String(input.name||'').trim();
   if(name.length<2 || name.length>12) throw Object.assign(new Error('名前は2〜12文字で入力してください。'),{status:400});
   if(!RACES.includes(input.race)||!CLASSES.includes(input.job)) throw Object.assign(new Error('種族または職業を選択してください。'),{status:400});
   const base={剣士:[12,8,5,8],魔導士:[5,6,14,8],守護騎士:[8,14,6,5],斥候:[8,6,7,14]}[input.job];
-  return {name,race:input.race,job:input.job,level:1,exp:0,hp:100,maxHp:100,mp:50,maxMp:50,atk:base[0],def:base[1],mag:base[2],agi:base[3],points:0,gold:100,weapon:'初心者の武器',armor:'旅人の服',potions:3,talent:talentRoll(),createdAt:Date.now(),floor:1,clearedFloor:0,battle:null};
+  return {appearance:appearance(input.appearance),name,race:input.race,job:input.job,level:1,exp:0,hp:100,maxHp:100,mp:50,maxMp:50,atk:base[0],def:base[1],mag:base[2],agi:base[3],points:0,gold:100,weapon:'初心者の武器',armor:'旅人の服',potions:3,talent:talentRoll(),createdAt:Date.now(),floor:1,clearedFloor:0,battle:null};
 }
 function publicUser(u) { return {id:u.id,username:u.username,character:u.character,updatedAt:u.updatedAt}; }
 function enemyFor(level, floor=1) { const names=['迷い森のスライム','灰牙ウルフ','古代遺跡の守衛','深淵の番人']; const idx=Math.min(3,Math.floor((floor-1)/3)); return {name:names[idx],hp:35+level*9+floor*7,maxHp:35+level*9+floor*7,atk:5+level*2+floor,def:2+Math.floor(level/2),exp:22+floor*8,gold:12+floor*4}; }
@@ -27,4 +35,4 @@ function applyBattle(character, action, floor=1, currentEnemy=null) {
   else { const damage=Math.max(1,enemy.atk-c.def); c.hp=Math.max(0,c.hp-damage);log.push(`${enemy.name}の反撃！ ${damage}ダメージ。`); if(c.hp===0){c.hp=Math.max(1,Math.floor(c.maxHp*.25));log.push('力尽きた……街へ戻され、所持金の一部を失った。');c.gold=Math.floor(c.gold*.9);} }
   return {character:c,enemy:{...enemy,hp:Math.max(0,enemy.hp)},victory,log};
 }
-module.exports={RACES,CLASSES,TALENTS,makeCharacter,publicUser,enemyFor,applyBattle};
+module.exports={appearance,awaken,RACES,CLASSES,TALENTS,makeCharacter,publicUser,enemyFor,applyBattle};
