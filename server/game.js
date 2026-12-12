@@ -1,14 +1,16 @@
 const RACES = ["人間", "エルフ", "ダークエルフ", "ハイエルフ", "ドワーフ", "獣人", "竜人", "魔人", "天翼族", "堕天族", "吸血鬼", "鬼人", "精霊族", "妖狐族", "スライム"];
 const CLASSES = ["剣士", "騎士", "戦士", "魔導士", "暗殺者", "弓使い", "槍使い", "格闘家", "僧侶", "召喚士", "魔物使い", "精霊術師", "死霊術師", "魔剣士", "竜騎士", "盗賊", "錬金術師", "結界術師", "呪術師", "賢者", "守護騎士", "斥候"];
 const TALENTS = [
-  {name:'平凡な才覚',rarity:'Common',weight:7500,desc:'努力で着実に成長する。'},
+  {name:'平凡な才覚',rarity:'Common',weight:7400,desc:'努力で着実に成長する。'},
   {name:'鋭敏な感覚',rarity:'Rare',weight:2000,desc:'回避と探索に優れる。'},
   {name:'魔力共鳴',rarity:'Epic',weight:450,desc:'魔法の扱いに長ける。'},
-  {name:'英雄の器',rarity:'Legendary',weight:49,desc:'困難を越えるほど力を増す。'},
-  {name:'神話の継承者',rarity:'Mythic',weight:1,desc:'極めて稀な才能。'}
+  {name:'英雄の器',rarity:'Legendary',weight:100,desc:'困難を越えるほど力を増す。'},
+  {name:'神話の継承者',rarity:'Mythic',weight:30,desc:'極めて稀な才能。'},
+  {name:'無限進化',rarity:'ORIGIN',weight:20,desc:'未知の可能性を秘める。'}
 ];
 function talentRoll() { let n=Math.floor(Math.random()*10000); for (const t of TALENTS) { if(n<t.weight) return {name:t.name,rarity:t.rarity,description:t.desc}; n-=t.weight; } return {name:TALENTS[0].name,rarity:'Common',description:TALENTS[0].desc}; }
-const looks={hair:['漆黒','銀','金','栗色','蒼'],style:['短髪','長髪','束ね髪'],leftEye:['同色','紅','白','蒼','金','緑'],eye:['紅','白','蒼','金','緑'],outfit:['旅人','騎士','魔導士'],aura:['なし','蒼','金','紫']};
+const looks={bodyColor:["蒼","緑","紅","紫"],wing:["標準","黒","白","金"],horn:["標準","黒","白"],tail:["標準","黒","白"],hair:['漆黒','銀','金','栗色','蒼'],style:['短髪','長髪','束ね髪'],leftEye:['同色','紅','白','蒼','金','緑'],eye:['紅','白','蒼','金','緑'],outfit:['旅人','騎士','魔導士'],aura:['なし','蒼','金','紫']};
+Object.assign(looks,{"skin": ["標準", "明るい", "褐色"], "ear": ["標準", "長耳", "短耳"], "beard": ["標準", "短い", "長い"], "fur": ["標準", "黒", "白", "栗色"], "scale": ["標準", "紅", "蒼", "黒"], "halo": ["標準", "金", "白", "なし"], "wingShape": ["標準", "羽根", "蝶型", "竜翼"], "fang": ["標準", "短い", "長い"], "core": ["標準", "紅", "白", "金"], "texture": ["標準", "透明", "結晶"], "shape": ["標準", "丸型", "しずく型"]});
 function appearance(input={}) {
  return Object.fromEntries(Object.entries(looks).map(([k,v])=>[k,v.includes(input?.[k])?input[k]:v[0]]));
 }
