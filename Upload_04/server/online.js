@@ -1,0 +1,14 @@
+const crypto=require('node:crypto');
+const bad=m=>{throw Object.assign(new Error(m),{status:400});};
+function init(d){return d.online??={groups:[],offers:[],boss:{hp:100000,maxHp:100000,round:1,hits:{}}};}
+function view(d,id){const s=init(d);return {players:d.users.filter(u=>u.character).slice(0,100).map(u=>({id:u.id,name:u.character.name,level:u.character.level})),groups:s.groups,offers:s.offers,boss:{hp:s.boss.hp,maxHp:s.boss.maxHp,round:s.boss.round},id};}
+function act(d,id,b,now=Date.now()){const u=d.users.find(x=>x.id===id),c=u?.character;if(!c||c.battle)bad('戦闘外で操作してください');const s=init(d),kind=b.kind;const group=s.groups.find(g=>g.kind===kind&&g.members.includes(id));const target=s.groups.find(g=>g.id===b.id);const uid=()=>crypto.randomUUID();
+if(b.action==='create'){if(!['party','guild','kingdom'].includes(kind)||group||s.groups.length>=500)bad('作成できません');const name=String(b.name||'').trim();if(!/^[\p{L}\p{N} _-]{2,20}$/u.test(name))bad('名前は2〜20文字');s.groups.push({id:uid(),kind,name,leader:id,members:[id],fund:0,level:1});}
+else if(b.action==='join'){if(!target||s.groups.some(g=>g.kind===target.kind&&g.members.includes(id))||target.members.length>=(target.kind==='party'?4:30))bad('参加できません');target.members.push(id);}
+else if(b.action==='leave'){if(!target?.members.includes(id))bad('未参加です');target.members=target.members.filter(x=>x!==id);if(!target.members.length)s.groups=s.groups.filter(g=>g!==target);else if(target.leader===id)target.leader=target.members[0];}
+else if(b.action==='donate'){if(!target?.members.includes(id)||target.kind==='party'||c.gold<100)bad('寄付できません');c.gold-=100;target.fund+=100;target.level=1+Math.floor(target.fund/1000);}
+else if(b.action==='boss'){const boss=s.boss;const last=boss.hits[id]||0;if(now-last<60000)bad('次の攻撃まで60秒');boss.hits[id]=now;const damage=Math.min(boss.hp,Math.max(1,Math.min(5000,Math.floor(c.atk/10))));boss.hp-=damage;c.gold+=Math.max(1,Math.floor(damage/20));if(!boss.hp){c.gold+=500;boss.hp=boss.maxHp;boss.round++;}}
+else if(b.action==='offer'){const item=c.equipment?.items.find(i=>i.id===b.item);const price=Number(b.price);if(!item||Object.values(c.equipment.worn||{}).includes(item.id)||!Number.isSafeInteger(price)||price<1||price>1000000||s.offers.length>=500)bad('出品できません');c.equipment.items=c.equipment.items.filter(i=>i!==item);s.offers.push({id:uid(),seller:id,item,price});}
+else if(['buy','cancel'].includes(b.action)){const o=s.offers.find(x=>x.id===b.id);if(!o||!c.equipment||c.equipment.items.length>=300)bad('操作できません');if(b.action==='cancel'){if(o.seller!==id)bad('出品者のみ取消可能');}else{const seller=d.users.find(x=>x.id===o.seller)?.character;if(!seller||o.seller===id||c.gold<o.price)bad('購入できません');c.gold-=o.price;seller.gold+=o.price;}c.equipment.items.push(o.item);s.offers=s.offers.filter(x=>x!==o);}
+else bad('操作が不正です');return {character:c,online:view(d,id)};}
+module.exports={view,act};
