@@ -1,0 +1,1 @@
+Part21: deterministic connected room graph, authenticated current-floor summary API. Existing dungeon unchanged. Movement, fog, saved exploration, rewards, boss battle and removing old 30-floor cap remain. Server index copied from original repository root; deployment compatibility not tested.

@@ -1,0 +1,7 @@
+id,priority,status,requirement
+G4-01,P0,untested,隔離PGでCOMMIT前後の強制停止と再起動後再送を検証
+G4-02,P0,untested,別DBへのdump復元と復元後確定記録照合
+G4-03,P1,decision,幻獣変更と戦闘予約中の変更方針を決定し競合試験
+G4-04,P1,untested,旧UIの426とキャッシュ更新を実ブラウザで確認
+G4-05,P0,untested,JSON電源断耐久性とfsync方針
+G4-06,P1,untested,戦闘と覚醒装備市場報酬のHTTP並行試験
