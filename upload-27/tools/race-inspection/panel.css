@@ -1,0 +1,14 @@
+#raceAudit{background:#131d30;color:#f5ebdb;padding:12px;border:1px solid #796446;border-radius:14px;margin:auto auto 18px;max-width:760px;min-width:0;font:15px/1.6 system-ui}
+#raceAudit .plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:12px}
+#raceAudit figure{position:relative;aspect-ratio:1;background:#202f46;margin:0;overflow:hidden}
+#raceAudit.bright figure{background:#ece5db}
+#raceAudit figure:after{content:"";position:absolute;inset:84% 0 auto;border-top:1px dashed #d1a751}
+#raceAudit img{position:absolute;max-width:none;max-height:none}
+#raceAudit figcaption{position:absolute;bottom:0;width:100%;text-align:center;background:#0b1326dd;font-size:clamp(10px,2.8vw,14px)}
+#raceAudit select,#raceAudit button{width:auto;max-width:100%;display:inline-block;background:#223655;color:white;border:1px solid #ad915f;min-height:44px;border-radius:6px;padding:5px;font-size:16px}
+@media(max-width:370px){#raceAudit .plates{grid-template-columns:100%}}
+#raceAudit .jobRect{position:absolute;overflow:hidden}#raceAudit figure:before{content:"";position:absolute;inset:0 50% 0 auto;border-left:1px dashed #dacba988;z-index:1;pointer-events:none}#raceAudit input[type=range]{width:110px;vertical-align:middle}#raceAudit output{display:block}#raceAudit img{object-fit:fill}#raceAudit figcaption{line-height:1.3}
+#jointReview{display:flex;gap:6px;flex-wrap:wrap;align-items:center;padding:6px;grid-column:1/-1;min-width:0}
+#jointReview :is(select,button){width:auto;min-height:44px;max-width:100%}
+#jointReview output{flex-basis:100%}
+.figure-stack.showJoint:after{content:'';position:absolute;left:var(--jx);top:var(--jy);width:9px;height:9px;transform:translate(-50%,-50%);border:2px solid cyan;border-radius:50%;box-shadow:0 0 0 1px #101b25;pointer-events:none}
