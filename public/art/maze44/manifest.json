@@ -1,0 +1,12 @@
+{
+  "entrance": "/art/maze44/entrance.webp",
+  "encounter": "/art/maze44/encounter.webp",
+  "treasure": "/art/maze44/treasure.webp",
+  "altar": "/art/maze44/altar.webp",
+  "hidden": "/art/maze44/hidden.webp",
+  "corridor": "/art/maze44/corridor.webp",
+  "boss": "/art/maze44/encounter.webp",
+  "trap": "/art/maze44/encounter.webp",
+  "puzzle": "/art/maze44/encounter.webp",
+  "stairs": "/art/maze44/encounter.webp"
+}
