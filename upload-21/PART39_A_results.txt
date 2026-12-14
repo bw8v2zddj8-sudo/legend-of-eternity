@@ -1,0 +1,3 @@
+10 unique paths and forms passed
+450 unique paths, portrait and form selection checks passed
+450 decoded images, unique SHA256, transparent pixels present

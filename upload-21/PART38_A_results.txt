@@ -1,0 +1,5 @@
+50 decoded existing images; 50 unique hashes
+node PART38_A_test.js: 10 unique paths and forms passed
+node PART37_F_test.js: 360 unique paths, portrait and form selection checks passed
+python PART37_F_image_test.py: 360 decoded images, unique SHA256, transparent pixels present
+node --check public/js/eternity40.js: PASS

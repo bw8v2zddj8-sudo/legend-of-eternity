@@ -1,0 +1,3 @@
+540 unique paths, portrait and form selection checks passed
+syntax PASS
+540 decoded unique images with transparent pixels

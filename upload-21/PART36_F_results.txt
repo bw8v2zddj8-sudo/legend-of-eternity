@@ -1,0 +1,3 @@
+270 unique paths, portrait and form selection checks passed
+270 decoded; 270 unique SHA256 hashes
+JS syntax checked

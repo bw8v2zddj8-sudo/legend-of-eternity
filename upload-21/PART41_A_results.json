@@ -1,0 +1,14 @@
+{
+  "existing_images": 100,
+  "unique_sha256": 100,
+  "images_with_zero_alpha": 100,
+  "legacy_body_colors": [
+    "蒼",
+    "緑",
+    "紅",
+    "紫"
+  ],
+  "legacy_eye_indices": 5,
+  "new_target": 45,
+  "new_assets_integrated": 0
+}

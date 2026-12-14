@@ -1,0 +1,4 @@
+630 unique paths, portrait and form selection checks passed
+630 decoded, 630 unique file hashes, 630 with transparency
+JS syntax PASS
+Browser not tested

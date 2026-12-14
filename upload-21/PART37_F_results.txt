@@ -1,0 +1,4 @@
+360 unique paths, portrait and form selection checks passed
+360 decoded images, unique SHA256, transparent pixels present
+JS syntax: PASS
+Server startup: FAIL (missing ./online)
