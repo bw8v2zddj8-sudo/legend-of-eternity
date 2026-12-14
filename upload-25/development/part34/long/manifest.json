@@ -1,0 +1,21 @@
+{
+  "status": "candidate",
+  "files": [
+    "development/part34/long/black-red.webp",
+    "development/part34/long/black-white.webp",
+    "development/part34/long/black-blue.webp",
+    "development/part34/long/black-gold.webp",
+    "development/part34/long/black-green.webp",
+    "development/part34/long/silver-red.webp",
+    "development/part34/long/silver-white.webp",
+    "development/part34/long/silver-blue.webp",
+    "development/part34/long/silver-gold.webp",
+    "development/part34/long/silver-green.webp",
+    "development/part34/long/gold-red.webp",
+    "development/part34/long/gold-white.webp",
+    "development/part34/long/gold-blue.webp",
+    "development/part34/long/gold-gold.webp",
+    "development/part34/long/gold-green.webp"
+  ],
+  "method": "approximate manually outlined color masks"
+}

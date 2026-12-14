@@ -1,0 +1,28 @@
+const test=require('node:test'),a=require('node:assert/strict');
+const W=require('../server/world'),{run}=require('../server/battle-operations');
+const uuid=require('node:crypto').randomUUID;
+const make=id=>({id,username:'trial'+id,character:W.create({name:'模擬',job:'剣士',race:'人間'},{id,username:'trial'+id})});
+test('E3 one slot, unique target, normalized retries, replay after finish',t=>{
+ t.mock.method(Math,'random',()=>0.7);
+ const db={},u=make(10),v=make(11);
+ const start={operationId:uuid(),revision:0,target:{mode:'field',floor:1}};
+ const opened=run(db,u,start,true);
+ const turn={operationId:uuid(),revision:1,...opened.operation.active,action:'guard'};
+ const first=run(db,u,turn,false);
+ a.equal(first.operation.active.turn,2);
+ a.throws(()=>run(db,u,{...turn,operationId:uuid()},false),{status:409});
+ a.throws(()=>run(db,u,{...turn,action:'attack'},false),{status:409});
+ a.throws(()=>run(db,v,turn,false),{status:409});
+ a.throws(()=>run(db,u,{action:'attack'},false),{status:426});
+ a.throws(()=>run(db,u,{...turn,operationId:uuid(),revision:2,turn:2,target:{mode:'field',floor:2}},false),{status:409});
+ u.character.atk=1e8;
+ const second={operationId:uuid(),revision:2,...first.operation.active,action:'attack'};
+ const res=run(db,u,second,false);
+ a.equal(res.victory,true);
+ const before=structuredClone(u);
+ a.deepEqual(run(db,u,{...turn,target:{floor:1,mode:'field'}},false).operation,first.operation);
+ a.deepEqual(run(db,u,second,false),JSON.parse(JSON.stringify(res)));
+ a.deepEqual(u,before);
+ const fresh=run(db,u,{...start,operationId:uuid(),revision:3},true);
+ a.notEqual(fresh.operation.active.battleId,turn.battleId);
+});

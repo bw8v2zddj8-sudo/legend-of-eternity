@@ -1,0 +1,155 @@
+{
+  "status": "existing assets verified, visual quality pending",
+  "variants": [
+    {
+      "hair": 0,
+      "eye": 0,
+      "path": "public/art/human44/0-0-0-0.webp",
+      "sha256": "e55c6c134d40af06ae737871006517bd3a957925bd9ed8712b059b05c8af4776",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 0,
+      "eye": 1,
+      "path": "public/art/human44/0-1-1-0.webp",
+      "sha256": "c3dd9ab4eee2b5fa7e38ca22ea912fa394dc2d1aaeda8697a6276c2937453e60",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 0,
+      "eye": 2,
+      "path": "public/art/human44/0-2-2-0.webp",
+      "sha256": "2393f3b94338bd937d88866b13352cb0a571a489c3b5f12042777ffa87bac85f",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 0,
+      "eye": 3,
+      "path": "public/art/human44/0-3-3-0.webp",
+      "sha256": "782ea2fdaa7fa829c9dc324ba5ab233ecd488781c8b9d53ec78dacdf4307dafe",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 0,
+      "eye": 4,
+      "path": "public/art/human44/0-4-4-0.webp",
+      "sha256": "20bb7a4d5a7b62fa06027f6d234a5d4f4493405debb5a1f65867153de46f544e",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 1,
+      "eye": 0,
+      "path": "public/art/human44/1-0-0-0.webp",
+      "sha256": "996164cc8713f8e2279d7b2bf50ae2f2850e03b0672ef2845bbc12a4f38924cd",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 1,
+      "eye": 1,
+      "path": "public/art/human44/1-1-1-0.webp",
+      "sha256": "d874da462c603a59120784df489b7488def6ba80881c5ba62f0295cea2845761",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 1,
+      "eye": 2,
+      "path": "public/art/human44/1-2-2-0.webp",
+      "sha256": "1d9b676c47b018a304c79b13efaae90aea7ba91f08f37db89cedea3e066d6992",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 1,
+      "eye": 3,
+      "path": "public/art/human44/1-3-3-0.webp",
+      "sha256": "254859935f677e3ec1f14115323229f7d1ad4f5c5d1b2209719a2617a1c8b7bd",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 1,
+      "eye": 4,
+      "path": "public/art/human44/1-4-4-0.webp",
+      "sha256": "b1f1e562c3f84451aaa99ca2f5cbf01b7a1c00021717859169e341a4fc044ca0",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 2,
+      "eye": 0,
+      "path": "public/art/human44/2-0-0-0.webp",
+      "sha256": "b15ba326d927328e1a4330e6519e442c450327c80866873a6ea31085e98a118f",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 2,
+      "eye": 1,
+      "path": "public/art/human44/2-1-1-0.webp",
+      "sha256": "34fb7ef81594a3140bcff36e2acce9c5b961c0a250b364f68d31c0df21dae5ac",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 2,
+      "eye": 2,
+      "path": "public/art/human44/2-2-2-0.webp",
+      "sha256": "383791dbcd700cc161dcc46495bc045b161c89309e8a07565bec499dde52f311",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 2,
+      "eye": 3,
+      "path": "public/art/human44/2-3-3-0.webp",
+      "sha256": "79f41dfef2324b83e3e1a03935aecf31cf2c492c4897e7369b92f5f0f512aa00",
+      "size": [
+        212,
+        287
+      ]
+    },
+    {
+      "hair": 2,
+      "eye": 4,
+      "path": "public/art/human44/2-4-4-0.webp",
+      "sha256": "e82f2bb7b2b32c8dca484538d20abeb11b599d6d4ffb4cb3e09e7c9ff04791ef",
+      "size": [
+        212,
+        287
+      ]
+    }
+  ]
+}

@@ -1,0 +1,921 @@
+
+> legend-of-eternity-web@1.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: E3 one slot, unique target, normalized retries, replay after finish
+ok 1 - E3 one slot, unique target, normalized retries, replay after finish
+  ---
+  duration_ms: 23.831381
+  type: 'test'
+  ...
+# save-hold 2 identity
+# save-hold 1 identity
+# save-hold 2 identity
+# save-hold 1 identity
+# Subtest: E1 version matrix, unknown fields, explicit normalization
+ok 2 - E1 version matrix, unknown fields, explicit normalization
+  ---
+  duration_ms: 12.449335
+  type: 'test'
+  ...
+# Subtest: E2 owner ID and name required, reject both inconsistent directions
+ok 3 - E2 owner ID and name required, reject both inconsistent directions
+  ---
+  duration_ms: 5.636575
+  type: 'test'
+  ...
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# Subtest: 15 races × 22 jobs, independent paths and cosmetics
+ok 4 - 15 races × 22 jobs, independent paths and cosmetics
+  ---
+  duration_ms: 97.549982
+  type: 'test'
+  ...
+# Subtest: body geometry invariant under side padding, 14 sockets and occlusion
+ok 5 - body geometry invariant under side padding, 14 sockets and occlusion
+  ---
+  duration_ms: 2.866527
+  type: 'test'
+  ...
+# Subtest: authored motion requires joints and changing frames
+ok 6 - authored motion requires joints and changing frames
+  ---
+  duration_ms: 0.589103
+  type: 'test'
+  ...
+# Subtest: review bytes never published by default, release pin and byte integrity
+ok 7 - review bytes never published by default, release pin and byte integrity
+  ---
+  duration_ms: 26.753119
+  type: 'test'
+  ...
+# Subtest: shared boss repeat guard and trade respects existing capacity
+ok 8 - shared boss repeat guard and trade respects existing capacity
+  ---
+  duration_ms: 12.067988
+  type: 'test'
+  ...
+# Subtest: offline recovery holds invalid memberships, expires sessions and isolates verifier
+ok 9 - offline recovery holds invalid memberships, expires sessions and isolates verifier
+  ---
+  duration_ms: 7.427927
+  type: 'test'
+  ...
+# Subtest: offline equipment and PvP comparisons never modify characters
+ok 10 - offline equipment and PvP comparisons never modify characters
+  ---
+  duration_ms: 1.524299
+  type: 'test'
+  ...
+# Subtest: character creation validates and initializes stats
+ok 11 - character creation validates and initializes stats
+  ---
+  duration_ms: 5.093417
+  type: 'test'
+  ...
+# Subtest: invalid character data is rejected
+ok 12 - invalid character data is rejected
+  ---
+  duration_ms: 0.348918
+  type: 'test'
+  ...
+# Subtest: battle attack awards rewards on victory
+ok 13 - battle attack awards rewards on victory
+  ---
+  duration_ms: 1.118954
+  type: 'test'
+  ...
+# Subtest: potion consumes one and heals
+ok 14 - potion consumes one and heals
+  ---
+  duration_ms: 0.255564
+  type: 'test'
+  ...
+# Subtest: battle can continue against the same damaged enemy
+ok 15 - battle can continue against the same damaged enemy
+  ---
+  duration_ms: 2.171284
+  type: 'test'
+  ...
+# Subtest: migration preserves progress and is idempotent
+ok 16 - migration preserves progress and is idempotent
+  ---
+  duration_ms: 0.534429
+  type: 'test'
+  ...
+# Subtest: appearance is allowlisted
+ok 17 - appearance is allowlisted
+  ---
+  duration_ms: 0.439904
+  type: 'test'
+  ...
+# Subtest: diagnostic only
+ok 18 - diagnostic only
+  ---
+  duration_ms: 3.126031
+  type: 'test'
+  ...
+# Subtest: isolated offline plan requires evidence, independent approval and exact backup
+ok 19 - isolated offline plan requires evidence, independent approval and exact backup
+  ---
+  duration_ms: 23.742219
+  type: 'test'
+  ...
+# Subtest: signed replay, target, user, key rotation, expiry, generation, clock
+ok 20 - signed replay, target, user, key rotation, expiry, generation, clock
+  ---
+  duration_ms: 6.695937
+  type: 'test'
+  ...
+# Subtest: issuance limit and byte cap, no early deletion
+ok 21 - issuance limit and byte cap, no early deletion
+  ---
+  duration_ms: 516.973502
+  type: 'test'
+  ...
+# Subtest: 1000 live receipts block, expire under lock, legacy retained
+ok 22 - 1000 live receipts block, expire under lock, legacy retained
+  ---
+  duration_ms: 1.666634
+  type: 'test'
+  ...
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/94f14049c18f627a991aeba070d966418091db7fdcdb94f05983ee54465f6e47.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# Subtest: issued gear +10 evolve preserves bonuses and consumes once
+ok 23 - issued gear +10 evolve preserves bonuses and consumes once
+  ---
+  duration_ms: 28.360117
+  type: 'test'
+  ...
+# Subtest: issued gear +10 fuse preserves bonuses and consumes once
+ok 24 - issued gear +10 fuse preserves bonuses and consumes once
+  ---
+  duration_ms: 14.417689
+  type: 'test'
+  ...
+# Subtest: legacy, worn, foreign, drift, stale, shortage and battle hold
+ok 25 - legacy, worn, foreign, drift, stale, shortage and battle hold
+  ---
+  duration_ms: 1.941389
+  type: 'test'
+  ...
+# Subtest: only invited user may accept, only one order, no leaked order, no free rating
+ok 26 - only invited user may accept, only one order, no leaked order, no free rating
+  ---
+  duration_ms: 4.402201
+  type: 'test'
+  ...
+# Subtest: ranked ties after five games, replay does not award twice
+ok 27 - ranked ties after five games, replay does not award twice
+  ---
+  duration_ms: 3.960462
+  type: 'test'
+  ...
+# Subtest: review CLI uses scratch fixtures, unchanged source and atomic rejection
+ok 28 - review CLI uses scratch fixtures, unchanged source and atomic rejection
+  ---
+  duration_ms: 89.968993
+  type: 'test'
+  ...
+# Subtest: expired invite releases both players without rating change
+ok 29 - expired invite releases both players without rating change
+  ---
+  duration_ms: 1.399329
+  type: 'test'
+  ...
+# Subtest: mutual stop survives reload, rejects stale consent and self consent
+ok 30 - mutual stop survives reload, rejects stale consent and self consent
+  ---
+  duration_ms: 2.727582
+  type: 'test'
+  ...
+# Subtest: reviewed legacy recovery requires matching independent backup, atomic and preserves character
+ok 31 - reviewed legacy recovery requires matching independent backup, atomic and preserves character
+  ---
+  duration_ms: 4.836719
+  type: 'test'
+  ...
+# Subtest: RC1 forge inventory tolerates sparse legacy entries and blocks trade locks
+ok 32 - RC1 forge inventory tolerates sparse legacy entries and blocks trade locks
+  ---
+  duration_ms: 2.635549
+  type: 'test'
+  ...
+# Subtest: RC1 duel rejects self invitation even with detached user object
+ok 33 - RC1 duel rejects self invitation even with detached user object
+  ---
+  duration_ms: 1.40779
+  type: 'test'
+  ...
+# Subtest: all minima and missing frames
+ok 34 - all minima and missing frames
+  ---
+  duration_ms: 27.355098
+  type: 'test'
+  ...
+# Subtest: distinct images and walk reuse
+ok 35 - distinct images and walk reuse
+  ---
+  duration_ms: 3.214143
+  type: 'test'
+  ...
+# Subtest: idle alone accepted, not a motion
+ok 36 - idle alone accepted, not a motion
+  ---
+  duration_ms: 3.803196
+  type: 'test'
+  ...
+# Subtest: reject degenerate articulated segment and invalid time
+ok 37 - reject degenerate articulated segment and invalid time
+  ---
+  duration_ms: 0.758465
+  type: 'test'
+  ...
+# Subtest: joint jumps and segment change at cycle edge, no automatic edits
+ok 38 - joint jumps and segment change at cycle edge, no automatic edits
+  ---
+  duration_ms: 6.60402
+  type: 'test'
+  ...
+# Subtest: slime core and root use independent skeleton
+ok 39 - slime core and root use independent skeleton
+  ---
+  duration_ms: 0.948485
+  type: 'test'
+  ...
+# Subtest: 3/6/9 fox tails by form, missing count, false declared count
+ok 40 - 3/6/9 fox tails by form, missing count, false declared count
+  ---
+  duration_ms: 16.24676
+  type: 'test'
+  ...
+# Subtest: wing/tail attachment discontinuity including wrap, duplicate and missing parent
+ok 41 - wing/tail attachment discontinuity including wrap, duplicate and missing parent
+  ---
+  duration_ms: 8.959347
+  type: 'test'
+  ...
+# Subtest: 14 slots, equipment front/back and coverage
+ok 42 - 14 slots, equipment front/back and coverage
+  ---
+  duration_ms: 62.645434
+  type: 'test'
+  ...
+# Subtest: missing accessory frame and unverified clothing block review
+ok 43 - missing accessory frame and unverified clothing block review
+  ---
+  duration_ms: 3.659631
+  type: 'test'
+  ...
+# Subtest: stale body or renderer and missing inventory invalidate notes
+ok 44 - stale body or renderer and missing inventory invalidate notes
+  ---
+  duration_ms: 6.04954
+  type: 'test'
+  ...
+# Subtest: run rejects even partial reuse of walking artwork
+ok 45 - run rejects even partial reuse of walking artwork
+  ---
+  duration_ms: 0.501369
+  type: 'test'
+  ...
+# Subtest: 15 races x 22 jobs: sequential gated awakening, no retroactive wins, reversible display
+ok 46 - 15 races x 22 jobs: sequential gated awakening, no retroactive wins, reversible display
+  ---
+  duration_ms: 150.985514
+  type: 'test'
+  ...
+# Subtest: independent branch progression and unchanged character identifiers
+ok 47 - independent branch progression and unchanged character identifiers
+  ---
+  duration_ms: 3.440187
+  type: 'test'
+  ...
+# Subtest: no locked levels, invalid actions or duplicate layers
+ok 48 - no locked levels, invalid actions or duplicate layers
+  ---
+  duration_ms: 0.869915
+  type: 'test'
+  ...
+# Subtest: 1,000 floors: connected grid, exits, events and boss tiers
+ok 49 - 1,000 floors: connected grid, exits, events and boss tiers
+  ---
+  duration_ms: 596.333911
+  type: 'test'
+  ...
+# Subtest: walk 100 floors using visible links, survey, fight, events, exit and reload
+ok 50 - walk 100 floors using visible links, survey, fight, events, exit and reload
+  ---
+  duration_ms: 3642.381922
+  type: 'test'
+  ...
+# Subtest: legacy hidden visit and old partial map survive
+ok 51 - legacy hidden visit and old partial map survive
+  ---
+  duration_ms: 0.78692
+  type: 'test'
+  ...
+# Subtest: boss stats apply once, warning on turn two, enrage only once at half HP
+ok 52 - boss stats apply once, warning on turn two, enrage only once at half HP
+  ---
+  duration_ms: 1.056786
+  type: 'test'
+  ...
+# Subtest: real guardian battle 10 defeat, retry, rank and single award
+ok 53 - real guardian battle 10 defeat, retry, rank and single award
+  ---
+  duration_ms: 47.552701
+  type: 'test'
+  ...
+# Subtest: real guardian battle 50 defeat, retry, rank and single award
+ok 54 - real guardian battle 50 defeat, retry, rank and single award
+  ---
+  duration_ms: 11.777132
+  type: 'test'
+  ...
+# Subtest: real guardian battle 100 defeat, retry, rank and single award
+ok 55 - real guardian battle 100 defeat, retry, rank and single award
+  ---
+  duration_ms: 14.984347
+  type: 'test'
+  ...
+# Subtest: guardian half HP second phase and every third counter, resume
+ok 56 - guardian half HP second phase and every third counter, resume
+  ---
+  duration_ms: 9.493896
+  type: 'test'
+  ...
+# Subtest: hidden bag full, no duplicate reward or replacement
+ok 57 - hidden bag full, no duplicate reward or replacement
+  ---
+  duration_ms: 6.574676
+  type: 'test'
+  ...
+# Subtest: growth and switch, evolve and fuse once, parents preserved
+ok 58 - growth and switch, evolve and fuse once, parents preserved
+  ---
+  duration_ms: 2.835701
+  type: 'test'
+  ...
+# Subtest: uncertain legacy pet records never produce NaN or spend materials
+ok 59 - uncertain legacy pet records never produce NaN or spend materials
+  ---
+  duration_ms: 1.945729
+  type: 'test'
+  ...
+# {"note":"review/notes/03eb90935a322dbe8eb7c10300b35e705f507ed5dbfcc6b384f061e0d014ada1.json","issues":[{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"visual-review-pending","motion":"idle","frame":0,"detail":"visualReview"},{"code":"visual-review-pending","motion":"idle","frame":0,"detail":"occlusion"},{"code":"visual-review-pending","motion":"idle","frame":0,"detail":"lighting"},{"code":"visual-review-pending","motion":"idle","frame":0,"detail":"clothing"}]}
+# Subtest: mixed review cannot replace approved identity or approved image source
+ok 60 - mixed review cannot replace approved identity or approved image source
+  ---
+  duration_ms: 11.461039
+  type: 'test'
+  ...
+# Subtest: body remains and approved overlay is behind
+ok 61 - body remains and approved overlay is behind
+  ---
+  duration_ms: 1.586358
+  type: 'test'
+  ...
+# Subtest: unapproved, wrong stage and wrong identity excluded
+ok 62 - unapproved, wrong stage and wrong identity excluded
+  ---
+  duration_ms: 0.475141
+  type: 'test'
+  ...
+# Subtest: hair change cannot reuse identity-specific overlay
+ok 63 - hair change cannot reuse identity-specific overlay
+  ---
+  duration_ms: 0.338039
+  type: 'test'
+  ...
+# Subtest: legacy compose unchanged
+ok 64 - legacy compose unchanged
+  ---
+  duration_ms: 0.358233
+  type: 'test'
+  ...
+# Subtest: validation rejects unapproved overlay
+ok 65 - validation rejects unapproved overlay
+  ---
+  duration_ms: 1.227374
+  type: 'test'
+  ...
+# Subtest: all fourteen equipment slots compose with independent effects in motion frames
+ok 66 - all fourteen equipment slots compose with independent effects in motion frames
+  ---
+  duration_ms: 0.889027
+  type: 'test'
+  ...
+# Subtest: validation rejects wrong stage and duplicate effects
+ok 67 - validation rejects wrong stage and duplicate effects
+  ---
+  duration_ms: 0.247866
+  type: 'test'
+  ...
+# Subtest: independent wing and tail follow actual frame anchors
+ok 68 - independent wing and tail follow actual frame anchors
+  ---
+  duration_ms: 2.204294
+  type: 'test'
+  ...
+# Subtest: unknown anatomy and unapproved layers fail closed
+ok 69 - unknown anatomy and unapproved layers fail closed
+  ---
+  duration_ms: 0.400219
+  type: 'test'
+  ...
+# Subtest: embedded features and duplicate independent features excluded
+ok 70 - embedded features and duplicate independent features excluded
+  ---
+  duration_ms: 0.555668
+  type: 'test'
+  ...
+# Subtest: render layers convert attachment coordinates and reset ordinary styles
+ok 71 - render layers convert attachment coordinates and reset ordinary styles
+  ---
+  duration_ms: 0.393154
+  type: 'test'
+  ...
+# Subtest: render layers omit independent images without anchors
+ok 72 - render layers omit independent images without anchors
+  ---
+  duration_ms: 0.1208
+  type: 'test'
+  ...
+# Subtest: all scene and effect audio files exist with MP3 headers
+ok 73 - all scene and effect audio files exist with MP3 headers
+  ---
+  duration_ms: 2.162995
+  type: 'test'
+  ...
+# Subtest: actual progression and branch titles remain distinct from capped visual stages
+ok 74 - actual progression and branch titles remain distinct from capped visual stages
+  ---
+  duration_ms: 2.161041
+  type: 'test'
+  ...
+# Subtest: legacy characters without branch titles retain generic names and zero stages ignore stale titles
+ok 75 - legacy characters without branch titles retain generic names and zero stages ignore stale titles
+  ---
+  duration_ms: 0.782662
+  type: 'test'
+  ...
+# Subtest: candidate sheet validates all five possible branches without assigning a color
+ok 76 - candidate sheet validates all five possible branches without assigning a color
+  ---
+  duration_ms: 5.980423
+  type: 'test'
+  ...
+# Subtest: candidate sheet rejects wrong identity, missing branch and duplicate cell
+ok 77 - candidate sheet rejects wrong identity, missing branch and duplicate cell
+  ---
+  duration_ms: 5.397621
+  type: 'test'
+  ...
+# Subtest: A0-A4 exact selectors, independent race/job stages and branch isolation
+ok 78 - A0-A4 exact selectors, independent race/job stages and branch isolation
+  ---
+  duration_ms: 10.579424
+  type: 'test'
+  ...
+# Subtest: candidate cannot leak into normal mode or other looks, stages or jobs
+ok 79 - candidate cannot leak into normal mode or other looks, stages or jobs
+  ---
+  duration_ms: 4.568673
+  type: 'test'
+  ...
+# Subtest: detail preview opt-in only, all races and stages, cosmetic exclusions
+ok 80 - detail preview opt-in only, all races and stages, cosmetic exclusions
+  ---
+  duration_ms: 13.499058
+  type: 'test'
+  ...
+# Subtest: expanded envelope preserves body position and scale
+ok 81 - expanded envelope preserves body position and scale
+  ---
+  duration_ms: 1.021845
+  type: 'test'
+  ...
+# Subtest: envelope includes approved overlay across poses
+ok 82 - envelope includes approved overlay across poses
+  ---
+  duration_ms: 2.272921
+  type: 'test'
+  ...
+# Subtest: equipment swap, bonus and serialized restoration
+ok 83 - equipment swap, bonus and serialized restoration
+  ---
+  duration_ms: 4.591616
+  type: 'test'
+  ...
+# Subtest: reject equipped sale, battle actions, unknown id and repeat sale without mutation
+ok 84 - reject equipped sale, battle actions, unknown id and repeat sale without mutation
+  ---
+  duration_ms: 2.997401
+  type: 'test'
+  ...
+# Subtest: locked equipment and duplicate IDs cannot be sold; no state changes
+ok 85 - locked equipment and duplicate IDs cannot be sold; no state changes
+  ---
+  duration_ms: 0.664442
+  type: 'test'
+  ...
+# Subtest: equipment lock is persistent, idempotent and blocks sale until unlocked
+ok 86 - equipment lock is persistent, idempotent and blocks sale until unlocked
+  ---
+  duration_ms: 0.958311
+  type: 'test'
+  ...
+# Subtest: isolated processing consumes cost and fusion material only on returned copy
+ok 87 - isolated processing consumes cost and fusion material only on returned copy
+  ---
+  duration_ms: 4.436567
+  type: 'test'
+  ...
+# Subtest: repeated upgrade uses immutable anchor, not compounded bonus
+ok 88 - repeated upgrade uses immutable anchor, not compounded bonus
+  ---
+  duration_ms: 0.444382
+  type: 'test'
+  ...
+# Subtest: missing policy, insufficient funds and locked material reject without mutation
+ok 89 - missing policy, insufficient funds and locked material reject without mutation
+  ---
+  duration_ms: 1.333764
+  type: 'test'
+  ...
+# Subtest: stale issuance anchor and tampered bonus reject without spending
+ok 90 - stale issuance anchor and tampered bonus reject without spending
+  ---
+  duration_ms: 0.535624
+  type: 'test'
+  ...
+# Subtest: evolution after upgrade uses verified original anchor
+ok 91 - evolution after upgrade uses verified original anchor
+  ---
+  duration_ms: 0.486524
+  type: 'test'
+  ...
+# Subtest: new equipment retains independent issuance snapshot; legacy equipment is not silently migrated
+ok 92 - new equipment retains independent issuance snapshot; legacy equipment is not silently migrated
+  ---
+  duration_ms: 1.190133
+  type: 'test'
+  ...
+# Subtest: newly issued equipment can be processed with server-side snapshot policy
+ok 93 - newly issued equipment can be processed with server-side snapshot policy
+  ---
+  duration_ms: 0.774702
+  type: 'test'
+  ...
+# Subtest: server quote matches actual processing after repeated upgrades and does not mutate inventory
+ok 94 - server quote matches actual processing after repeated upgrades and does not mutate inventory
+  ---
+  duration_ms: 2.066926
+  type: 'test'
+  ...
+# Subtest: server quote rejects legacy items and insufficient funds
+ok 95 - server quote rejects legacy items and insufficient funds
+  ---
+  duration_ms: 0.796105
+  type: 'test'
+  ...
+# Subtest: fusion rejects unverified or inconsistent material issuance without consuming anything
+ok 96 - fusion rejects unverified or inconsistent material issuance without consuming anything
+  ---
+  duration_ms: 3.45839
+  type: 'test'
+  ...
+# Subtest: execution does not reject valid evolution because diagnostic preview compounds upgraded stats
+ok 97 - execution does not reject valid evolution because diagnostic preview compounds upgraded stats
+  ---
+  duration_ms: 0.7706
+  type: 'test'
+  ...
+# Subtest: processing rejects listed or trade-locked items and preserves inventory
+ok 98 - processing rejects listed or trade-locked items and preserves inventory
+  ---
+  duration_ms: 0.605401
+  type: 'test'
+  ...
+# Subtest: processing handles sparse inventory and policy cost failures without mutation
+ok 99 - processing handles sparse inventory and policy cost failures without mutation
+  ---
+  duration_ms: 0.373723
+  type: 'test'
+  ...
+# Subtest: all 26400 base form selectors are distinct and default requests match runtime
+ok 100 - all 26400 base form selectors are distinct and default requests match runtime
+  ---
+  duration_ms: 273.044772
+  type: 'test'
+  ...
+# Subtest: locked awakening and branch titles and cosmetics remain separate
+ok 101 - locked awakening and branch titles and cosmetics remain separate
+  ---
+  duration_ms: 0.316353
+  type: 'test'
+  ...
+# Subtest: all race and job transitions preserve appearance and distinct awakening identities
+ok 102 - all race and job transitions preserve appearance and distinct awakening identities
+  ---
+  duration_ms: 77.64386
+  type: 'test'
+  ...
+# Subtest: malformed legacy titles cannot create invalid figure identities
+ok 103 - malformed legacy titles cannot create invalid figure identities
+  ---
+  duration_ms: 0.384995
+  type: 'test'
+  ...
+# Subtest: read-only candidate for all operations
+ok 104 - read-only candidate for all operations
+  ---
+  duration_ms: 6.378535
+  type: 'test'
+  ...
+# Subtest: reject invalid identity, equipped, battle, mismatched material
+ok 105 - reject invalid identity, equipped, battle, mismatched material
+  ---
+  duration_ms: 0.666398
+  type: 'test'
+  ...
+# Subtest: locked target or material and overflow are rejected without mutation
+ok 106 - locked target or material and overflow are rejected without mutation
+  ---
+  duration_ms: 2.894063
+  type: 'test'
+  ...
+# Subtest: isolated HTTP registration, concurrent creation, save, restart and login
+ok 107 - isolated HTTP registration, concurrent creation, save, restart and login
+  ---
+  duration_ms: 812.26664
+  type: 'test'
+  ...
+# Subtest: review rejects invalid branches, out of sheet crops and duplicate keys
+ok 108 - review rejects invalid branches, out of sheet crops and duplicate keys
+  ---
+  duration_ms: 4.496897
+  type: 'test'
+  ...
+# Subtest: one bitmap cannot be drawn twice under different feature keys
+ok 109 - one bitmap cannot be drawn twice under different feature keys
+  ---
+  duration_ms: 3.371922
+  type: 'test'
+  ...
+# Subtest: exact job evolution crop remains isolated idle-only
+ok 110 - exact job evolution crop remains isolated idle-only
+  ---
+  duration_ms: 9.162361
+  type: 'test'
+  ...
+# Subtest: candidate layer contract: all races/jobs/stages/cosmetic conflicts
+ok 111 - candidate layer contract: all races/jobs/stages/cosmetic conflicts
+  ---
+  duration_ms: 399.345728
+  type: 'test'
+  ...
+# Subtest: unknown and inherited race keys cannot produce overlays
+ok 112 - unknown and inherited race keys cannot produce overlays
+  ---
+  duration_ms: 1.104661
+  type: 'test'
+  ...
+# Subtest: suppressed equipment cannot prevent independent wing positioning
+ok 113 - suppressed equipment cannot prevent independent wing positioning
+  ---
+  duration_ms: 2.93724
+  type: 'test'
+  ...
+# Subtest: selected equipment sharing image retains full canvas positioning
+ok 114 - selected equipment sharing image retains full canvas positioning
+  ---
+  duration_ms: 1.564093
+  type: 'test'
+  ...
+# Subtest: suppressed wing cannot move ordinary effect sharing image
+ok 115 - suppressed wing cannot move ordinary effect sharing image
+  ---
+  duration_ms: 0.531864
+  type: 'test'
+  ...
+# {"note":"review/notes/94f14049c18f627a991aeba070d966418091db7fdcdb94f05983ee54465f6e47.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/94f14049c18f627a991aeba070d966418091db7fdcdb94f05983ee54465f6e47.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/94f14049c18f627a991aeba070d966418091db7fdcdb94f05983ee54465f6e47.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# {"note":"review/notes/94f14049c18f627a991aeba070d966418091db7fdcdb94f05983ee54465f6e47.json","issues":[{"code":"renderer-changed"},{"code":"entry-changed"},{"code":"missing-inventory","kind":"wings"},{"code":"missing-inventory","kind":"tails"},{"code":"review-frame-count","motion":"idle"},{"code":"missing-review","motion":"idle","frame":0}]}
+# Subtest: isolated overlay preflight, review-only delivery, stack evidence and stale file
+ok 116 - isolated overlay preflight, review-only delivery, stack evidence and stale file
+  ---
+  duration_ms: 39.621339
+  type: 'test'
+  ...
+# Subtest: legacy inspection remains separate from registered trial entries
+ok 117 - legacy inspection remains separate from registered trial entries
+  ---
+  duration_ms: 1.672063
+  type: 'test'
+  ...
+# Subtest: reject empty room reservation without changing player
+ok 118 - reject empty room reservation without changing player
+  ---
+  duration_ms: 8.360451
+  type: 'test'
+  ...
+# Subtest: real boss combat, rewards, phantom XP, serialized replay
+ok 119 - real boss combat, rewards, phantom XP, serialized replay
+  ---
+  duration_ms: 10.512519
+  type: 'test'
+  ...
+# Subtest: complete first floor through real movement, encounters, events and saved progress
+ok 120 - complete first floor through real movement, encounters, events and saved progress
+  ---
+  duration_ms: 27.357911
+  type: 'test'
+  ...
+# Subtest: maze boss phases and warning survive serialization without scaling twice
+ok 121 - maze boss phases and warning survive serialization without scaling twice
+  ---
+  duration_ms: 0.624388
+  type: 'test'
+  ...
+# Subtest: embedded weapon suppresses only its own equipment slot
+ok 122 - embedded weapon suppresses only its own equipment slot
+  ---
+  duration_ms: 2.537513
+  type: 'test'
+  ...
+# Subtest: same image and body cannot be drawn twice
+ok 123 - same image and body cannot be drawn twice
+  ---
+  duration_ms: 0.278092
+  type: 'test'
+  ...
+# Subtest: unmarked frames retain independent front and back equipment
+ok 124 - unmarked frames retain independent front and back equipment
+  ---
+  duration_ms: 0.289117
+  type: 'test'
+  ...
+# Subtest: duplicate same-slot same-plane equipment is drawn only once
+ok 125 - duplicate same-slot same-plane equipment is drawn only once
+  ---
+  duration_ms: 0.272017
+  type: 'test'
+  ...
+# Subtest: missing gear leaves base image available
+ok 126 - missing gear leaves base image available
+  ---
+  duration_ms: 0.407535
+  type: 'test'
+  ...
+# Subtest: isolated HTTP two-session concurrent PvP replay and stale action
+ok 127 - isolated HTTP two-session concurrent PvP replay and stale action
+  ---
+  duration_ms: 730.739216
+  type: 'test'
+  ...
+# Subtest: party capacity, duplicate membership, leadership succession and restoration
+ok 128 - party capacity, duplicate membership, leadership succession and restoration
+  ---
+  duration_ms: 11.829315
+  type: 'test'
+  ...
+# Subtest: guild donation and market transfer conserve gold, reject repeat purchase
+ok 129 - guild donation and market transfer conserve gold, reject repeat purchase
+  ---
+  duration_ms: 1.849745
+  type: 'test'
+  ...
+# Subtest: market rejects locked gear, duplicate inventory identity and malformed operations without transfers
+ok 130 - market rejects locked gear, duplicate inventory identity and malformed operations without transfers
+  ---
+  duration_ms: 1.975192
+  type: 'test'
+  ...
+# Subtest: shared boss first action, cooldown, round rollover and restoration
+ok 131 - shared boss first action, cooldown, round rollover and restoration
+  ---
+  duration_ms: 2.541408
+  type: 'test'
+  ...
+# Subtest: summon, growth, evolution, fusion and section serialization
+ok 132 - summon, growth, evolution, fusion and section serialization
+  ---
+  duration_ms: 8.191481
+  type: 'test'
+  ...
+# Subtest: starter, exchange, duplicate redemption and insufficient materials
+ok 133 - starter, exchange, duplicate redemption and insufficient materials
+  ---
+  duration_ms: 1.270601
+  type: 'test'
+  ...
+# Subtest: only exact race candidates become isolated idle trials
+ok 134 - only exact race candidates become isolated idle trials
+  ---
+  duration_ms: 4.945481
+  type: 'test'
+  ...
+# Subtest: all ranking categories preserve deterministic ordering and exclude absent characters
+ok 135 - all ranking categories preserve deterministic ordering and exclude absent characters
+  ---
+  duration_ms: 2.152157
+  type: 'test'
+  ...
+# Subtest: maze timing retains fastest first-floor clear and ignores other floors and invalid elapsed time
+ok 136 - maze timing retains fastest first-floor clear and ignores other floors and invalid elapsed time
+  ---
+  duration_ms: 0.263796
+  type: 'test'
+  ...
+# Subtest: ranking rejects invalid legacy speed records and retains personal rank outside top 20
+ok 137 - ranking rejects invalid legacy speed records and retains personal rank outside top 20
+  ---
+  duration_ms: 1.922975
+  type: 'test'
+  ...
+# Subtest: new valid clear replaces invalid legacy best time
+ok 138 - new valid clear replaces invalid legacy best time
+  ---
+  duration_ms: 0.309051
+  type: 'test'
+  ...
+# Subtest: isolated job preview accounts have exact keys and reject non-review entries
+ok 139 - isolated job preview accounts have exact keys and reject non-review entries
+  ---
+  duration_ms: 8.772882
+  type: 'test'
+  ...
+# Subtest: isolated idle-only characters remain visible during missing actions without claiming animation
+ok 140 - isolated idle-only characters remain visible during missing actions without claiming animation
+  ---
+  duration_ms: 2.139104
+  type: 'test'
+  ...
+# Subtest: review metadata covers every original frame and remains isolated
+ok 141 - review metadata covers every original frame and remains isolated
+  ---
+  duration_ms: 2.995079
+  type: 'test'
+  ...
+# Subtest: review weapon suppression preserves other layers
+ok 142 - review weapon suppression preserves other layers
+  ---
+  duration_ms: 2.972381
+  type: 'test'
+  ...
+# Subtest: all 45 fox variants and independent racial evolution stages
+ok 143 - all 45 fox variants and independent racial evolution stages
+  ---
+  duration_ms: 4.5365
+  type: 'test'
+  ...
+# Subtest: review layers preserve eligibility and do not mutate any character
+ok 144 - review layers preserve eligibility and do not mutate any character
+  ---
+  duration_ms: 94.053173
+  type: 'test'
+  ...
+# Subtest: legacy core tint and locked awakening
+ok 145 - legacy core tint and locked awakening
+  ---
+  duration_ms: 0.35461
+  type: 'test'
+  ...
+# PASS: stale decode, timer cancellation, decode failure, disconnect, synchronous frame event switch
+# Subtest: tests/r03-switch.test.js
+ok 44 - tests/r03-switch.test.js
+  ---
+  duration_ms: 93.39538
+  type: 'test'
+  ...
+# Subtest: legacy character survives migration and section round trip
+ok 147 - legacy character survives migration and section round trip
+  ---
+  duration_ms: 4.158051
+  type: 'test'
+  ...
+# Subtest: private model has an intact VRM container
+ok 148 - private model has an intact VRM container
+  ---
+  duration_ms: 16.83434
+  type: 'test'
+  ...
+1..148
+# tests 148
+# suites 0
+# pass 148
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5136.846006
