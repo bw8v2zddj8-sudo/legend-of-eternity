@@ -1,0 +1,1562 @@
+[
+  {
+    "file": "idle-01.png",
+    "sha256": "0e3ff91f91af9986e019e80e4dc039151e1c1fcef233841295d3872129edfef2",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          692
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          738
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          712
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-02.png",
+    "sha256": "92a40a4d3d32d17cbee78207690a185902e4a4914bafc047bb83c7aa0722453b",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          688
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          736
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          710
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-03.png",
+    "sha256": "511d262c16f001c45eaca7578fbc822f3fc019d61d1ae0dc8ab8b47b1a15fcd8",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          687
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          736
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          709
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-04.png",
+    "sha256": "e385646930382e38fdff04c322976e51e599985431da5887abc6a06a8bbbbc13",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          694
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          738
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          714
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-05.png",
+    "sha256": "edaf83368b2272d008a8e44f726f9383442d3cd8b46b168d3b48ddbfe75589c5",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          687
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          736
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          709
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-06.png",
+    "sha256": "e2d539f40fc35b00311c3e6d910bac9d8d4e1375f74be20c213b883649aff5a0",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          690
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          737
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          711
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-07.png",
+    "sha256": "5f519f4373ea0c5c37cca2420eed3fc881e25d7530396b88ee7916f60d6df577",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          511,
+          688
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          511,
+          736
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          499,
+          710
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          760
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "idle-08.png",
+    "sha256": "27575a496ff6123a960398432500ca65d87eb92eb431425cab13a057589cc500",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          512,
+          689
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          512,
+          736
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          500,
+          710
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          758
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "walk-01.png",
+    "sha256": "442cb9f4effc198fd7f4994756f4241b488ca9c7d69f078c1443171e88ff630d",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          331,
+          195
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          329,
+          328
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          295,
+          252
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          340,
+          394
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "walk-02.png",
+    "sha256": "f4e07c05bb24090da594e5dd19365a5dec22fef5303cb9a6630f36e5a412d4a8",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          301,
+          200
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          302,
+          335
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          271,
+          258
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          313,
+          402
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "walk-03.png",
+    "sha256": "23786bbe8ed0694f713137fbb11a2dcf3c286173229e2848723bb7c0a4a7d4b1",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          322,
+          196
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          322,
+          321
+        ],
+        "alpha": 254,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          290,
+          250
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          332,
+          387
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "walk-04.png",
+    "sha256": "0184d7809177c8ff161f71d6bab86eb639e5014c75d31364b2e018bc1599e5f4",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          305,
+          202
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          304,
+          337
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          272,
+          260
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          318,
+          406
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "run-01.png",
+    "sha256": "9277a1dc42933a9846aae509738d55833ca275b6c89a8a28df82853c1db3eb3c",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          319,
+          254
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          331,
+          373
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          284,
+          308
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          354,
+          449
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "run-02.png",
+    "sha256": "a17eccff77aaf8048a64155a450cd9ddc7b9e6bf40c5bdb640fa7e23c8b07fb0",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          315,
+          250
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          325,
+          372
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          281,
+          303
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          341,
+          441
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "run-03.png",
+    "sha256": "6df21377e70ed65b28d5f657f25865c6d8d07d65be2ae19754e9619fba722155",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          343,
+          257
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          354,
+          374
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          310,
+          308
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          374,
+          446
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "run-04.png",
+    "sha256": "4746dd30dd4396fcf79b4f07659dd55f21af62d08248bfe60dad437a9d5b49f2",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          318,
+          250
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          328,
+          372
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          282,
+          304
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          348,
+          444
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "guard-01.png",
+    "sha256": "fc6e3382521a616606d16ea4f5016601f948d53d5dd5217c5bf5284af47fd5ee",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          260,
+          367
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          267,
+          460
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          225,
+          406
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          298,
+          514
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "guard-02.png",
+    "sha256": "2b19ef9d467415eba73b1a6819fb9c67fa8f877086a4b7cae69a9166c6bca234",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          232,
+          369
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          235,
+          446
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          187,
+          403
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          268,
+          500
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "guard-03.png",
+    "sha256": "c40aefde6cd7b3bc40db307e0a92f3ffc85670e5c864f8857a9baf5a7cc231a2",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          402,
+          418
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          402,
+          506
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          354,
+          458
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          448,
+          566
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "guard-04.png",
+    "sha256": "b46abe764e099b079f874adaa82c873058957a3472bb78a66c2fde5f6387009b",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          430,
+          424
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          427,
+          511
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          378,
+          463
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          471,
+          571
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "attack-01.png",
+    "sha256": "aac850cd2d74597c1687f766a6c4bc47428ac410d4bfac084b5ff9131457003d",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          500,
+          665
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          491,
+          722
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          463,
+          688
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          494,
+          746
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "attack-02.png",
+    "sha256": "87d32eddecf2ee4893c26f4bb7c26cfdbd866b2cbc0f5495e1e274b6a67320fd",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          498,
+          672
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          496,
+          716
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          474,
+          690
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          503,
+          742
+        ],
+        "alpha": 251,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "attack-03.png",
+    "sha256": "e2832143bf91559bd0939a99b8724cfa442dc730d6bc17625c878da83febceea",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          504,
+          649
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          492,
+          710
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          464,
+          675
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          489,
+          741
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "attack-04.png",
+    "sha256": "7b242c7ac8c2b8a5dc2c6bc0c78f5e3ce5ded0e7b77e1089cdcbcb3fdf5d803e",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          492,
+          630
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          481,
+          689
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          453,
+          655
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          481,
+          720
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "magic-01.png",
+    "sha256": "71985d9c15a4c19508312553c4f1ccd858dee8f1ff39770dbcd814acff169820",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          533,
+          450
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          528,
+          583
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          475,
+          508
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          550,
+          652
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "magic-02.png",
+    "sha256": "5857707504201313edc06750d5d059891ba414e3e21c952e3668bbe4bd0e7ecf",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          533,
+          452
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          530,
+          576
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          482,
+          506
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          554,
+          644
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "magic-03.png",
+    "sha256": "1e729031c557614ac0225684f96fd78a3c80740ef941f17cd1cb29e713253ec7",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          706,
+          453
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          708,
+          580
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          657,
+          510
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          740,
+          652
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "potion-01.png",
+    "sha256": "1118f5767138e8b6029ffeec4b86e926fd604ef8e895e6fceea0dfe3ca5870c7",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          538,
+          442
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          536,
+          574
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          496,
+          500
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          559,
+          650
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "potion-02.png",
+    "sha256": "4a835bf1899ef1bd79aa82c6df40a35d91f7b8ca260c59ce2f7075078a373af2",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          555,
+          449
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          555,
+          578
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          513,
+          506
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          576,
+          650
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "potion-03.png",
+    "sha256": "13e8fbf8af5d576029151ac4aab4d22a81ff967ef4d2417a104fa003acd52a22",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          508,
+          445
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          508,
+          585
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          467,
+          507
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          532,
+          660
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "skill-01.png",
+    "sha256": "369a9f88fc15172d49684505232f79804da5a92cb86f7b846109d9f3f8ec8c99",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          596,
+          505
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          582,
+          583
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          548,
+          540
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          548,
+          625
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "skill-02.png",
+    "sha256": "8571653c1803759e4afe499990869486053fbb94457aeee75b8d4f9f23dab19b",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          593,
+          502
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          575,
+          577
+        ],
+        "alpha": 249,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          537,
+          536
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          542,
+          621
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "skill-03.png",
+    "sha256": "67e4afe05d127cd20c2740085c238f2a6fd6e35a499e9bea2a7bc84898ed6232",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          591,
+          502
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          579,
+          577
+        ],
+        "alpha": 245,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          540,
+          536
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          554,
+          621
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "skill-04.png",
+    "sha256": "22ed79c7d177783a608ee4c4fb96ee97fb05629b53b1c6739ba96e1e626bce29",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          580,
+          508
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          572,
+          581
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          532,
+          541
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          566,
+          625
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-01.png",
+    "sha256": "2e6a7f8baceb224a9bf053071572c585c893e65b937b50ad0d374f735ff20fa9",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          512,
+          645
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          512,
+          700
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          495,
+          668
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          520,
+          726
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-02.png",
+    "sha256": "efdf3500fc79674a8673ece3e8f64ed4d7c09988ba61d24efffc7cd86da9199d",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          508,
+          645
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          508,
+          700
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          490,
+          668
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          516,
+          726
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-03.png",
+    "sha256": "3cd1f2b5aaee7cc457ae029b10af9d304e0efe1068035329c1b964771f9c3f21",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          521,
+          645
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          521,
+          700
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          503,
+          668
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          530,
+          726
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-04.png",
+    "sha256": "4cae395e042cf2f0cd50e76645dc6d3a51932a003a398ed0985edbc61671d27f",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          512,
+          641
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          512,
+          696
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          495,
+          664
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          520,
+          722
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-05.png",
+    "sha256": "4d5ef2284a017ec243dd66c68b865380cedb849187e76536afb70f66a04fdedb",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          512,
+          638
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          512,
+          691
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          495,
+          660
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          520,
+          716
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  },
+  {
+    "file": "awaken-06.png",
+    "sha256": "8a6f61ebbc1d9cac58b83b058f475ba17acfd311ff204aceba780969eb90b9ea",
+    "equipmentProposals": {
+      "head": {
+        "point": [
+          512,
+          625
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "chest": {
+        "point": [
+          512,
+          678
+        ],
+        "alpha": 252,
+        "status": "geometry-only"
+      },
+      "ear": {
+        "point": [
+          495,
+          648
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      },
+      "relic": {
+        "point": [
+          520,
+          704
+        ],
+        "alpha": 253,
+        "status": "geometry-only"
+      }
+    },
+    "approved": false
+  }
+]

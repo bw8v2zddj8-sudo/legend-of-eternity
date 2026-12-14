@@ -1,0 +1,4 @@
+const test=require('node:test'),a=require('node:assert/strict'),F=require('../public/js/fullbody');
+const rows=require('../tools/human-review/embedded-review.json'),manifest=require('../tools/human-review/manifest.json'),points=require('../tools/human-review/equipment-proposals.json');
+test('review metadata covers every original frame and remains isolated',()=>{a.equal(rows.length,40);a.equal(new Set(rows.map(r=>r.sha256)).size,40);for(const r of rows){a.equal(r.reviewOnly,true);a.ok(manifest.some(m=>m.file===r.file&&m.sha256===r.sha256));a.ok(points.some(p=>p.sha256===r.sha256&&!p.approved));}});
+test('review weapon suppression preserves other layers',()=>{for(const r of rows){const f={...r,body:'base',parts:[{slot:'main',asset:'x',image:'weapon',plane:'front'},{slot:'off',asset:'x',image:'shield',plane:'behind'}]};a.deepEqual(F.compose(f,{main:'x',off:'x'}),r.embeddedSlots.includes('main')?['shield','base']:['shield','base','weapon']);}});

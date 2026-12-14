@@ -1,0 +1,3 @@
+const test=require('node:test');const assert=require('node:assert/strict');const R=require('../server/ranking44');
+test('ranking rejects invalid legacy speed records and retains personal rank outside top 20',()=>{const users=Array.from({length:25},(_,i)=>({id:String(i),character:{name:'P'+i,level:i+1,mazeRecords44:{bestMs:100+i}}}));users.push({id:'bad',character:{name:'bad',mazeRecords44:{bestMs:true}}});const result=R.ranking(users,'speed','24');assert.equal(result.ranking[0].name,'P0');assert.equal(result.personal.rank,25);assert.equal(result.ranking.length,20);});
+test('new valid clear replaces invalid legacy best time',()=>{const c={mazeRecords44:{bestMs:-1}};R.cleared(c,{floor:1,startedAt:100},200);assert.equal(c.mazeRecords44.bestMs,100);});

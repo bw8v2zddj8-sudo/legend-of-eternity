@@ -1,0 +1,722 @@
+[
+  {
+    "action": "walk",
+    "frame": 1,
+    "file": "walk-01.png",
+    "size": [
+      630,
+      623
+    ],
+    "alpha_bbox": [
+      33,
+      16,
+      630,
+      607
+    ],
+    "edge_contact": true,
+    "sha256": "442cb9f4effc198fd7f4994756f4241b488ca9c7d69f078c1443171e88ff630d",
+    "status": "review-only"
+  },
+  {
+    "action": "walk",
+    "frame": 2,
+    "file": "walk-02.png",
+    "size": [
+      631,
+      623
+    ],
+    "alpha_bbox": [
+      0,
+      16,
+      595,
+      621
+    ],
+    "edge_contact": true,
+    "sha256": "f4e07c05bb24090da594e5dd19365a5dec22fef5303cb9a6630f36e5a412d4a8",
+    "status": "review-only"
+  },
+  {
+    "action": "walk",
+    "frame": 3,
+    "file": "walk-03.png",
+    "size": [
+      630,
+      624
+    ],
+    "alpha_bbox": [
+      25,
+      12,
+      630,
+      596
+    ],
+    "edge_contact": true,
+    "sha256": "23786bbe8ed0694f713137fbb11a2dcf3c286173229e2848723bb7c0a4a7d4b1",
+    "status": "review-only"
+  },
+  {
+    "action": "walk",
+    "frame": 4,
+    "file": "walk-04.png",
+    "size": [
+      631,
+      624
+    ],
+    "alpha_bbox": [
+      0,
+      17,
+      583,
+      624
+    ],
+    "edge_contact": true,
+    "sha256": "0184d7809177c8ff161f71d6bab86eb639e5014c75d31364b2e018bc1599e5f4",
+    "status": "review-only"
+  },
+  {
+    "action": "run",
+    "frame": 1,
+    "file": "run-01.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox": [
+      0,
+      9,
+      613,
+      627
+    ],
+    "edge_contact": true,
+    "sha256": "9277a1dc42933a9846aae509738d55833ca275b6c89a8a28df82853c1db3eb3c",
+    "status": "review-only"
+  },
+  {
+    "action": "run",
+    "frame": 2,
+    "file": "run-02.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox": [
+      7,
+      13,
+      609,
+      627
+    ],
+    "edge_contact": true,
+    "sha256": "a17eccff77aaf8048a64155a450cd9ddc7b9e6bf40c5bdb640fa7e23c8b07fb0",
+    "status": "review-only"
+  },
+  {
+    "action": "run",
+    "frame": 3,
+    "file": "run-03.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox": [
+      25,
+      0,
+      627,
+      627
+    ],
+    "edge_contact": true,
+    "sha256": "6df21377e70ed65b28d5f657f25865c6d8d07d65be2ae19754e9619fba722155",
+    "status": "review-only"
+  },
+  {
+    "action": "run",
+    "frame": 4,
+    "file": "run-04.png",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox": [
+      1,
+      0,
+      605,
+      627
+    ],
+    "edge_contact": true,
+    "sha256": "4746dd30dd4396fcf79b4f07659dd55f21af62d08248bfe60dad437a9d5b49f2",
+    "status": "review-only"
+  },
+  {
+    "action": "guard",
+    "frame": 1,
+    "file": "guard-01.png",
+    "size": [
+      543,
+      724
+    ],
+    "alpha_bbox": [
+      0,
+      9,
+      543,
+      724
+    ],
+    "edge_contact": true,
+    "sha256": "fc6e3382521a616606d16ea4f5016601f948d53d5dd5217c5bf5284af47fd5ee",
+    "status": "review-only"
+  },
+  {
+    "action": "guard",
+    "frame": 2,
+    "file": "guard-02.png",
+    "size": [
+      543,
+      724
+    ],
+    "alpha_bbox": [
+      0,
+      23,
+      543,
+      724
+    ],
+    "edge_contact": true,
+    "sha256": "2b19ef9d467415eba73b1a6819fb9c67fa8f877086a4b7cae69a9166c6bca234",
+    "status": "review-only"
+  },
+  {
+    "action": "guard",
+    "frame": 3,
+    "file": "guard-03.png",
+    "size": [
+      800,
+      800
+    ],
+    "alpha_bbox": [
+      217,
+      175,
+      581,
+      703
+    ],
+    "edge_contact": false,
+    "sha256": "c40aefde6cd7b3bc40db307e0a92f3ffc85670e5c864f8857a9baf5a7cc231a2",
+    "status": "review-only"
+  },
+  {
+    "action": "guard",
+    "frame": 4,
+    "file": "guard-04.png",
+    "size": [
+      800,
+      800
+    ],
+    "alpha_bbox": [
+      142,
+      174,
+      624,
+      709
+    ],
+    "edge_contact": false,
+    "sha256": "b46abe764e099b079f874adaa82c873058957a3472bb78a66c2fde5f6387009b",
+    "status": "review-only"
+  },
+  {
+    "action": "attack",
+    "frame": 1,
+    "file": "attack-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      369,
+      540,
+      654,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "aac850cd2d74597c1687f766a6c4bc47428ac410d4bfac084b5ff9131457003d",
+    "status": "review-only"
+  },
+  {
+    "action": "attack",
+    "frame": 2,
+    "file": "attack-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      357,
+      525,
+      666,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "87d32eddecf2ee4893c26f4bb7c26cfdbd866b2cbc0f5495e1e274b6a67320fd",
+    "status": "review-only"
+  },
+  {
+    "action": "attack",
+    "frame": 3,
+    "file": "attack-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      292,
+      525,
+      732,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "e2832143bf91559bd0939a99b8724cfa442dc730d6bc17625c878da83febceea",
+    "status": "review-only"
+  },
+  {
+    "action": "attack",
+    "frame": 4,
+    "file": "attack-04.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      264,
+      502,
+      760,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "7b242c7ac8c2b8a5dc2c6bc0c78f5e3ce5ded0e7b77e1089cdcbcb3fdf5d803e",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 1,
+    "file": "awaken-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      424,
+      550,
+      599,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "2e6a7f8baceb224a9bf053071572c585c893e65b937b50ad0d374f735ff20fa9",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 2,
+    "file": "awaken-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      389,
+      546,
+      634,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "efdf3500fc79674a8673ece3e8f64ed4d7c09988ba61d24efffc7cd86da9199d",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 3,
+    "file": "awaken-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      372,
+      551,
+      652,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "3cd1f2b5aaee7cc457ae029b10af9d304e0efe1068035329c1b964771f9c3f21",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 4,
+    "file": "awaken-04.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      377,
+      562,
+      646,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "4cae395e042cf2f0cd50e76645dc6d3a51932a003a398ed0985edbc61671d27f",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 5,
+    "file": "awaken-05.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      352,
+      536,
+      672,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "4d5ef2284a017ec243dd66c68b865380cedb849187e76536afb70f66a04fdedb",
+    "status": "review-only"
+  },
+  {
+    "action": "awaken",
+    "frame": 6,
+    "file": "awaken-06.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      306,
+      523,
+      717,
+      820
+    ],
+    "edge_contact": false,
+    "sha256": "8a6f61ebbc1d9cac58b83b058f475ba17acfd311ff204aceba780969eb90b9ea",
+    "status": "review-only"
+  },
+  {
+    "action": "potion",
+    "frame": 1,
+    "file": "potion-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      347,
+      193,
+      729,
+      827
+    ],
+    "edge_contact": false,
+    "sha256": "1118f5767138e8b6029ffeec4b86e926fd604ef8e895e6fceea0dfe3ca5870c7",
+    "status": "review-only"
+  },
+  {
+    "action": "potion",
+    "frame": 2,
+    "file": "potion-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      242,
+      189,
+      850,
+      862
+    ],
+    "edge_contact": false,
+    "sha256": "4a835bf1899ef1bd79aa82c6df40a35d91f7b8ca260c59ce2f7075078a373af2",
+    "status": "review-only"
+  },
+  {
+    "action": "potion",
+    "frame": 3,
+    "file": "potion-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      166,
+      151,
+      885,
+      866
+    ],
+    "edge_contact": false,
+    "sha256": "13e8fbf8af5d576029151ac4aab4d22a81ff967ef4d2417a104fa003acd52a22",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 1,
+    "file": "idle-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      614,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "0e3ff91f91af9986e019e80e4dc039151e1c1fcef233841295d3872129edfef2",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 2,
+    "file": "idle-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      612,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "92a40a4d3d32d17cbee78207690a185902e4a4914bafc047bb83c7aa0722453b",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 3,
+    "file": "idle-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      611,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "511d262c16f001c45eaca7578fbc822f3fc019d61d1ae0dc8ab8b47b1a15fcd8",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 4,
+    "file": "idle-04.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      615,
+      569,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "e385646930382e38fdff04c322976e51e599985431da5887abc6a06a8bbbbc13",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 5,
+    "file": "idle-05.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      611,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "edaf83368b2272d008a8e44f726f9383442d3cd8b46b168d3b48ddbfe75589c5",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 6,
+    "file": "idle-06.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      613,
+      569,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "e2d539f40fc35b00311c3e6d910bac9d8d4e1375f74be20c213b883649aff5a0",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 7,
+    "file": "idle-07.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      456,
+      612,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "5f519f4373ea0c5c37cca2420eed3fc881e25d7530396b88ee7916f60d6df577",
+    "status": "review-only"
+  },
+  {
+    "action": "idle",
+    "frame": 8,
+    "file": "idle-08.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      457,
+      612,
+      568,
+      800
+    ],
+    "edge_contact": false,
+    "sha256": "27575a496ff6123a960398432500ca65d87eb92eb431425cab13a057589cc500",
+    "status": "review-only"
+  },
+  {
+    "action": "magic",
+    "frame": 1,
+    "file": "magic-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      297,
+      189,
+      733,
+      824
+    ],
+    "edge_contact": false,
+    "sha256": "71985d9c15a4c19508312553c4f1ccd858dee8f1ff39770dbcd814acff169820",
+    "status": "review-only"
+  },
+  {
+    "action": "magic",
+    "frame": 2,
+    "file": "magic-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      230,
+      189,
+      805,
+      844
+    ],
+    "edge_contact": false,
+    "sha256": "5857707504201313edc06750d5d059891ba414e3e21c952e3668bbe4bd0e7ecf",
+    "status": "review-only"
+  },
+  {
+    "action": "magic",
+    "frame": 3,
+    "file": "magic-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      93,
+      189,
+      910,
+      824
+    ],
+    "edge_contact": false,
+    "sha256": "1e729031c557614ac0225684f96fd78a3c80740ef941f17cd1cb29e713253ec7",
+    "status": "review-only"
+  },
+  {
+    "action": "skill",
+    "frame": 1,
+    "file": "skill-01.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      286,
+      317,
+      725,
+      685
+    ],
+    "edge_contact": false,
+    "sha256": "369a9f88fc15172d49684505232f79804da5a92cb86f7b846109d9f3f8ec8c99",
+    "status": "review-only"
+  },
+  {
+    "action": "skill",
+    "frame": 2,
+    "file": "skill-02.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      248,
+      317,
+      788,
+      694
+    ],
+    "edge_contact": false,
+    "sha256": "8571653c1803759e4afe499990869486053fbb94457aeee75b8d4f9f23dab19b",
+    "status": "review-only"
+  },
+  {
+    "action": "skill",
+    "frame": 3,
+    "file": "skill-03.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      242,
+      316,
+      782,
+      695
+    ],
+    "edge_contact": false,
+    "sha256": "67e4afe05d127cd20c2740085c238f2a6fd6e35a499e9bea2a7bc84898ed6232",
+    "status": "review-only"
+  },
+  {
+    "action": "skill",
+    "frame": 4,
+    "file": "skill-04.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox": [
+      275,
+      317,
+      754,
+      694
+    ],
+    "edge_contact": false,
+    "sha256": "22ed79c7d177783a608ee4c4fb96ee97fb05629b53b1c6739ba96e1e626bce29",
+    "status": "review-only"
+  }
+]

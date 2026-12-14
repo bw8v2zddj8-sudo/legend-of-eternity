@@ -1,0 +1,27 @@
+const test=require('node:test'),a=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+const F=require('../public/js/fullbody'),A=require('../public/js/aspects'),M=require('../server/motion-review');
+const {register}=require('../server/register-review'),{open,hash}=require('../server/figure-catalog');
+test('isolated overlay preflight, review-only delivery, stack evidence and stale file',t=>{
+ const dir=fs.mkdtempSync(path.join(require('node:os').tmpdir(),'r03-route-'));
+ t.after(()=>fs.rmSync(dir,{recursive:true,force:true}));
+ const put=(name,x)=>fs.writeFileSync(path.join(dir,name),JSON.stringify(x));
+ for(const k of ['approved','review','src'])fs.mkdirSync(path.join(dir,k));
+ for(const k of ['approved/catalog','review/catalog','releases'])put(k+'.json',[]);
+ const who={race:'人間',job:'剣士',awakening:{active:1,unlocked:1}},s=F.selector(who,A.describe(who));
+ const png=name=>fs.readFileSync('assets-source/phase2/layers/'+name+'.png');
+ const body=png('crest-dwarf'),wing=png('wing-angel');
+ for(const [file,data] of [['body',body],['wing',wing]])fs.writeFileSync(path.join(dir,'src',file+'.png'),data);
+ const l={image:'wing.png',kind:'awakening',stage:1,identity:F.key(s),approved:true,feature:'wing',plane:'behind',embedded:false,pivot:[20,30],size:[120,150]};
+ const e={selector:s,guide:{width:512,height:512,center:256,crown:96,chin:140,ground:448},poses:{idle:[{body:'body.png',ms:100,anchors:{neck:[200,200]},aspects:[l]}]}};
+ const src=path.join(dir,'src'),plan=()=>{put('src/catalog.json',[e]);return register(src,dir,{dryRun:true})};
+ l.pivot=[200,30];a.throws(plan,/placement/);l.pivot=[20,30];
+ const p=plan();a.equal(p.images,2);a.equal(open(dir,true).catalog.entries.length,0);
+ register(src,dir,{expected:p.catalog+'.'+p.batch});
+ const status=cat=>{let code;cat.serve({method:'GET'},{writeHead:n=>code=n,end(){}},'/figure-data/'+hash(wing));return code};
+ const cat=open(dir,true);a.equal(status(open(dir)),404);a.equal(status(cat),200);
+ const en=cat.catalog.entries[0],note=M.template(en);
+ a.deepEqual(note.poses.idle[0].layers[0].expectedStack,[hash(wing),hash(body)]);
+ note.poses.idle[0].layers[0].expectedStack=[hash(body)];
+ a.ok(M.inspect(en,note).some(x=>x.code==='stack-mismatch'));
+ fs.writeFileSync(path.join(dir,'review',hash(wing)+'.png'),body);a.equal(status(cat),409);
+});

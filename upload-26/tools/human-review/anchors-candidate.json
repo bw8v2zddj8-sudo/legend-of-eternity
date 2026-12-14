@@ -1,0 +1,2969 @@
+[
+  {
+    "file": "idle-01.png",
+    "sha256": "0e3ff91f91af9986e019e80e4dc039151e1c1fcef233841295d3872129edfef2",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      614,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        721
+      ],
+      "shoulderL": [
+        527,
+        729
+      ],
+      "shoulderR": [
+        496,
+        729
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-02.png",
+    "sha256": "92a40a4d3d32d17cbee78207690a185902e4a4914bafc047bb83c7aa0722453b",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      612,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        719
+      ],
+      "shoulderL": [
+        527,
+        727
+      ],
+      "shoulderR": [
+        496,
+        727
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-03.png",
+    "sha256": "511d262c16f001c45eaca7578fbc822f3fc019d61d1ae0dc8ab8b47b1a15fcd8",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      611,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        718
+      ],
+      "shoulderL": [
+        527,
+        726
+      ],
+      "shoulderR": [
+        496,
+        726
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-04.png",
+    "sha256": "e385646930382e38fdff04c322976e51e599985431da5887abc6a06a8bbbbc13",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      615,
+      569,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        722
+      ],
+      "shoulderL": [
+        527,
+        730
+      ],
+      "shoulderR": [
+        496,
+        730
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-05.png",
+    "sha256": "edaf83368b2272d008a8e44f726f9383442d3cd8b46b168d3b48ddbfe75589c5",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      611,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        718
+      ],
+      "shoulderL": [
+        527,
+        726
+      ],
+      "shoulderR": [
+        496,
+        726
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-06.png",
+    "sha256": "e2d539f40fc35b00311c3e6d910bac9d8d4e1375f74be20c213b883649aff5a0",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      613,
+      569,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        720
+      ],
+      "shoulderL": [
+        527,
+        728
+      ],
+      "shoulderR": [
+        496,
+        728
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-07.png",
+    "sha256": "5f519f4373ea0c5c37cca2420eed3fc881e25d7530396b88ee7916f60d6df577",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      456,
+      612,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        510,
+        755
+      ],
+      "neck": [
+        511,
+        719
+      ],
+      "shoulderL": [
+        527,
+        727
+      ],
+      "shoulderR": [
+        496,
+        727
+      ],
+      "elbowL": [
+        535,
+        743
+      ],
+      "elbowR": [
+        488,
+        742
+      ],
+      "handL": [
+        541,
+        755
+      ],
+      "handR": [
+        481,
+        753
+      ],
+      "hipL": [
+        521,
+        764
+      ],
+      "hipR": [
+        500,
+        764
+      ],
+      "kneeL": [
+        526,
+        778
+      ],
+      "kneeR": [
+        496,
+        778
+      ],
+      "footL": [
+        532,
+        793
+      ],
+      "footR": [
+        490,
+        793
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "idle-08.png",
+    "sha256": "27575a496ff6123a960398432500ca65d87eb92eb431425cab13a057589cc500",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      457,
+      612,
+      568,
+      800
+    ],
+    "anchors": {
+      "root": [
+        511,
+        754
+      ],
+      "neck": [
+        512,
+        719
+      ],
+      "shoulderL": [
+        528,
+        727
+      ],
+      "shoulderR": [
+        497,
+        727
+      ],
+      "elbowL": [
+        536,
+        742
+      ],
+      "elbowR": [
+        489,
+        741
+      ],
+      "handL": [
+        542,
+        754
+      ],
+      "handR": [
+        482,
+        752
+      ],
+      "hipL": [
+        522,
+        763
+      ],
+      "hipR": [
+        501,
+        763
+      ],
+      "kneeL": [
+        527,
+        777
+      ],
+      "kneeR": [
+        497,
+        777
+      ],
+      "footL": [
+        533,
+        792
+      ],
+      "footR": [
+        491,
+        792
+      ]
+    },
+    "status": "translated_bbox_candidate",
+    "transparent_points": []
+  },
+  {
+    "file": "walk-01.png",
+    "sha256": "442cb9f4effc198fd7f4994756f4241b488ca9c7d69f078c1443171e88ff630d",
+    "size": [
+      630,
+      623
+    ],
+    "alpha_bbox_exclusive": [
+      33,
+      16,
+      630,
+      607
+    ],
+    "anchors": {
+      "root": [
+        326,
+        371
+      ],
+      "neck": [
+        330,
+        276
+      ],
+      "shoulderL": [
+        370,
+        306
+      ],
+      "shoulderR": [
+        286,
+        306
+      ],
+      "elbowL": [
+        394,
+        350
+      ],
+      "elbowR": [
+        269,
+        347
+      ],
+      "handL": [
+        404,
+        381
+      ],
+      "handR": [
+        256,
+        381
+      ],
+      "hipL": [
+        353,
+        418
+      ],
+      "hipR": [
+        310,
+        418
+      ],
+      "kneeL": [
+        364,
+        465
+      ],
+      "kneeR": [
+        313,
+        462
+      ],
+      "footL": [
+        360,
+        516
+      ],
+      "footR": [
+        303,
+        512
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "walk-02.png",
+    "sha256": "f4e07c05bb24090da594e5dd19365a5dec22fef5303cb9a6630f36e5a412d4a8",
+    "size": [
+      631,
+      623
+    ],
+    "alpha_bbox_exclusive": [
+      0,
+      16,
+      595,
+      621
+    ],
+    "anchors": {
+      "root": [
+        301,
+        379
+      ],
+      "neck": [
+        301,
+        282
+      ],
+      "shoulderL": [
+        342,
+        313
+      ],
+      "shoulderR": [
+        263,
+        313
+      ],
+      "elbowL": [
+        374,
+        355
+      ],
+      "elbowR": [
+        242,
+        341
+      ],
+      "handL": [
+        391,
+        382
+      ],
+      "handR": [
+        214,
+        351
+      ],
+      "hipL": [
+        325,
+        424
+      ],
+      "hipR": [
+        280,
+        424
+      ],
+      "kneeL": [
+        349,
+        472
+      ],
+      "kneeR": [
+        280,
+        465
+      ],
+      "footL": [
+        342,
+        510
+      ],
+      "footR": [
+        266,
+        510
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "walk-03.png",
+    "sha256": "23786bbe8ed0694f713137fbb11a2dcf3c286173229e2848723bb7c0a4a7d4b1",
+    "size": [
+      630,
+      624
+    ],
+    "alpha_bbox_exclusive": [
+      25,
+      12,
+      630,
+      596
+    ],
+    "anchors": {
+      "root": [
+        319,
+        362
+      ],
+      "neck": [
+        322,
+        272
+      ],
+      "shoulderL": [
+        363,
+        302
+      ],
+      "shoulderR": [
+        282,
+        299
+      ],
+      "elbowL": [
+        369,
+        342
+      ],
+      "elbowR": [
+        276,
+        339
+      ],
+      "handL": [
+        353,
+        359
+      ],
+      "handR": [
+        269,
+        352
+      ],
+      "hipL": [
+        346,
+        412
+      ],
+      "hipR": [
+        299,
+        412
+      ],
+      "kneeL": [
+        383,
+        456
+      ],
+      "kneeR": [
+        296,
+        463
+      ],
+      "footL": [
+        396,
+        493
+      ],
+      "footR": [
+        286,
+        513
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "walk-04.png",
+    "sha256": "0184d7809177c8ff161f71d6bab86eb639e5014c75d31364b2e018bc1599e5f4",
+    "size": [
+      631,
+      624
+    ],
+    "alpha_bbox_exclusive": [
+      0,
+      17,
+      583,
+      624
+    ],
+    "anchors": {
+      "root": [
+        305,
+        381
+      ],
+      "neck": [
+        305,
+        284
+      ],
+      "shoulderL": [
+        344,
+        315
+      ],
+      "shoulderR": [
+        264,
+        315
+      ],
+      "elbowL": [
+        354,
+        357
+      ],
+      "elbowR": [
+        250,
+        357
+      ],
+      "handL": [
+        357,
+        392
+      ],
+      "handR": [
+        239,
+        385
+      ],
+      "hipL": [
+        330,
+        430
+      ],
+      "hipR": [
+        285,
+        430
+      ],
+      "kneeL": [
+        333,
+        475
+      ],
+      "kneeR": [
+        295,
+        475
+      ],
+      "footL": [
+        333,
+        523
+      ],
+      "footR": [
+        295,
+        499
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "run-01.png",
+    "sha256": "9277a1dc42933a9846aae509738d55833ca275b6c89a8a28df82853c1db3eb3c",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox_exclusive": [
+      0,
+      9,
+      613,
+      627
+    ],
+    "anchors": {
+      "root": [
+        335,
+        419
+      ],
+      "neck": [
+        321,
+        330
+      ],
+      "shoulderL": [
+        398,
+        352
+      ],
+      "shoulderR": [
+        275,
+        348
+      ],
+      "elbowL": [
+        430,
+        373
+      ],
+      "elbowR": [
+        257,
+        376
+      ],
+      "handL": [
+        458,
+        401
+      ],
+      "handR": [
+        225,
+        366
+      ],
+      "hipL": [
+        373,
+        479
+      ],
+      "hipR": [
+        321,
+        479
+      ],
+      "kneeL": [
+        416,
+        489
+      ],
+      "kneeR": [
+        292,
+        521
+      ],
+      "footL": [
+        469,
+        507
+      ],
+      "footR": [
+        250,
+        560
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "run-02.png",
+    "sha256": "a17eccff77aaf8048a64155a450cd9ddc7b9e6bf40c5bdb640fa7e23c8b07fb0",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox_exclusive": [
+      7,
+      13,
+      609,
+      627
+    ],
+    "anchors": {
+      "root": [
+        318,
+        413
+      ],
+      "neck": [
+        315,
+        325
+      ],
+      "shoulderL": [
+        388,
+        353
+      ],
+      "shoulderR": [
+        273,
+        350
+      ],
+      "elbowL": [
+        413,
+        381
+      ],
+      "elbowR": [
+        252,
+        371
+      ],
+      "handL": [
+        438,
+        402
+      ],
+      "handR": [
+        228,
+        367
+      ],
+      "hipL": [
+        364,
+        469
+      ],
+      "hipR": [
+        304,
+        469
+      ],
+      "kneeL": [
+        406,
+        494
+      ],
+      "kneeR": [
+        252,
+        487
+      ],
+      "footL": [
+        441,
+        508
+      ],
+      "footR": [
+        200,
+        522
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "run-03.png",
+    "sha256": "6df21377e70ed65b28d5f657f25865c6d8d07d65be2ae19754e9619fba722155",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox_exclusive": [
+      25,
+      0,
+      627,
+      627
+    ],
+    "anchors": {
+      "root": [
+        351,
+        416
+      ],
+      "neck": [
+        344,
+        330
+      ],
+      "shoulderL": [
+        416,
+        351
+      ],
+      "shoulderR": [
+        301,
+        355
+      ],
+      "elbowL": [
+        426,
+        391
+      ],
+      "elbowR": [
+        283,
+        380
+      ],
+      "handL": [
+        412,
+        419
+      ],
+      "handR": [
+        262,
+        391
+      ],
+      "hipL": [
+        398,
+        477
+      ],
+      "hipR": [
+        337,
+        473
+      ],
+      "kneeL": [
+        448,
+        487
+      ],
+      "kneeR": [
+        315,
+        520
+      ],
+      "footL": [
+        480,
+        505
+      ],
+      "footR": [
+        265,
+        573
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "run-04.png",
+    "sha256": "4746dd30dd4396fcf79b4f07659dd55f21af62d08248bfe60dad437a9d5b49f2",
+    "size": [
+      627,
+      627
+    ],
+    "alpha_bbox_exclusive": [
+      1,
+      0,
+      605,
+      627
+    ],
+    "anchors": {
+      "root": [
+        323,
+        416
+      ],
+      "neck": [
+        319,
+        326
+      ],
+      "shoulderL": [
+        391,
+        351
+      ],
+      "shoulderR": [
+        273,
+        348
+      ],
+      "elbowL": [
+        412,
+        376
+      ],
+      "elbowR": [
+        251,
+        383
+      ],
+      "handL": [
+        437,
+        394
+      ],
+      "handR": [
+        212,
+        373
+      ],
+      "hipL": [
+        373,
+        473
+      ],
+      "hipR": [
+        308,
+        473
+      ],
+      "kneeL": [
+        416,
+        491
+      ],
+      "kneeR": [
+        273,
+        516
+      ],
+      "footL": [
+        448,
+        505
+      ],
+      "footR": [
+        219,
+        559
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "guard-01.png",
+    "sha256": "fc6e3382521a616606d16ea4f5016601f948d53d5dd5217c5bf5284af47fd5ee",
+    "size": [
+      543,
+      724
+    ],
+    "alpha_bbox_exclusive": [
+      0,
+      9,
+      543,
+      724
+    ],
+    "anchors": {
+      "root": [
+        280,
+        489
+      ],
+      "neck": [
+        263,
+        423
+      ],
+      "shoulderL": [
+        322,
+        447
+      ],
+      "shoulderR": [
+        215,
+        444
+      ],
+      "elbowL": [
+        358,
+        477
+      ],
+      "elbowR": [
+        191,
+        474
+      ],
+      "handL": [
+        376,
+        512
+      ],
+      "handR": [
+        182,
+        501
+      ],
+      "hipL": [
+        316,
+        539
+      ],
+      "hipR": [
+        236,
+        539
+      ],
+      "kneeL": [
+        343,
+        578
+      ],
+      "kneeR": [
+        218,
+        578
+      ],
+      "footL": [
+        361,
+        623
+      ],
+      "footR": [
+        197,
+        623
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "guard-02.png",
+    "sha256": "2b19ef9d467415eba73b1a6819fb9c67fa8f877086a4b7cae69a9166c6bca234",
+    "size": [
+      543,
+      724
+    ],
+    "alpha_bbox_exclusive": [
+      0,
+      23,
+      543,
+      724
+    ],
+    "anchors": {
+      "root": [
+        248,
+        473
+      ],
+      "neck": [
+        234,
+        417
+      ],
+      "shoulderL": [
+        295,
+        435
+      ],
+      "shoulderR": [
+        175,
+        429
+      ],
+      "elbowL": [
+        312,
+        461
+      ],
+      "elbowR": [
+        137,
+        423
+      ],
+      "handL": [
+        263,
+        447
+      ],
+      "handR": [
+        152,
+        403
+      ],
+      "hipL": [
+        289,
+        528
+      ],
+      "hipR": [
+        201,
+        528
+      ],
+      "kneeL": [
+        336,
+        569
+      ],
+      "kneeR": [
+        172,
+        572
+      ],
+      "footL": [
+        365,
+        619
+      ],
+      "footR": [
+        146,
+        619
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "guard-03.png",
+    "sha256": "c40aefde6cd7b3bc40db307e0a92f3ffc85670e5c864f8857a9baf5a7cc231a2",
+    "size": [
+      800,
+      800
+    ],
+    "alpha_bbox_exclusive": [
+      217,
+      175,
+      581,
+      703
+    ],
+    "anchors": {
+      "root": [
+        422,
+        540
+      ],
+      "neck": [
+        405,
+        474
+      ],
+      "shoulderL": [
+        460,
+        494
+      ],
+      "shoulderR": [
+        341,
+        485
+      ],
+      "elbowL": [
+        468,
+        520
+      ],
+      "elbowR": [
+        305,
+        476
+      ],
+      "handL": [
+        365,
+        501
+      ],
+      "handR": [
+        325,
+        472
+      ],
+      "hipL": [
+        473,
+        591
+      ],
+      "hipR": [
+        367,
+        591
+      ],
+      "kneeL": [
+        510,
+        637
+      ],
+      "kneeR": [
+        330,
+        637
+      ],
+      "footL": [
+        541,
+        679
+      ],
+      "footR": [
+        314,
+        679
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "guard-04.png",
+    "sha256": "b46abe764e099b079f874adaa82c873058957a3472bb78a66c2fde5f6387009b",
+    "size": [
+      800,
+      800
+    ],
+    "alpha_bbox_exclusive": [
+      142,
+      174,
+      624,
+      709
+    ],
+    "anchors": {
+      "root": [
+        445,
+        544
+      ],
+      "neck": [
+        432,
+        479
+      ],
+      "shoulderL": [
+        483,
+        497
+      ],
+      "shoulderR": [
+        365,
+        493
+      ],
+      "elbowL": [
+        497,
+        526
+      ],
+      "elbowR": [
+        332,
+        486
+      ],
+      "handL": [
+        390,
+        511
+      ],
+      "handR": [
+        347,
+        482
+      ],
+      "hipL": [
+        497,
+        598
+      ],
+      "hipR": [
+        396,
+        598
+      ],
+      "kneeL": [
+        539,
+        644
+      ],
+      "kneeR": [
+        356,
+        642
+      ],
+      "footL": [
+        573,
+        684
+      ],
+      "footR": [
+        336,
+        684
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "attack-01.png",
+    "sha256": "aac850cd2d74597c1687f766a6c4bc47428ac410d4bfac084b5ff9131457003d",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      369,
+      540,
+      654,
+      820
+    ],
+    "anchors": {
+      "root": [
+        483,
+        737
+      ],
+      "neck": [
+        498,
+        698
+      ],
+      "shoulderL": [
+        521,
+        717
+      ],
+      "shoulderR": [
+        454,
+        712
+      ],
+      "elbowL": [
+        535,
+        735
+      ],
+      "elbowR": [
+        436,
+        726
+      ],
+      "handL": [
+        548,
+        748
+      ],
+      "handR": [
+        424,
+        738
+      ],
+      "hipL": [
+        506,
+        754
+      ],
+      "hipR": [
+        460,
+        752
+      ],
+      "kneeL": [
+        523,
+        777
+      ],
+      "kneeR": [
+        428,
+        777
+      ],
+      "footL": [
+        529,
+        799
+      ],
+      "footR": [
+        405,
+        799
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "attack-02.png",
+    "sha256": "87d32eddecf2ee4893c26f4bb7c26cfdbd866b2cbc0f5495e1e274b6a67320fd",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      357,
+      525,
+      666,
+      820
+    ],
+    "anchors": {
+      "root": [
+        493,
+        729
+      ],
+      "neck": [
+        497,
+        698
+      ],
+      "shoulderL": [
+        522,
+        711
+      ],
+      "shoulderR": [
+        468,
+        707
+      ],
+      "elbowL": [
+        519,
+        726
+      ],
+      "elbowR": [
+        454,
+        717
+      ],
+      "handL": [
+        484,
+        711
+      ],
+      "handR": [
+        447,
+        701
+      ],
+      "hipL": [
+        513,
+        754
+      ],
+      "hipR": [
+        470,
+        754
+      ],
+      "kneeL": [
+        526,
+        780
+      ],
+      "kneeR": [
+        437,
+        780
+      ],
+      "footL": [
+        535,
+        803
+      ],
+      "footR": [
+        410,
+        802
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "attack-03.png",
+    "sha256": "e2832143bf91559bd0939a99b8724cfa442dc730d6bc17625c878da83febceea",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      292,
+      525,
+      732,
+      820
+    ],
+    "anchors": {
+      "root": [
+        481,
+        730
+      ],
+      "neck": [
+        501,
+        686
+      ],
+      "shoulderL": [
+        521,
+        703
+      ],
+      "shoulderR": [
+        455,
+        697
+      ],
+      "elbowL": [
+        530,
+        723
+      ],
+      "elbowR": [
+        468,
+        717
+      ],
+      "handL": [
+        534,
+        732
+      ],
+      "handR": [
+        492,
+        719
+      ],
+      "hipL": [
+        497,
+        752
+      ],
+      "hipR": [
+        450,
+        747
+      ],
+      "kneeL": [
+        508,
+        772
+      ],
+      "kneeR": [
+        418,
+        767
+      ],
+      "footL": [
+        514,
+        785
+      ],
+      "footR": [
+        396,
+        776
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "attack-04.png",
+    "sha256": "7b242c7ac8c2b8a5dc2c6bc0c78f5e3ce5ded0e7b77e1089cdcbcb3fdf5d803e",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      264,
+      502,
+      760,
+      820
+    ],
+    "anchors": {
+      "root": [
+        471,
+        706
+      ],
+      "neck": [
+        489,
+        665
+      ],
+      "shoulderL": [
+        510,
+        682
+      ],
+      "shoulderR": [
+        444,
+        678
+      ],
+      "elbowL": [
+        522,
+        702
+      ],
+      "elbowR": [
+        448,
+        700
+      ],
+      "handL": [
+        533,
+        715
+      ],
+      "handR": [
+        479,
+        694
+      ],
+      "hipL": [
+        491,
+        733
+      ],
+      "hipR": [
+        438,
+        729
+      ],
+      "kneeL": [
+        508,
+        752
+      ],
+      "kneeR": [
+        407,
+        750
+      ],
+      "footL": [
+        512,
+        768
+      ],
+      "footR": [
+        380,
+        766
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "magic-01.png",
+    "sha256": "71985d9c15a4c19508312553c4f1ccd858dee8f1ff39770dbcd814acff169820",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      297,
+      189,
+      733,
+      824
+    ],
+    "anchors": {
+      "root": [
+        533,
+        631
+      ],
+      "neck": [
+        533,
+        533
+      ],
+      "shoulderL": [
+        589,
+        559
+      ],
+      "shoulderR": [
+        461,
+        559
+      ],
+      "elbowL": [
+        614,
+        602
+      ],
+      "elbowR": [
+        431,
+        585
+      ],
+      "handL": [
+        640,
+        644
+      ],
+      "handR": [
+        388,
+        542
+      ],
+      "hipL": [
+        567,
+        674
+      ],
+      "hipR": [
+        499,
+        674
+      ],
+      "kneeL": [
+        602,
+        730
+      ],
+      "kneeR": [
+        461,
+        730
+      ],
+      "footL": [
+        619,
+        798
+      ],
+      "footR": [
+        431,
+        798
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "magic-02.png",
+    "sha256": "5857707504201313edc06750d5d059891ba414e3e21c952e3668bbe4bd0e7ecf",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      230,
+      189,
+      805,
+      844
+    ],
+    "anchors": {
+      "root": [
+        533,
+        619
+      ],
+      "neck": [
+        533,
+        529
+      ],
+      "shoulderL": [
+        589,
+        555
+      ],
+      "shoulderR": [
+        469,
+        555
+      ],
+      "elbowL": [
+        623,
+        593
+      ],
+      "elbowR": [
+        431,
+        576
+      ],
+      "handL": [
+        653,
+        610
+      ],
+      "handR": [
+        388,
+        538
+      ],
+      "hipL": [
+        576,
+        670
+      ],
+      "hipR": [
+        491,
+        670
+      ],
+      "kneeL": [
+        610,
+        725
+      ],
+      "kneeR": [
+        461,
+        725
+      ],
+      "footL": [
+        640,
+        777
+      ],
+      "footR": [
+        422,
+        777
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "magic-03.png",
+    "sha256": "1e729031c557614ac0225684f96fd78a3c80740ef941f17cd1cb29e713253ec7",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      93,
+      189,
+      910,
+      824
+    ],
+    "anchors": {
+      "root": [
+        721,
+        627
+      ],
+      "neck": [
+        708,
+        533
+      ],
+      "shoulderL": [
+        772,
+        559
+      ],
+      "shoulderR": [
+        644,
+        555
+      ],
+      "elbowL": [
+        806,
+        597
+      ],
+      "elbowR": [
+        593,
+        546
+      ],
+      "handL": [
+        845,
+        623
+      ],
+      "handR": [
+        546,
+        533
+      ],
+      "hipL": [
+        759,
+        678
+      ],
+      "hipR": [
+        678,
+        678
+      ],
+      "kneeL": [
+        789,
+        730
+      ],
+      "kneeR": [
+        623,
+        734
+      ],
+      "footL": [
+        823,
+        794
+      ],
+      "footR": [
+        567,
+        798
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "potion-01.png",
+    "sha256": "1118f5767138e8b6029ffeec4b86e926fd604ef8e895e6fceea0dfe3ca5870c7",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      347,
+      193,
+      729,
+      827
+    ],
+    "anchors": {
+      "root": [
+        538,
+        623
+      ],
+      "neck": [
+        538,
+        525
+      ],
+      "shoulderL": [
+        585,
+        550
+      ],
+      "shoulderR": [
+        486,
+        550
+      ],
+      "elbowL": [
+        619,
+        585
+      ],
+      "elbowR": [
+        457,
+        585
+      ],
+      "handL": [
+        585,
+        585
+      ],
+      "handR": [
+        495,
+        585
+      ],
+      "hipL": [
+        580,
+        678
+      ],
+      "hipR": [
+        495,
+        678
+      ],
+      "kneeL": [
+        606,
+        734
+      ],
+      "kneeR": [
+        469,
+        734
+      ],
+      "footL": [
+        623,
+        798
+      ],
+      "footR": [
+        444,
+        798
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "potion-02.png",
+    "sha256": "4a835bf1899ef1bd79aa82c6df40a35d91f7b8ca260c59ce2f7075078a373af2",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      242,
+      189,
+      850,
+      862
+    ],
+    "anchors": {
+      "root": [
+        555,
+        623
+      ],
+      "neck": [
+        555,
+        529
+      ],
+      "shoulderL": [
+        606,
+        555
+      ],
+      "shoulderR": [
+        503,
+        555
+      ],
+      "elbowL": [
+        636,
+        585
+      ],
+      "elbowR": [
+        469,
+        585
+      ],
+      "handL": [
+        614,
+        585
+      ],
+      "handR": [
+        503,
+        585
+      ],
+      "hipL": [
+        597,
+        678
+      ],
+      "hipR": [
+        512,
+        678
+      ],
+      "kneeL": [
+        619,
+        730
+      ],
+      "kneeR": [
+        499,
+        730
+      ],
+      "footL": [
+        636,
+        785
+      ],
+      "footR": [
+        478,
+        785
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "potion-03.png",
+    "sha256": "13e8fbf8af5d576029151ac4aab4d22a81ff967ef4d2417a104fa003acd52a22",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      166,
+      151,
+      885,
+      866
+    ],
+    "anchors": {
+      "root": [
+        508,
+        636
+      ],
+      "neck": [
+        508,
+        533
+      ],
+      "shoulderL": [
+        559,
+        559
+      ],
+      "shoulderR": [
+        457,
+        559
+      ],
+      "elbowL": [
+        610,
+        585
+      ],
+      "elbowR": [
+        410,
+        585
+      ],
+      "handL": [
+        649,
+        555
+      ],
+      "handR": [
+        371,
+        555
+      ],
+      "hipL": [
+        555,
+        683
+      ],
+      "hipR": [
+        469,
+        683
+      ],
+      "kneeL": [
+        593,
+        734
+      ],
+      "kneeR": [
+        435,
+        734
+      ],
+      "footL": [
+        614,
+        789
+      ],
+      "footR": [
+        418,
+        789
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "skill-01.png",
+    "sha256": "369a9f88fc15172d49684505232f79804da5a92cb86f7b846109d9f3f8ec8c99",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      286,
+      317,
+      725,
+      685
+    ],
+    "anchors": {
+      "root": [
+        542,
+        614
+      ],
+      "neck": [
+        589,
+        555
+      ],
+      "shoulderL": [
+        619,
+        567
+      ],
+      "shoulderR": [
+        538,
+        567
+      ],
+      "elbowL": [
+        619,
+        610
+      ],
+      "elbowR": [
+        495,
+        597
+      ],
+      "handL": [
+        597,
+        631
+      ],
+      "handR": [
+        465,
+        623
+      ],
+      "hipL": [
+        555,
+        636
+      ],
+      "hipR": [
+        503,
+        636
+      ],
+      "kneeL": [
+        567,
+        661
+      ],
+      "kneeR": [
+        448,
+        649
+      ],
+      "footL": [
+        589,
+        670
+      ],
+      "footR": [
+        401,
+        670
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": [
+      "shoulderL"
+    ]
+  },
+  {
+    "file": "skill-02.png",
+    "sha256": "8571653c1803759e4afe499990869486053fbb94457aeee75b8d4f9f23dab19b",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      248,
+      317,
+      788,
+      694
+    ],
+    "anchors": {
+      "root": [
+        529,
+        606
+      ],
+      "neck": [
+        585,
+        550
+      ],
+      "shoulderL": [
+        614,
+        563
+      ],
+      "shoulderR": [
+        525,
+        563
+      ],
+      "elbowL": [
+        627,
+        597
+      ],
+      "elbowR": [
+        474,
+        538
+      ],
+      "handL": [
+        644,
+        619
+      ],
+      "handR": [
+        427,
+        516
+      ],
+      "hipL": [
+        555,
+        636
+      ],
+      "hipR": [
+        495,
+        636
+      ],
+      "kneeL": [
+        585,
+        666
+      ],
+      "kneeR": [
+        439,
+        657
+      ],
+      "footL": [
+        606,
+        674
+      ],
+      "footR": [
+        393,
+        674
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "skill-03.png",
+    "sha256": "67e4afe05d127cd20c2740085c238f2a6fd6e35a499e9bea2a7bc84898ed6232",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      242,
+      316,
+      782,
+      695
+    ],
+    "anchors": {
+      "root": [
+        546,
+        606
+      ],
+      "neck": [
+        585,
+        550
+      ],
+      "shoulderL": [
+        623,
+        563
+      ],
+      "shoulderR": [
+        529,
+        563
+      ],
+      "elbowL": [
+        623,
+        606
+      ],
+      "elbowR": [
+        474,
+        555
+      ],
+      "handL": [
+        606,
+        627
+      ],
+      "handR": [
+        431,
+        542
+      ],
+      "hipL": [
+        563,
+        636
+      ],
+      "hipR": [
+        512,
+        636
+      ],
+      "kneeL": [
+        589,
+        670
+      ],
+      "kneeR": [
+        469,
+        657
+      ],
+      "footL": [
+        619,
+        678
+      ],
+      "footR": [
+        444,
+        674
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": [
+      "shoulderL"
+    ]
+  },
+  {
+    "file": "skill-04.png",
+    "sha256": "22ed79c7d177783a608ee4c4fb96ee97fb05629b53b1c6739ba96e1e626bce29",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      275,
+      317,
+      754,
+      694
+    ],
+    "anchors": {
+      "root": [
+        546,
+        610
+      ],
+      "neck": [
+        576,
+        555
+      ],
+      "shoulderL": [
+        619,
+        567
+      ],
+      "shoulderR": [
+        521,
+        567
+      ],
+      "elbowL": [
+        636,
+        606
+      ],
+      "elbowR": [
+        474,
+        589
+      ],
+      "handL": [
+        614,
+        627
+      ],
+      "handR": [
+        444,
+        602
+      ],
+      "hipL": [
+        585,
+        640
+      ],
+      "hipR": [
+        508,
+        640
+      ],
+      "kneeL": [
+        602,
+        666
+      ],
+      "kneeR": [
+        461,
+        666
+      ],
+      "footL": [
+        623,
+        683
+      ],
+      "footR": [
+        401,
+        683
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": [
+      "shoulderL",
+      "kneeR"
+    ]
+  },
+  {
+    "file": "awaken-01.png",
+    "sha256": "2e6a7f8baceb224a9bf053071572c585c893e65b937b50ad0d374f735ff20fa9",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      424,
+      550,
+      599,
+      820
+    ],
+    "anchors": {
+      "root": [
+        512,
+        717
+      ],
+      "neck": [
+        512,
+        678
+      ],
+      "shoulderL": [
+        533,
+        691
+      ],
+      "shoulderR": [
+        491,
+        691
+      ],
+      "elbowL": [
+        542,
+        708
+      ],
+      "elbowR": [
+        482,
+        708
+      ],
+      "handL": [
+        546,
+        721
+      ],
+      "handR": [
+        478,
+        721
+      ],
+      "hipL": [
+        529,
+        734
+      ],
+      "hipR": [
+        495,
+        734
+      ],
+      "kneeL": [
+        538,
+        759
+      ],
+      "kneeR": [
+        486,
+        759
+      ],
+      "footL": [
+        546,
+        785
+      ],
+      "footR": [
+        478,
+        785
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "awaken-02.png",
+    "sha256": "efdf3500fc79674a8673ece3e8f64ed4d7c09988ba61d24efffc7cd86da9199d",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      389,
+      546,
+      634,
+      820
+    ],
+    "anchors": {
+      "root": [
+        508,
+        717
+      ],
+      "neck": [
+        508,
+        678
+      ],
+      "shoulderL": [
+        529,
+        691
+      ],
+      "shoulderR": [
+        486,
+        691
+      ],
+      "elbowL": [
+        538,
+        708
+      ],
+      "elbowR": [
+        478,
+        708
+      ],
+      "handL": [
+        542,
+        721
+      ],
+      "handR": [
+        474,
+        721
+      ],
+      "hipL": [
+        525,
+        734
+      ],
+      "hipR": [
+        491,
+        734
+      ],
+      "kneeL": [
+        533,
+        759
+      ],
+      "kneeR": [
+        482,
+        759
+      ],
+      "footL": [
+        542,
+        785
+      ],
+      "footR": [
+        474,
+        785
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "awaken-03.png",
+    "sha256": "3cd1f2b5aaee7cc457ae029b10af9d304e0efe1068035329c1b964771f9c3f21",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      372,
+      551,
+      652,
+      820
+    ],
+    "anchors": {
+      "root": [
+        521,
+        717
+      ],
+      "neck": [
+        521,
+        678
+      ],
+      "shoulderL": [
+        542,
+        691
+      ],
+      "shoulderR": [
+        499,
+        691
+      ],
+      "elbowL": [
+        550,
+        708
+      ],
+      "elbowR": [
+        491,
+        708
+      ],
+      "handL": [
+        555,
+        721
+      ],
+      "handR": [
+        486,
+        721
+      ],
+      "hipL": [
+        538,
+        734
+      ],
+      "hipR": [
+        503,
+        734
+      ],
+      "kneeL": [
+        546,
+        759
+      ],
+      "kneeR": [
+        495,
+        759
+      ],
+      "footL": [
+        555,
+        785
+      ],
+      "footR": [
+        486,
+        785
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "awaken-04.png",
+    "sha256": "4cae395e042cf2f0cd50e76645dc6d3a51932a003a398ed0985edbc61671d27f",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      377,
+      562,
+      646,
+      820
+    ],
+    "anchors": {
+      "root": [
+        512,
+        713
+      ],
+      "neck": [
+        512,
+        674
+      ],
+      "shoulderL": [
+        533,
+        687
+      ],
+      "shoulderR": [
+        491,
+        687
+      ],
+      "elbowL": [
+        542,
+        704
+      ],
+      "elbowR": [
+        482,
+        704
+      ],
+      "handL": [
+        546,
+        717
+      ],
+      "handR": [
+        478,
+        717
+      ],
+      "hipL": [
+        529,
+        730
+      ],
+      "hipR": [
+        495,
+        730
+      ],
+      "kneeL": [
+        538,
+        755
+      ],
+      "kneeR": [
+        486,
+        755
+      ],
+      "footL": [
+        546,
+        781
+      ],
+      "footR": [
+        478,
+        781
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "awaken-05.png",
+    "sha256": "4d5ef2284a017ec243dd66c68b865380cedb849187e76536afb70f66a04fdedb",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      352,
+      536,
+      672,
+      820
+    ],
+    "anchors": {
+      "root": [
+        512,
+        708
+      ],
+      "neck": [
+        512,
+        670
+      ],
+      "shoulderL": [
+        533,
+        683
+      ],
+      "shoulderR": [
+        491,
+        683
+      ],
+      "elbowL": [
+        542,
+        700
+      ],
+      "elbowR": [
+        482,
+        700
+      ],
+      "handL": [
+        546,
+        713
+      ],
+      "handR": [
+        478,
+        713
+      ],
+      "hipL": [
+        529,
+        725
+      ],
+      "hipR": [
+        495,
+        725
+      ],
+      "kneeL": [
+        538,
+        751
+      ],
+      "kneeR": [
+        486,
+        751
+      ],
+      "footL": [
+        546,
+        777
+      ],
+      "footR": [
+        478,
+        777
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  },
+  {
+    "file": "awaken-06.png",
+    "sha256": "8a6f61ebbc1d9cac58b83b058f475ba17acfd311ff204aceba780969eb90b9ea",
+    "size": [
+      1024,
+      1024
+    ],
+    "alpha_bbox_exclusive": [
+      306,
+      523,
+      717,
+      820
+    ],
+    "anchors": {
+      "root": [
+        512,
+        695
+      ],
+      "neck": [
+        512,
+        657
+      ],
+      "shoulderL": [
+        533,
+        670
+      ],
+      "shoulderR": [
+        491,
+        670
+      ],
+      "elbowL": [
+        542,
+        687
+      ],
+      "elbowR": [
+        482,
+        687
+      ],
+      "handL": [
+        546,
+        700
+      ],
+      "handR": [
+        478,
+        700
+      ],
+      "hipL": [
+        529,
+        713
+      ],
+      "hipR": [
+        495,
+        713
+      ],
+      "kneeL": [
+        538,
+        738
+      ],
+      "kneeR": [
+        486,
+        738
+      ],
+      "footL": [
+        546,
+        764
+      ],
+      "footR": [
+        478,
+        764
+      ]
+    },
+    "status": "provisional",
+    "transparent_points": []
+  }
+]

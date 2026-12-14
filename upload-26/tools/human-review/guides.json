@@ -1,0 +1,388 @@
+{
+  "walk-01.png": {
+    "width": 630,
+    "height": 623,
+    "center": 334.5,
+    "crown": 20,
+    "ground": 540,
+    "outer": 0,
+    "edge": 0
+  },
+  "walk-02.png": {
+    "width": 631,
+    "height": 623,
+    "center": 300.0,
+    "crown": 20,
+    "ground": 542,
+    "outer": 0,
+    "edge": 0
+  },
+  "walk-03.png": {
+    "width": 630,
+    "height": 624,
+    "center": 334.5,
+    "crown": 20,
+    "ground": 542,
+    "outer": 0,
+    "edge": 0
+  },
+  "walk-04.png": {
+    "width": 631,
+    "height": 624,
+    "center": 301.5,
+    "crown": 20,
+    "ground": 542,
+    "outer": 0,
+    "edge": 0
+  },
+  "run-01.png": {
+    "width": 627,
+    "height": 627,
+    "center": 328.0,
+    "crown": 18,
+    "ground": 601,
+    "outer": 0,
+    "edge": 0
+  },
+  "run-02.png": {
+    "width": 627,
+    "height": 627,
+    "center": 299.5,
+    "crown": 19,
+    "ground": 566,
+    "outer": 0,
+    "edge": 0
+  },
+  "run-03.png": {
+    "width": 627,
+    "height": 627,
+    "center": 336.0,
+    "crown": 20,
+    "ground": 618,
+    "outer": 0,
+    "edge": 0
+  },
+  "run-04.png": {
+    "width": 627,
+    "height": 627,
+    "center": 303.0,
+    "crown": 20,
+    "ground": 604,
+    "outer": 0,
+    "edge": 0
+  },
+  "guard-01.png": {
+    "width": 543,
+    "height": 724,
+    "center": 268.0,
+    "crown": 114,
+    "ground": 647,
+    "outer": 0,
+    "edge": 0
+  },
+  "guard-02.png": {
+    "width": 543,
+    "height": 724,
+    "center": 233.0,
+    "crown": 112,
+    "ground": 643,
+    "outer": 0,
+    "edge": 0
+  },
+  "guard-03.png": {
+    "width": 800,
+    "height": 800,
+    "center": 400,
+    "ground": 700,
+    "edge": 0,
+    "estimated": true
+  },
+  "guard-04.png": {
+    "width": 800,
+    "height": 800,
+    "center": 425,
+    "ground": 700,
+    "edge": 0,
+    "estimated": true
+  },
+  "attack-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 482,
+    "ground": 816,
+    "estimated": true,
+    "bodyHeight": 255,
+    "source": "attack-01.png",
+    "scale": 0.16551724137931034
+  },
+  "attack-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 467,
+    "ground": 816,
+    "estimated": true,
+    "bodyHeight": 255,
+    "source": "attack-02.png",
+    "scale": 0.16551724137931034
+  },
+  "attack-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 475,
+    "ground": 782,
+    "estimated": true,
+    "bodyHeight": 255,
+    "source": "attack-03.png",
+    "scale": 0.16551724137931034
+  },
+  "attack-04.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 470,
+    "ground": 782,
+    "estimated": true,
+    "bodyHeight": 255,
+    "source": "attack-04.png",
+    "scale": 0.16551724137931034
+  },
+  "awaken-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 514,
+    "ground": 808,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-01.png",
+    "scale": 0.22748815165876776
+  },
+  "awaken-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 504,
+    "ground": 805,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-02.png",
+    "scale": 0.22748815165876776
+  },
+  "awaken-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 522,
+    "ground": 804,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-03.png",
+    "scale": 0.22748815165876776
+  },
+  "awaken-04.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 508,
+    "ground": 806,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-04.png",
+    "scale": 0.22748815165876776
+  },
+  "awaken-05.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 507,
+    "ground": 795,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-05.png",
+    "scale": 0.22748815165876776
+  },
+  "awaken-06.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 506,
+    "ground": 771,
+    "estimated": true,
+    "bodyHeight": 224,
+    "source": "awake-06.png",
+    "scale": 0.22748815165876776
+  },
+  "potion-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 544,
+    "ground": 826,
+    "estimated": true,
+    "bodyHeight": 610,
+    "source": "heal-01.png",
+    "scale": 0.11147540983606558
+  },
+  "potion-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 555,
+    "ground": 804,
+    "estimated": true,
+    "bodyHeight": 610,
+    "source": "heal-02.png",
+    "scale": 0.11147540983606558
+  },
+  "potion-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 516,
+    "ground": 805,
+    "estimated": true,
+    "bodyHeight": 610,
+    "source": "heal-03.png",
+    "scale": 0.11147540983606558
+  },
+  "idle-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-01.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-02.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-03.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-04.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-04.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-05.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-05.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-06.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-06.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-07.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-07.png",
+    "scale": 0.3655913978494624
+  },
+  "idle-08.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 512,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 186,
+    "source": "idle-08.png",
+    "scale": 0.3655913978494624
+  },
+  "magic-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 538,
+    "ground": 824,
+    "estimated": true,
+    "bodyHeight": 625,
+    "source": "magic-01.png",
+    "scale": 0.07729468599033816
+  },
+  "magic-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 537,
+    "ground": 800,
+    "estimated": true,
+    "bodyHeight": 625,
+    "source": "magic-02.png",
+    "scale": 0.07729468599033816
+  },
+  "magic-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 714,
+    "ground": 824,
+    "estimated": true,
+    "bodyHeight": 625,
+    "source": "magic-03.png",
+    "scale": 0.07729468599033816
+  },
+  "skill-01.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 520,
+    "ground": 685,
+    "estimated": true,
+    "bodyHeight": 370,
+    "source": "skill-01.png",
+    "scale": 0.17142857142857143
+  },
+  "skill-02.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 521,
+    "ground": 694,
+    "estimated": true,
+    "bodyHeight": 370,
+    "source": "skill-02.png",
+    "scale": 0.17142857142857143
+  },
+  "skill-03.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 522,
+    "ground": 695,
+    "estimated": true,
+    "bodyHeight": 370,
+    "source": "skill-03.png",
+    "scale": 0.17142857142857143
+  },
+  "skill-04.png": {
+    "width": 1024,
+    "height": 1024,
+    "center": 522,
+    "ground": 695,
+    "estimated": true,
+    "bodyHeight": 370,
+    "source": "skill-04.png",
+    "scale": 0.17142857142857143
+  }
+}
