@@ -2,7 +2,7 @@ const fs=require('node:fs/promises');
 const B=require('./backup');
 const L=require('./launch');
 const marker='launchCleanupV42';
-const protectedNames=new Map([['hook','hook'],['らいおうだいすき','らいさんがりゅー']]);
+const protectedNames=new Map([['[redacted-0]','[redacted-0]'],['[redacted-1]','[redacted-2]']]);
 function check(db){B.validate(db);for(const [name,char] of protectedNames){const u=db.users.find(x=>x.username.toLowerCase()===name);if(!u||u.character?.name!==char)throw Error('保護対象のアカウントまたはキャラクターが一致しません');}}
 function plan(db){check(db);return {format:1,ids:db[marker]?[]:L.plan(db),protected:db.users.filter(u=>protectedNames.has(u.username.toLowerCase())).map(u=>({id:u.id,username:u.username})),createdAt:new Date().toISOString()};}
 function apply(db,p){if(db[marker])return 0;check(db);if(p?.format!==1||!Array.isArray(p.ids)||!Array.isArray(p.protected)||p.protected.length!==2||p.ids.some(id=>!Number.isSafeInteger(id)))throw Error('Invalid plan');const current=plan(db);if(current.protected.some(u=>!p.protected.some(v=>v.id===u.id&&v.username===u.username)))throw Error('Protected identity changed');const ids=p.ids.filter(id=>current.ids.includes(id));const old=db.launchCleanupV41;delete db.launchCleanupV41;const n=L.cleanup(db,ids);if(old!==undefined)db.launchCleanupV41=old;db[marker]={at:new Date().toISOString(),removed:n};return n;}

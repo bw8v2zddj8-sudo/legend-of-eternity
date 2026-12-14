@@ -1,0 +1,4 @@
+'use strict';
+const catalog={crystal:['晶洞の魔核','水晶の剣','main',0,1],ruins:['古代の石片','遺跡の盾','off',3,2],forest:['精霊樹の葉','樹海の外套','cloak',7,3],volcanic:['熔岩の結晶','灼熱の指輪','ring1',4,4]};
+function reward(c,m,r,source,log,makeItem,capacity){if(!c.world)return;const [name,gear,slot,family,element]=catalog[m.terrain];const bag=c.world.genesisMaterials??={};const id='maze44-'+m.terrain;const count=source==='hidden'?3:source==='treasure'?2:1;bag[id]={id,name,kind:'material',family,element,count:(bag[id]?.count||0)+count};log.push(`${name} ×${count}`);if(source==='hidden'&&c.equipment&&makeItem&&c.equipment.items.length>=capacity)log.push('装備袋が満杯のため装備は獲得できませんでした。');if(source==='hidden'&&c.equipment&&makeItem&&c.equipment.items.length<capacity){const rank=Math.min(6,2+Math.floor(m.floor/30));const item=makeItem(slot,rank,c.level,gear);c.equipment.items.push(item);log.push(`装備獲得：${gear} (${item.rarity})`);}}
+module.exports={catalog,reward};
