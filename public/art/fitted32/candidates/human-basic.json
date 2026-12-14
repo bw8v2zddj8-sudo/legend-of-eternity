@@ -1,0 +1,24 @@
+{
+  "status": "candidate-not-active",
+  "canvas": [
+    400,
+    768
+  ],
+  "sourceSize": [
+    212,
+    287
+  ],
+  "fit": "aspect-preserving crop and resize only",
+  "limitations": [
+    "original pose and proportions differ",
+    "no fitted armor layers",
+    "not wired into rendering"
+  ],
+  "edgeCleanup": {
+    "alphaThreshold": 5,
+    "mainComponentThreshold": 32,
+    "edgeMarginPixels": 2,
+    "removedPixels": 5137,
+    "preservedAlpha128AndAbove": true
+  }
+}
