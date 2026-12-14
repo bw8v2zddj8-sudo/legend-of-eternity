@@ -1,0 +1,151 @@
+# 42-E以前の記録索引
+
+残件は原文を保持。過去の完了報告と重複する項目も再確認までは閉じない。
+
+- [PART6_REMAINING.txt](PART6_REMAINING.txt) Part 6: independent high elf asset path, copied existing elf art to preserve base. Remaining: distinct illustrated variants if needed, long/tied hair, ear length, awakening, color mask quality, storage optimization, browser tests. Earlier outstanding items remain.
+- [PART7_REMAINING.txt](PART7_REMAINING.txt) Part 7: 125 dark elf hair/eye variants; approximate pixel masks, original ponytail base, no new hairstyles, skin or ears, awakening and browser tests pending. Original sprite has colored edge artifacts; final cleanup required. Earlier outstanding items remain.
+- [PART8_REMAINING.txt](PART8_REMAINING.txt) Part 8: 25 dwarf iris combinations, approximate pixel masks; beard length and hair color/style not implemented, awakening eye changes not implemented, edge artifacts inherited, browser tests pending. All previous remaining items still apply.
+- [PART9_REMAINING.txt](PART9_REMAINING.txt) 獣人: 髪型・髪色・耳・尻尾・毛色・覚醒未実装。瞳マスク精密化、左右対応確認、元画像の背景断片除去、ブラウザ検証、容量最適化が必要。
+- [PART10_REMAINING.txt](PART10_REMAINING.txt) 竜人：瞳の部分色変更25通り。髪型・髪色・角・鱗・翼形状・翼色・尻尾・覚醒未完成。図形重ねを停止。瞳マスク、背景輪郭、左右対応、ブラウザ検証、容量最適化が必要。
+- [PART11_REMAINING.txt](PART11_REMAINING.txt) 魔人：通常形態の左右瞳25通りを追加。髪型・髪色・角・翼形状・翼色・尻尾・覚醒未完成。元画像の背景断片、瞳マスク、左右対応、ブラウザ検証、容量最適化が必要。
+- [PART12_REMAINING.txt](PART12_REMAINING.txt) 天翼族：通常形態の左右瞳25通り。髪型・髪色・翼形状・翼色・光輪・覚醒未完成。元画像の背景断片、瞳マスク・左右対応、ブラウザ検証、容量最適化が必要。
+- [PART13_REMAINING.txt](PART13_REMAINING.txt) 堕天族：通常形態の左右瞳25通りを暫定実装。髪型・髪色・翼形状・翼色・光輪・覚醒未完成。元画像の背景断片と瞳マスク・左右対応の目視確認、ブラウザ検証、容量最適化が必要。
+- [PART14_REMAINING.txt](PART14_REMAINING.txt) 吸血鬼：通常短髪の左右瞳25通りを暫定実装。髪型・髪色・牙・覚醒、背景断片除去、瞳マスクと左右対応の確認、ブラウザ検証、容量最適化が必要。
+- [PART15_REMAINING.txt](PART15_REMAINING.txt) 鬼人：通常短髪の左右瞳25通りを暫定実装。髪型・髪色・角・覚醒、背景断片除去、瞳マスクと左右対応の確認、ブラウザ検証、容量最適化が必要。
+- [PART16_REMAINING.txt](PART16_REMAINING.txt) 精霊族：通常短髪の左右瞳25通り暫定実装。髪型・髪色・翼形状・翼色・覚醒、背景断片、瞳マスクと左右対応、ブラウザ検証、容量最適化が必要。
+- [PART17_REMAINING.txt](PART17_REMAINING.txt) 妖狐族：通常短髪の左右瞳25通り暫定実装。髪型・髪色・耳・尻尾・毛色・覚醒、背景断片、瞳マスクと左右対応、ブラウザ検証、容量最適化が必要。
+- [PART18_REMAINING.txt](PART18_REMAINING.txt) スライム：通常形態の体色4種・左右瞳5色の100通り暫定実装。核色、質感、体型、覚醒時の反映、輪郭・瞳マスクと左右対応の目視確認、ブラウザ検証、容量最適化が必要。
+- [PART19_REMAINING.txt](PART19_REMAINING.txt) 全15種族の画像パス選択を共通化。制作中の選択肢を明示。通常形態は未完成の髪型等を無視し既存の色変更画像を優先。覚醒・進化時は既存専用画像に戻るため外見設定反映は未完成。図形翼・光輪を廃止。真のパーツ合成、全種族の追加イラスト、保存API・ブラウザ検証、容量最適化、全過去残件の対応が必要。
+- [PART20_REMAINING.txt](PART20_REMAINING.txt) 通常種族は覚醒・進化時も選択済みの色変更画像を保持する暫定方式。専用覚醒イラストとのパーツ合成は未完成。HOOK専用形態画像の参照は維持し、左右瞳設定を紅・白に訂正（画像自体の変更なし）。既存キャラ編集プレビューに現在形態を反映。全画像パスの組み合わせ検証を実施。ブラウザ・DB保存実動作、全種族の未制作パーツ、透過輪郭、装備着用、容量最適化は残件。サーバー・セーブデータは変更なし。
+- [PART20_asset_test.js](PART20_asset_test.js) 
+- [PART21_test.js](PART21_test.js) 
+- [PART21_REMAINING.txt](PART21_REMAINING.txt) Part21: deterministic connected room graph, authenticated current-floor summary API. Existing dungeon unchanged. Movement, fog, saved exploration, rewards, boss battle and removing old 30-floor cap remain. Server index copied from original repository root; deployment compatibility not tested.
+- [PART22_REMAINING.txt](PART22_REMAINING.txt) Part22: 承認済みマップ参考画像から6素材を暫定抽出。背景断片・輪郭・部屋下部の欠落・既存の攻略済みマークの除去が必要。boss/trap/puzzle/stairsはencounterを仮参照。4地形別の専用素材、独立した宝箱・祭壇・階段、実際のマップ描画・移動は未実装。ブラウザ未検証。
+- [PART23_REMAINING.txt](PART23_REMAINING.txt) Part23: マップと隣接移動・保存フィールドを追加。戦闘・報酬・階段・隠し部屋の解放条件未連携。過去階層表示未実装。ブラウザ・DB実動作未検証。旧探索ボタンと30階制限は維持。素材は暫定。
+- [PART24_test.js](PART24_test.js) 
+- [PART24_REMAINING.txt](PART24_REMAINING.txt) Part24: 宝箱・祭壇・罠・仕掛け・隠し部屋の暫定イベント。隠し部屋は真の隠蔽未実装、罠解除は確定成功、仕掛けは余り問題のみ。報酬はGのみ。ブラウザ・DB実動作未検証。既存残件維持。
+- [PART25_test.js](PART25_test.js) 
+- [PART25_REMAINING.txt](PART25_REMAINING.txt) Part25: 連続戦闘（同時複数敵ではない）、既存戦闘関数連携。実DB・ブラウザ未検証。旧戦闘途中の移行、敗北時の帰還、過去階層保存、ボス専用能力、報酬バランスは残件。
+- [PART26_test.js](PART26_test.js) 
+- [PART26_REMAINING.txt](PART26_REMAINING.txt) Part26: 4地形の素材と装備を追加。既存の素材・装備表示を使用。専用魔物・新規イラスト・図鑑連携・素材用途は未実装。実サーバー・ブラウザ未検証。隠し部屋の装備報酬は暫定固定。
+- [PART27_test.js](PART27_test.js) 
+- [PART27_REMAINING.txt](PART27_REMAINING.txt) Part27 残件：専用ボス画像、固有能力の多様化、装備報酬、実サーバー・ブラウザ統合試験。world.js は元のGitHub ZIPから取得し変更。倍率・報酬は暫定。
+- [PART28_REMAINING.txt](PART28_REMAINING.txt) 基礎戦闘力は暫定式（装備・能力補正なし）。速度は第1階層のみ、離席時間含む。旧記録の補完なし。地形別・迷宮別ランキング未実装。ブラウザ・DB統合未検証。
+- [PART28_test.js](PART28_test.js) 
+- [PART29_REMAINING.txt](PART29_REMAINING.txt) Part29: 元GitHub ZIPに累積パッチを重ねてローカルNodeサーバー起動、既存7テストと累積7スクリプト合格。HTTP登録・キャラ作成・迷宮取得・不正移動拒否・ランキング・me・ログアウト・未認証拒否確認。バージョン表示とキャッシュキー更新。実ブラウザ、PostgreSQL、戦闘全経路、スマホ、負荷、既存本番データ移行は未検証。全残件ファイル維持。テスト用DBは配布しない。
+- [PART31_REMAINING.txt](PART31_REMAINING.txt) Part31: items43全36画像を確認。axe、green-potion、neckの明確な端の断片を除去。低アルファノイズを整理。元画像の欠損、内部の色抜け、他の断片、phantom43、自然な装着は未解決。ブラウザ未検証。
+- [PART32_01_REMAINING.txt](PART32_01_REMAINING.txt) Part32-01: 14スロットの装備参照とレイヤー解決基盤。実際の合成描画・素体・装着素材・外見設定との統合は未実装。既存の装備アイコン表示を維持。ブラウザ未検証。
+- [PART32_01_test.js](PART32_01_test.js) 
+- [PART33_02_A_test.js](PART33_02_A_test.js) 
+- [PART33_02_A.txt](PART33_02_A.txt) 
+- [PART33_NEW.txt](PART33_NEW.txt) 
+- [PART34_A.txt](PART34_A.txt) 
+- [PART35_F_test.js](PART35_F_test.js) 
+- [PART35_F_browser_test.py](PART35_F_browser_test.py) 
+- [PART35_C_REMAINING.txt](PART35_C_REMAINING.txt) 35-B基盤。青瞳試作から局所的な低彩度化で白瞳6枚を暫定作成。白瞳時の短髪フォールバック解除。45通りの参照を検証。瞳色の正確性、衣装統一、背景断片・輪郭、ブラウザ検証は未完了。35-B以前の残件を維持。サーバー・DB変更なし。
+- [PART35_D_test.js](PART35_D_test.js) 
+- [PART35_A_REMAINING.txt](PART35_A_REMAINING.txt) Part34-Eから35-Aを再構築。エルフ系3種族は短髪・髪色3・瞳5（左右同色）に限定。既存画像は保持。長髪・束ね髪各15枚×3種族、ハイエルフ独自デザイン、ブラウザ動作検証、Part34-Fの未復元差分、自然な装備装着は残件。サーバー・DB変更なし。次は35-B。
+- [PART35_F_browser_result.txt](PART35_F_browser_result.txt) 
+- [PART35_F_REMAINING.txt](PART35_F_REMAINING.txt) 35-F: 重複した種族分岐・旧案内文を削除。種族引数省略時のエルフ長髪参照を修正。JSキャッシュ版更新。135固有パス・portrait・フォーム選択・画像デコードを検証。ブラウザ試験は環境のERR_BLOCKED_BY_ADMINISTRATORにより未完了。ZIPは累積差分であり、server/index.jsの依存モジュールやpackage.jsonが含まれないため単独起動不可。既存の完全版へ統合して検証が必要。旧残件は全保持。透過・瞳・衣装・Part34-F復元、覚醒進化表示、装備着脱、セーブ互換性は未完了。次Part36ドワーフ・獣人。
+- [PART35_E_test.js](PART35_E_test.js) 
+- [PART35_D_REMAINING.txt](PART35_D_REMAINING.txt) ハイエルフ45枚を原画から暫定分割・透過し、独立参照と髪型選択を追加。原画の瞳色の正確性、切り出し境界・背景残留・輪郭・衣装整合は未検証・要修正。旧素材は保持。ブラウザ検証未実施。以前の残件を維持。サーバー・DB変更なし。
+- [PART35_E_REMAINING.txt](PART35_E_REMAINING.txt) ダークエルフ45枚を原画から暫定分割・透過。金髪は紫髪原画の部分色変換で暫定対応。瞳色・肌色・輪郭・隣接断片・衣装整合の目視修正が必要。ブラウザ未検証。旧素材・以前の残件を保持。サーバー・DB変更なし。
+- [PART35_B_REMAINING.txt](PART35_B_REMAINING.txt) Part35-A基盤。エルフ長髪・束ね髪各12枚を試作として追加。生成画像は既存衣装と異なる。背景除去・切り出し・色・輪郭は要目視修正。白瞳6枚は未生成（短髪にフォールバック）。ブラウザ未検証。35-A以前の残件は維持。サーバー・DB変更なし。
+- [PART35_F_paths.json](PART35_F_paths.json) 
+- [PART35_C_test.js](PART35_C_test.js) 
+- [PART35_B_test.js](PART35_B_test.js) 
+- [PART35_A_test.js](PART35_A_test.js) 
+- [PART36_A_test.js](PART36_A_test.js) 
+- [PART36_F_test.js](PART36_F_test.js) 
+- [PART36_E_REMAINING.txt](PART36_E_REMAINING.txt) 獣人45枚は原画の暫定切り出し。背景・隣接断片・耳尻尾の色・瞳色・輪郭・解像度は未検証。ブラウザ動作、保存互換性、依存ファイル補完、過去の残件は継続。
+- [PART36_A_REMAINING.txt](PART36_A_REMAINING.txt) 36-A: ドワーフ・獣人の既存各25枚（各25固有ハッシュ）を保持。現状は髪型・髪色が画像に反映されないため一時非表示。瞳5色・左右同色に表示を整理。目標各45通り（短髪・長髪・束ね髪×漆黒・銀・金×紅・白・蒼・金・緑）。ドワーフの髭・兜、獣人の耳・尾を維持。ドワーフの髪が兜で隠れるため新規原画が必要。両種族の背景断片修正、髪型・髪色素材制作、旧外見設定の保存互換性、ブラウザ試験は未完了。旧残件を全保持。累積差分ZIPで単独起動不可。次36-Bドワーフ素材制作。
+- [PART36_F_paths.json](PART36_F_paths.json) 
+- [PART36_F_results.txt](PART36_F_results.txt) 
+- [PART36_C_test.js](PART36_C_test.js) 
+- [PART36_F_REMAINING.txt](PART36_F_REMAINING.txt) Part36-F: 6種族270通りの画像参照・フォーム選択・portrait出力をVMで検証、Pillowで全画像のデコードとSHA256の一意性を確認。重複した到達不能なドワーフ・獣人分岐2箇所を削除。既存素材は変更なし。 未完了: 全種族の透過輪郭、背景残留、隣接断片、髪・瞳・耳・尻尾の色、衣装統一、高精細化、Part34-F未復元差分、ブラウザ実動作、保存互換性、覚醒・進化・装備連携。server/index.jsは ./online 欠落で起動不可。完全版への統合が必要。以前の残件ファイルはすべて保持。次はPart37-A（竜人・魔人の既存素材調査）。
+- [PART36_E_test.js](PART36_E_test.js) 
+- [PART36_C_REMAINING.txt](PART36_C_REMAINING.txt) 36-C: ドワーフ45枚を原画から暫定切り出し、外見選択と参照を追加。旧素材保持。隣接素材断片・背景・瞳色・髪型（編み髪を束ね髪として使用）・画質の目視修正、ブラウザ検証、保存互換性、依存ファイル補完は未完了。旧残件全保持。次36-D獣人原画。
+- [PART37_E_paths.json](PART37_E_paths.json) 
+- [PART37_F_image_test.py](PART37_F_image_test.py) 
+- [PART37_C_REMAINING.txt](PART37_C_REMAINING.txt) 竜人45枚を原画から暫定切り出し・透過処理。髪型髪色選択を有効化。輪郭、隣接断片、瞳色、角翼尻尾、衣装統一、高精細化は未検証・要修正。ブラウザ、セーブ互換性、./online 欠落は継続残件。既存残件保持。次37-D魔人原画。
+- [PART37_F_paths.json](PART37_F_paths.json) 
+- [PART37_E_test.js](PART37_E_test.js) 
+- [PART37_A_test.js](PART37_A_test.js) 
+- [PART37_F_test.js](PART37_F_test.js) 
+- [PART37_A_REMAINING.txt](PART37_A_REMAINING.txt) Part37-A: 竜人・魔人の既存各25枚を保持。瞳5色・左右同色に整理し、未反映の髪型・髪色を一時非表示。目標各45通り。新規原画、透過修正、種族固有特徴の確認、旧設定との保存互換性、ブラウザ試験は未完了。旧残件を保持。累積差分ZIPで単独起動不可（./online 欠落）。次37-B竜人原画制作。
+- [PART37_E_REMAINING.txt](PART37_E_REMAINING.txt) 魔人45枚を原画から暫定切り出し・透過処理。髪型髪色選択を有効化。輪郭、隣接断片、瞳色、魔角・紋様、衣装統一、高精細化は未検証・要修正。ブラウザ、セーブ互換性、./online 欠落は継続残件。既存残件保持。次37-F統合検証。
+- [PART37_F_REMAINING.txt](PART37_F_REMAINING.txt) Part37-F: 8種族360通りの参照・portrait・選択フォームをVMで検証。全360画像のデコード、SHA256一意性、透明画素の存在を確認。public/js と server のJS構文検査合格。既存ゲームコード・画像は変更なし。 未完了: 透過輪郭・背景残留・隣接断片、髪色・瞳・種族装飾の精度、衣装統一・高精細化、Part34-F未復元差分、ブラウザ実動作、セーブ互換性、覚醒進化装備連携。server/index.js は ./online 欠落で起動不可。他の依存ファイルも不足の可能性。完全版への統合が必要。以前の残件ファイルは保持。次はPart38-A 天翼族・堕天族の既存素材調査。
+- [PART37_F_results.txt](PART37_F_results.txt) 
+- [PART37_C_paths.json](PART37_C_paths.json) 
+- [PART37_C_test.js](PART37_C_test.js) 
+- [PART38_F_paths.json](PART38_F_paths.json) 
+- [PART38_C_paths.json](PART38_C_paths.json) 
+- [PART38_C_results.txt](PART38_C_results.txt) 
+- [PART38_F_REMAINING.txt](PART38_F_REMAINING.txt) Part38-F: 10種族450通りの画像参照・portrait・選択フォームをVMで再検証。画像デコード・SHA256一意性・透明画素の存在を検証。ゲームコードと素材は変更なし。以前の残件ファイルを全て保持。 未完了: 天翼族・堕天族の翼欠け・光輪・隣接断片、全種族の透過輪郭・背景残留、髪色・瞳・装飾の精度、衣装統一・高精細化、Part34-F未復元差分、ブラウザ実動作、セーブ互換性、覚醒進化装備連携、サーバー依存ファイル補完。次はPart39-A 吸血鬼・鬼人の既存素材調査。
+- [PART38_F_test.js](PART38_F_test.js) 
+- [PART38_A_REMAINING.txt](PART38_A_REMAINING.txt) Part38-A: 天翼族・堕天族の既存各25枚を保持。瞳5色・左右同色に整理。未対応の髪型・髪色は一時非表示。各45通りの新規原画、透過修正、旧設定との保存互換性、ブラウザ検証は未完了。旧残件を保持。./online 欠落は未解消。次38-B天翼族原画制作。
+- [PART38_E_REMAINING.txt](PART38_E_REMAINING.txt) 堕天族45枚を暫定切り出し・透過処理。翼の欠け・隣接翼混入、光輪、瞳色、背景残留、衣装統一、高精細化は未検証・要修正。ブラウザ・セーブ互換性・./online 欠落は継続残件。既存残件保持。次38-F統合検証。
+- [PART38_A_test.js](PART38_A_test.js) 
+- [PART38_E_paths.json](PART38_E_paths.json) 
+- [PART38_E_test.js](PART38_E_test.js) 
+- [PART38_C_test.js](PART38_C_test.js) 
+- [PART38_C_REMAINING.txt](PART38_C_REMAINING.txt) 天翼族45枚を暫定切り出し・透過処理。翼の欠け・隣接翼混入、光輪、瞳色、背景残留、衣装統一、高精細化は未検証・要修正。ブラウザ・セーブ互換性・./online 欠落は継続残件。既存残件保持。次38-D堕天族原画制作。
+- [PART38_F_image_test.py](PART38_F_image_test.py) 
+- [PART38_E_results.txt](PART38_E_results.txt) 
+- [PART38_A_results.txt](PART38_A_results.txt) 
+- [PART38_F_results.txt](PART38_F_results.txt) 
+- [PART39_A_test.js](PART39_A_test.js) 
+- [PART39_C_results.txt](PART39_C_results.txt) 
+- [PART39_C_REMAINING.txt](PART39_C_REMAINING.txt) 吸血鬼45枚を暫定切り出し・透過処理。外套の欠け・隣接素材・装飾枠混入、牙、瞳色、背景残留、衣装統一、高精細化は未検証・要修正。ブラウザ・セーブ互換性・./online 欠落は継続残件。既存残件保持。次39-D鬼人原画制作。
+- [PART39_F_paths.json](PART39_F_paths.json) 
+- [PART39_F_results.txt](PART39_F_results.txt) 
+- [PART39_A_REMAINING.txt](PART39_A_REMAINING.txt) Part39-A: 吸血鬼・鬼人の既存50枚を保持。瞳5色・左右同色に整理、未対応の髪型・髪色を非表示。各45通りの新規原画、透過・色精度、保存互換性、ブラウザ検証は未完了。旧残件を保持。./online 欠落は未解消。次39-B吸血鬼原画制作。
+- [PART39_E_test.js](PART39_E_test.js) 
+- [PART39_C_test.js](PART39_C_test.js) 
+- [PART39_F_test.js](PART39_F_test.js) 
+- [PART39_E_REMAINING.txt](PART39_E_REMAINING.txt) 鬼人45枚を暫定切り出し・透過処理。鬼角の欠け・隣接素材・装飾枠混入、瞳色、背景残留、衣装統一、高精細化は未検証・要修正。ブラウザ・セーブ互換性・./online 欠落は継続残件。既存残件保持。次39-F統合検証。
+- [PART39_F_REMAINING.txt](PART39_F_REMAINING.txt) Part39-F: 12種族540通りの画像参照・portrait・選択フォームをVMで再検証。全540枚の画像デコード・SHA256一意性・透明画素の存在を確認。public/js と server のJS構文チェック合格。ゲームコードと素材は変更なし。過去の残件ファイルを保持。 未完了: 吸血鬼の牙・外套、鬼人の角・和風鎧、天翼族・堕天族の翼・光輪、全種族の透過輪郭・背景残留・隣接断片・装飾枠、髪色・瞳色の一致、衣装統一・高精細化、Part34-F未復元差分、ブラウザ実動作、セーブ互換性、覚醒進化装備連携。サーバー起動は ./online 欠落で失敗。自然な装備装着はPart61〜70。次はPart40-A 精霊族・妖狐族の既存素材調査。
+- [PART39_E_paths.json](PART39_E_paths.json) 
+- [PART39_C_paths.json](PART39_C_paths.json) 
+- [PART39_F_image_test.py](PART39_F_image_test.py) 
+- [PART39_A_results.txt](PART39_A_results.txt) 
+- [PART39_E_results.txt](PART39_E_results.txt) 
+- [PART40_F_paths.json](PART40_F_paths.json) 
+- [PART40_E_results.txt](PART40_E_results.txt) 
+- [PART40_E_test.js](PART40_E_test.js) 
+- [PART40_C_results.txt](PART40_C_results.txt) 
+- [PART40_C_REMAINING.txt](PART40_C_REMAINING.txt) 精霊族45枚を暫定切り出し・透過処理。精霊石の欠け・隣接素材・装飾枠混入、瞳色、背景残留、衣装統一、高精細化は未検証・要修正。ブラウザ・セーブ互換性・./online 欠落は継続残件。既存残件保持。次40-D妖狐族原画制作。
+- [PART40_E_REMAINING.txt](PART40_E_REMAINING.txt) 妖狐族45枚を暫定切り出し。狐耳・狐尾の色と本数、瞳色、枠・隣接素材・背景残留、輪郭の修正が必要。ブラウザ・セーブ互換性・./online 欠落は継続残件。旧残件保持。次40-F統合検証。
+- [PART40_F_REMAINING.txt](PART40_F_REMAINING.txt) Part40-F: 14種族630通りの参照・portrait・選択フォーム、画像デコード・SHA256・透明画素、JS構文を再検証。結果は PART40_F_results.txt。既存コード・素材・過去の残件を保持。 未完了: 精霊石・魔力紋様、狐耳・狐尾の色と本数、和装装飾、全種族の透過輪郭・背景残留・隣接断片・装飾枠、髪色・瞳色の一致、衣装統一・高精細化、Part34-F未復元差分、ブラウザ実動作、セーブ互換性、覚醒進化装備連携、サーバー依存ファイル ./online の補完。自然な装備装着はPart61〜70。次はPart41 スライムの体色・外見改善。
+- [PART40_A_test.js](PART40_A_test.js) 
+- [PART40_A_results.txt](PART40_A_results.txt) 
+- [PART40_F_image_test.py](PART40_F_image_test.py) 
+- [PART40_A_REMAINING.txt](PART40_A_REMAINING.txt) Part40-A: 精霊族・妖狐族の既存素材を保持。瞳5色・左右同色、未対応の髪型・髪色を一時非表示。各45通りの新規原画、透過・色精度、保存互換性、ブラウザ検証は未完了。旧残件を保持。./online 欠落は未解消。次40-B精霊族原画制作。
+- [PART40_C_test.js](PART40_C_test.js) 
+- [PART40_F_results.txt](PART40_F_results.txt) 
+- [PART40_E_paths.json](PART40_E_paths.json) 
+- [PART40_C_paths.json](PART40_C_paths.json) 
+- [PART40_F_test.js](PART40_F_test.js) 
+- [PART41_C_paths.json](PART41_C_paths.json) 
+- [PART41_C_REMAINING.txt](PART41_C_REMAINING.txt) Part41-C: 45暫定素材を追加。旧素材とコードを維持。切り出し・輪郭・色・核・透明感の目視修正、選択機能と旧セーブ移行は41-D以降。全累積残件を維持。
+- [PART41_D_results.txt](PART41_D_results.txt) 
+- [PART41_E_paths.json](PART41_E_paths.json) 
+- [PART41_E_results.txt](PART41_E_results.txt) 
+- [PART41_A_results.json](PART41_A_results.json) 
+- [PART41_C_results.txt](PART41_C_results.txt) 
+- [PART41_A_REMAINING.txt](PART41_A_REMAINING.txt) Part41-A: 既存スライム素材調査。旧参照は体色4×左右瞳5×5。新仕様案は形状3（丸型・しずく型・不定形）×体色5（蒼・紅・緑・紫・金）×核3（蒼・紅・白）。旧画像・コード・選択肢は新素材が揃うまで維持。旧セーブの移行、核と形状の保存・表示、金色追加、透過品質、ブラウザ検証は未実施。Part40-F以前の残件を全て保持。
+- [PART41_D_REMAINING.txt](PART41_D_REMAINING.txt) Part41-D: slime selection, preview path, creation and edit API integration. Legacy fallback maps eye to core where possible. Full server/browser and actual persistence unverified: missing dependencies including online. All previous remaining files retained. Reset selects first option; legacy images retained.
+- [PART41_E_REMAINING.txt](PART41_E_REMAINING.txt) All prior remaining files retained. Slime shape/body/core visual accuracy, translucency, cropping and scale; all races edge/background/neighbor fragments, color accuracy and clothing refinement; Part34-F unrecovered differences; missing ./online and other dependencies; browser and actual save compatibility; awakening/evolution/equipment integration remain open. Natural equipment fitting stays Part61–70. Next Part42: HOOK appearance. No production code or images changed in Part41-E.
+- [PART41_D_test.js](PART41_D_test.js) 
+- [PART41_E_test.js](PART41_E_test.js) 
+- [PART42_E_results.txt](PART42_E_results.txt) 
+- [PART42_A_spec.json](PART42_A_spec.json) 
+- [PART42_D_test.js](PART42_D_test.js) 
+- [PART42_A_REMAINING.txt](PART42_A_REMAINING.txt) Part42-A: dedicated normal and awakened assets absent. Create original normal portrait with black hair, red/white eyes, black/silver clothing in 42-B; integrate and test in 42-C. Awakening assets Part48; equipment Part68. Verify owner identity server-side, avoid public UI disclosure; existing talent-name rendering is not an authorization check. Restore missing server modules and verify browser/persistence. Preserve all prior remaining files. No runtime code changed.
+- [PART42_C_results.json](PART42_C_results.json) 
+- [PART42_A_results.json](PART42_A_results.json) 
+- [PART42_C_REMAINING.txt](PART42_C_REMAINING.txt) Part42-C: 暫定切り出し。輪郭・影・衣装装飾・瞳の精度を要確認。覚醒画像2枚はPart48。専用表示・認証はPart42-D以降。既存残件を保持。
+- [PART42_E_REMAINING.txt](PART42_E_REMAINING.txt) Part42-E: 既存59件の残件管理ファイルを保持。全676画像の参照・透過画素・ハッシュ確認済み。画質、輪郭、装飾量、瞳色の目視品質は未保証。認証単体テストは合格、実ログイン・保存・旧能力データ移行・ブラウザは未検証。専用画像は公開静的素材。覚醒画像はPart48、装備はPart68。server/index.js の直接参照欠落9件: daily, equipment, evolution, game, genesis, online, quests, store, summon42。package.json も欠落。公開前に正規の元データから復元し統合検証する。以前の全残件を継承。
+- [PART42_E_verify.py](PART42_E_verify.py) 
+- [PART42_D_REMAINING.txt](PART42_D_REMAINING.txt) 既存残件を全て継承。HOOK_OWNER_USER_ID を信頼できる既存DBユーザーIDに設定する必要あり。未設定時は専用権限無効。既存能力データは変更しないが、旧権限による能力の残留は別途監査。専用画像は静的公開素材であり秘匿アクセス制御なし。覚醒画像はPart48まで通常画像で代用。サーバー依存欠落、ブラウザ・実認証未検証、装備側の才能名判定はPart68で再検討。
+- [PART43_A_test.py](PART43_A_test.py) 

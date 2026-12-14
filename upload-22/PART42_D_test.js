@@ -1,0 +1,18 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+const {isOwner}=require('./server/owner42');
+const env={HOOK_OWNER_USER_ID:'12',HOOK_OWNER_USERNAME:'hook'};
+assert(isOwner({id:12,username:'HOOK'},env));
+assert(!isOwner({id:13,username:'hook'},env));
+assert(!isOwner({id:12,username:'other'},env));
+assert(!isOwner({id:12,username:'hook'},{HOOK_OWNER_USERNAME:'hook'}));
+assert(!isOwner(null,env));
+const s=fs.readFileSync('public/js/eternity40.js','utf8');
+const c=vm.createContext({window:{},esc:x=>x,state:{user:null,character:null},gearVisual38:()=>'',cosmeticVisual42:()=>''});
+vm.runInContext(s.slice(s.indexOf('const lookOptions='),s.indexOf('const palette='))+s.slice(s.indexOf('const art44Folders='),s.indexOf('function readLook')),c);
+for(const form of [0,1,2])for(const stage of [0,1,2,3])assert.equal(c.sdArt(0,{},true,form,stage),'/art/sd/0.webp?v=42d');
+assert(fs.existsSync('public/art/sd/0.webp'));
+const char={race:'人間',job:'剣士',appearance:{},talent:{name:'万象創世'}};
+c.state.character=char;c.state.user={appearancePrivilege:false};assert(!c.characterPortrait(char).includes('/art/sd/0.webp'));
+c.state.user.appearancePrivilege=true;assert(c.characterPortrait(char).includes('/art/sd/0.webp'));
+assert(!c.characterPortrait({...char}).includes('/art/sd/0.webp'));
+console.log('Owner ID/name checks, 12 fallback combinations, 3 portrait authorization checks passed');

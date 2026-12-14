@@ -1,0 +1,1 @@
+Part 6: independent high elf asset path, copied existing elf art to preserve base. Remaining: distinct illustrated variants if needed, long/tied hair, ear length, awakening, color mask quality, storage optimization, browser tests. Earlier outstanding items remain.

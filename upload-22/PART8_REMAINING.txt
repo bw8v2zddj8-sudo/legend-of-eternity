@@ -1,0 +1,1 @@
+Part 8: 25 dwarf iris combinations, approximate pixel masks; beard length and hair color/style not implemented, awakening eye changes not implemented, edge artifacts inherited, browser tests pending. All previous remaining items still apply.

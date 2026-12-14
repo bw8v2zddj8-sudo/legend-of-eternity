@@ -1,0 +1,1 @@
+Part42-E: 既存59件の残件管理ファイルを保持。全676画像の参照・透過画素・ハッシュ確認済み。画質、輪郭、装飾量、瞳色の目視品質は未保証。認証単体テストは合格、実ログイン・保存・旧能力データ移行・ブラウザは未検証。専用画像は公開静的素材。覚醒画像はPart48、装備はPart68。server/index.js の直接参照欠落9件: daily, equipment, evolution, game, genesis, online, quests, store, summon42。package.json も欠落。公開前に正規の元データから復元し統合検証する。以前の全残件を継承。

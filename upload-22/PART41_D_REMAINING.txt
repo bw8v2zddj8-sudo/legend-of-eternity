@@ -1,0 +1,1 @@
+Part41-D: slime selection, preview path, creation and edit API integration. Legacy fallback maps eye to core where possible. Full server/browser and actual persistence unverified: missing dependencies including online. All previous remaining files retained. Reset selects first option; legacy images retained.

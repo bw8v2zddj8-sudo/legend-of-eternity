@@ -1,0 +1,1 @@
+Isolated visual preview only. Original team ZIP unchanged. Static candidates nearest-neighbor resized to original dimensions, lossless WebP. Animated candidates use supplied dimensions. No JS or game logic changes. Not approved for deployment.

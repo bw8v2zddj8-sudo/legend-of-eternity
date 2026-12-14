@@ -1,0 +1,1 @@
+PART43_D_REMAINING.txt と全履歴を継承。Part43のコード実装・ChromiumとWebKitの模擬操作は完了。Firefoxはこの環境で新規ページ作成時に停止し再試行も未完了。実機iOS/Androidの縦横・日本語IME・ソフトキーボード・安全領域とFirefoxはPart73/78までに再検証。実旧セーブ、PostgreSQL、運営環境、専用3D表示、一般才能の仕様差異、素材の目視品質・過去差分は継続。Part80公開前に未解決事項を再照合する。

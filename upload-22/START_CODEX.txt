@@ -1,0 +1,1 @@
+神創の覇道 Ver.4.4。AGENTS.md、HANDOFF.md、ROADMAP.md、KNOWN_ISSUES.md、PHASE*.mdと旧Part記録を参照。「次お願い」は未完了Phaseの実装・修正・試験をまとめて進める。素材待ちの独立作業も継続。明示許可まで公開・push・デプロイ禁止。

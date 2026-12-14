@@ -1,0 +1,24 @@
+{
+  "normal_paths": 675,
+  "normal_missing": [],
+  "special_paths": {
+    "public/art/sd/0.webp": false,
+    "public/art/sd/0-awake1.webp": false,
+    "public/art/sd/0-awake2.webp": false
+  },
+  "reference_candidates": {
+    "public/art/human44/0-0-1-0.webp": true,
+    "public/art/human44/0-1-0-0.webp": true,
+    "public/art/human44/0-0-0-0.webp": true
+  },
+  "owner_check": "server environment username comparison; characterPortrait uses talent name; authorization and runtime not verified",
+  "missing_server_modules": [
+    "online",
+    "quests",
+    "evolution",
+    "genesis",
+    "store",
+    "game",
+    "equipment"
+  ]
+}

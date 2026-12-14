@@ -1,0 +1,1 @@
+Part 7: 125 dark elf hair/eye variants; approximate pixel masks, original ponytail base, no new hairstyles, skin or ears, awakening and browser tests pending. Original sprite has colored edge artifacts; final cleanup required. Earlier outstanding items remain.

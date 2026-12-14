@@ -1,0 +1,489 @@
+{
+  "fields": [
+    "style",
+    "hair",
+    "eye",
+    "leftEye",
+    "skin",
+    "ear",
+    "horn",
+    "tail",
+    "wing",
+    "wingShape",
+    "scale",
+    "fur",
+    "halo",
+    "outfit",
+    "fang",
+    "beard",
+    "aura"
+  ],
+  "requests": [
+    {
+      "filename": "human-normal-idle.png",
+      "selector": {
+        "race": "人間",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "elf-normal-idle.png",
+      "selector": {
+        "race": "エルフ",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "darkelf-normal-idle.png",
+      "selector": {
+        "race": "ダークエルフ",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "highelf-normal-idle.png",
+      "selector": {
+        "race": "ハイエルフ",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "dwarf-normal-idle.png",
+      "selector": {
+        "race": "ドワーフ",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "beast-normal-idle.png",
+      "selector": {
+        "race": "獣人",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "dragonkin-normal-idle.png",
+      "selector": {
+        "race": "竜人",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "demon-normal-idle.png",
+      "selector": {
+        "race": "魔人",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "angel-normal-idle.png",
+      "selector": {
+        "race": "天翼族",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "fallen-normal-idle.png",
+      "selector": {
+        "race": "堕天族",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "vampire-normal-idle.png",
+      "selector": {
+        "race": "吸血鬼",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "oni-normal-idle.png",
+      "selector": {
+        "race": "鬼人",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "spirit-normal-idle.png",
+      "selector": {
+        "race": "精霊族",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "fox-normal-idle.png",
+      "selector": {
+        "race": "妖狐族",
+        "job": "剣士",
+        "look": [
+          "短髪",
+          "漆黒",
+          "紅",
+          "同色",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "標準",
+          "旅人",
+          "標準",
+          "標準",
+          "なし"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    },
+    {
+      "filename": "slime-normal-idle.png",
+      "selector": {
+        "race": "スライム",
+        "job": "剣士",
+        "look": [
+          "丸型",
+          "蒼",
+          "紅"
+        ],
+        "active": 0,
+        "raceStage": 0,
+        "jobStage": 0,
+        "raceTitle": "",
+        "jobTitle": "",
+        "cosmetics": []
+      }
+    }
+  ]
+}
