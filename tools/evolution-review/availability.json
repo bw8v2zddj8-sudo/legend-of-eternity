@@ -1,0 +1,4031 @@
+[
+  {
+    "sha256": "ed3e6fbdcba87e88889968562ffa3014a67ad62d3ee3f45126ee20d5c735f4ea",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d2dccb309e137e5e1b5ab98d84fc3749dcadcecdb77733435a8094618e212219",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "59cb5eda5cc4fc5856d4db273ccfff71474fb1458931b35e671463d485c5f4f5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0c9cc6ee4ca723d0f8590e3980e0943a42f1de7037ee7a6ee15a1e65d20c8736",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ed1f63bfd9c835ad2931d6739f2c388b511fc2ad1eedeae34b80177c76a619e0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7be4ce788d11ade6ef9eb677bc6f456cb6ac0f8c83e2bd175ca27a99a002c381",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "87a579dd8f25e93b263135dc5b97025a0d195fdd5cb49ae87fded7ca0bc35c9d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9415db8622e19e3b7c8a566eb29950c2a8575a540545a4f5a3a96eeb905ce915",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "88a5fa110f6167eb19a063e1d916a4db78aec4c822fc827f6b5839a9cbd00987",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1c36f9fecb9b25c8c2caae4f75a212bd06a46078a005bdd070bd11e038fa520b",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "581aabe68b169514bca4711ccbc665a70ca7739b0aeed0e5f5d0f46a24d6ba6d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6bb7b589b0ed6374d7b98dcca06f6787857cce9d185e570288891d6fc1ab19fe",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "03dccfceb0fbe312af8abd026e50d722624e9f833ec34a62e5bcab7f5ee9e077",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cfe157d2cfbbb3015e57f829d0bb7e20ee8488f4afb14c6bea41b6cb592a0624",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "fbe5197ad8ca0c0d506162dcba71c241fa69d4ab967489310eaac19abe7b657a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/死霊術師/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "5cc2ed5fd1ba8065369c2c818e6a6dc65bb9d5713440bda24750e8229e3a9cae",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8af0fc8ef50a37029c2d0bab56c6144e4c11d07952643f47d328dd82abde4d7a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6c1ab40f4d448ed055b718d70c73aaff573649592781851c2af2e7dbd96b3ea9",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f97f3b9dd2b5b18a3a49aeb5b439e9a04bdaed595b7abbe4f2eb378fc55c4fa7",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "766c2155fb220dc1629ceb619b8fda52d6f7d3edbe9159616c1e0f0ffb12f051",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9838772e55bb4f481a4af11212f03cf098bf3912f56454a54b5af5367209ef8c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "07a16ceda089c225516f009fdfd78cb9e6d53fc7d3d71439ef482a98f408fa22",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a3b2ee2d8341338bcd1f828e27a7f5762d8c329efc083aefb6817b2cddb246a2",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "667202ee4fad9d75830781b151f6f0cc66d287dbd89f3933e5372a94c5c07fe5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "11bf37a1b2640beea86f675a93451af1d01e45d0977d7d2dd7bc13721cd157da",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ce58e133f3f0db999828c210e19fd0dd57f4e7855dee3f13764df43229e4a2b3",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9edd759ca388d80ad2b7dd657f261b6dab7f89558f8ac480b9c8d2fca17b0dfa",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cdffe9d6c002a7d64ee812105cc74284ea294dcef825c974e22e22f2852166a6",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7f67a151dedc95fac1f409ed9a5628dc4330e9aeae24efde31be8372f57e4c7a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d8d8cccbfb9b0357c21689dfe93dd79cf44f6c127f4a8a58b51d9fe4361cfe1e",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/守護騎士/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3312203f96b7adf46cef5600afbc793a84218c186d26fb033bb53af75002cf78",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e536a3352fe90f07370b79af24080de292c3b11f0aacbdfa6b04a5a6c8194e0c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "dd90d53fb25d464ebab8f83362da71c9e8ff30d12a2368d9f4f6a599b7a280a3",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "803ac753418d81c5b49220e0d593d1a47826ed21c54e1ca54909b806f0123c78",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "71971995577e3a6ada767ae65edc0038e3c25321b9d25b3c738705daa6c28f96",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2b3343053c05f17905ed582ae2deb6e649dcb77406895ffa0eb2bc57cbac87e3",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "4a63d5757d415cf40edd3f7f938f1219f2283fc9ce5a513b29ad7e0e79a52c35",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2d242f247e5df2b3f1c24f61ad2a48ed3bafc07b8db28379e6c35410e948fee0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "25fd4187063cf236f2b06c57919c3d9c1bb99e9eba31283671643454eab2aeff",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1f9a79320b70574f776a8a17431765d45c7eab1a31f66cc97d210ae5c75a7b14",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "293eeb188257ea88de7fb804e1fea5850a3433de820ffc7a6f9726297edfd774",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "aabec948405d85d60d7b0315aef09e2f88018fdba87f3a54cd87a1a0bb206bf6",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7178a1f006932ff17674caa4c35c3f8137c08b4f70f052bbff672e3c6bcc5ef9",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0a11c2ec6ae526a8ab55833da6db5e9d15a9120350e61d6f5bdcdc1f77171e49",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6604ec3b244dedbacef4ece400d465f11a8f32a33d6b557e9eda86a32c61355d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/暗殺者/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1abe82984fdb345de594f7d904c9fbb739bedb6516ac35918baaa9cc491cf014",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "03e487ffade879b36106c8472e27bb129bd823215447454a218bab3f197262cd",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9630880cebadf4c2202efe62941e528b0720b8db65fba5a84e0ca517e301a01c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9d2a20b7668f6c9bf4bc689e7966d9cbac68534f46053560934d392c0b11c10c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "782dd71bd24dc79c2b8a4abdd61bb83a031246b70371c6323bfc8df1c698242e",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e0ddfb0add5233d550e9fe939ace264c012a78b664f0f245082213287e16d3ad",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "04a9b528db740d7dd8f92379eb9dfbf3aebdcc0f0de45aaa7fad3d5a5a1dcdc9",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a4f70e5036d1a5b3dac006e18a5c23c3c4571c1c6673124b956eafe8b8163150",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1b6f687275a35888ac4d4dc05593892b868cc56182e6d35fa0a49feef0af5425",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a4c0a683ac388e7d8e82705d4e4f184fac6433efc51461454dd62d6688df2316",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2b359ad054b4a2daa6aa2ae47e22af25c6f01a85a73d9cd36df0ccaafeac5e98",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8c9a5c1a4cd4030342da18db6c4cd0bc4f72fed6d55f9cce7c13af94c84c1bd7",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2ad1e969288275d54883dec9bd345eca94a4a248d6553071173fa9acbcaf3211",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "564147b43f8838beb7fdd0dc7feab1060f6ace320732165408e9b85a780fa84d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "47663a37f0ad426444058c450b62fc67a838b77f4d4604914929aa51a2e099a5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/斥候/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2f7ee7312af81d131fc55b45313ad03ac85cbbb82f50e946b4944e9e9b79f202",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6a17f06a64aebdad98e5f56af3c9e1c71ab2a8245bf22df3f53c2222fe655253",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "42de2062150727c635a930985557a496c19364c5707ae02c91b6a7a6e73280b5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7b348fbb6fa0f770d2c99bf18caf04be8249fd28b232d9a006a0ab7c3a7289c8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "21cd7eee156c1f43c980d13d1c88a01939ebeea27b106e91d93cf6b62168b34c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "82837e899e6e02849759c245b2ce16007729dbe25b3e1c954968f76ce9973888",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "566d8c7fced9887135b2cde7600247fffd0ea4f5b280541a2c33cb0d5366202d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e8923b7edeb276d9c4f7219f42133cea20ac1699d74ba2a77602fc6af3722ebd",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e90a59898920d39e54c973dbb79e208a0a510f6a8d9a6b1df0ce54ad0829a1db",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "41bc84d70655504b1dd7bf55cf6c9a749e3c3c158c9314587cd6ecf5346f1aa0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e75eba1e70d832fb2b0848a5b38ae42ddb78372474e48085b50604e9a4777dd5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f79f0ebf6e0c264a2f01142272a52b6c62b89dcf020c94ec372cc510bf5a617d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "880bb136b03efaf4a529dd3bc06091f3f6613280a579041d0b160167dd5032a2",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "809f7a8939aaa76256c3fb2605a092b49b44087e65ba3d995c2a4e94bdf79f52",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c575ac506efcd060da0e3ddb83e67c085231a4f64c7762e67899c695f67ef33e",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/戦士/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8e05f669532332e27d170063cac998c3c4c8aa0c6ef18f8a7216de97e76c36ae",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a750fd51e7e3f7daff2ca4ee35105b0e1b82ca2b3544d0cc73255d2277ba54b1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d2f782ec0b9a0e2471b579373af4ed65daf53dc3e2ed06fbfdaf0cb765c9ad00",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c73f090acf6902fd333af5f93806d6e8ed85a02a4d4777d1bb0f5787b187860a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b0fe5c15da7ffbb3af818243f454cda72ff686533bbecd9c517f56dabb494ec8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1d0a27b60d0921a6be3a5306bfcfde4f264c2fa094e74d4d39fdff9185777966",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "12f3d54b840b9331aae0ee8e390683d106aa92dbf6a7fb439ddd31671b35f7ea",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f20629c42f073062464d4697874b146a753d156f03a7ebe4b9847e6a208eb465",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8752ee10196e72c3c9a3155b610ee3ac32add7798a7489b51ecad2b5a8f8ff7c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1898039597396f80f15bf721a294f55fa9135085167d5f9aff6b58dbde1b25df",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f542fd6ede75c539e4a82eb3626b7f3bd0f1012a7bbbf78e78256b00a013b0cb",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1acd0b3e851524db0c14984ed5128d6e6783e50699b13731ddeb5628daa05323",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "53ff64b569f833fd2d14e532c10345e94efe986d951f589c911d03a1f81c9a90",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ca097cb3903646355d3fa821192635e97e5607c5e954187437d1ced57a43c7e5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "822411585f346a0412ec3cef4ff891f3f22fc43e9aae84425d52b7278975415c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/槍使い/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1948c8389f7789c68c216bbe3f48900cb07e31b3a0ddbf57718dcf80316163f0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f0f97e0844a5741e497b5f6b972cf821e9d9458ab1a5e892fc3867c5dff04d1e",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "dbc58aa58479b77de555fd88abd5c263fb0262788cb2d21385f4b96e9f441fb5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2814e62f021a15921c27d002aa7ee627cee9f4b247431c47bf2202c9b19b22a3",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b277810efc968147db87260a6dedf683de3f9db3b54b10f1e032366ad244c678",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "bf7929381fa54d5503bcafc7fd4654f2b9878169062742268b89fdef5e6f9fd4",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d7513e9c20c1cc83d81928aa17af86d2fa327f5d9fc9078d614a3ee7337ad148",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3d6e413de28ef48905ec567325880e4f3cf9a22b3990c8e3aa73bbed85d67b27",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cf7ddf277f33e6ab8a6fedbb0358db57efe2f3e89f7fc5365cb1771587093ad4",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c3ca34ec70bf08ac29b7177a6f06661ce2567988a5ddf0c09f36cc9678d95d7c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d0efa8cf42fba533fa6d0c869e70d77d921126d2053662f8f1a58dac174453f6",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "125440081b66891ad009574ac584367719836afc36cf2e2b472ec1658b5653f0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b3c20a8a060193583f346981aee2a68ae5f20f9b497216a059707d7928e758e1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "74629ec35260a8854727d574f87adb6e1b05dedc9002454b5f724acdeb6eafe1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "812f0f05697d9239cd6c91a8e8ef973e8a6c1822d183b3d6efebad0e2f107be7",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/呪術師/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "4e6304dc3a50daf7f4641607f5f5f3d87f030f72263b7dd250c9ca5236084096",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "848c5522bfa601d7c5202467d3e0205abb9cf8a09d52438959f1b40a46592ae8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2ec261c41f659f234c14083dd3596c6d002265200b5f7443c7c01ac9a3aca77c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "664a20aee9c0bf47581b409552ea5ef4a358942b0e2ae3578c98363ee8eaf4bc",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "05b00ea206a93759e0e69e8eac4da81e215dc99eaf93ceeba91ac2917526a3f1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f5cb851868c8293c374f97d830262968e879afd69fc3c9058c02f6aa8488508c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3834b998bebadcf8606417014a0dd4cad289e900b91f0afb657c08dd4bad625d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f8137f9138d11a0cc7152e781d25caf6e1aeacfa7353c91493dc9eb8b1102cb5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ee4fb6bef1825b83450ad3cd847cd0332de78db6eaf7db7cb0dfd5fda8b6e95d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "41ea4a686a454c8bbfc11e30df3e5bec924eb2df88da44ea2e25174cb746005f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c22b6d10c2040eae95ca25588eb0cbc03a2d835e42cc0261b45e7a2ff742f693",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a46216b4ccf82b86e4bfd3d78f4fcee00b8ad66afc7506715a87c7e848bd8ac0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8494116cb9f979bc3ecbc008392ef5e1169cd95f4fe3819e82ecfa2c9ca352e3",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "38afec0d79e123ad9cd3b23b7e65237767c7177ad28f6b64e1ea42d5c903ab30",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8c8891c40fcdf7e3bac2931a85c1a60a53ddc779e48926b1a48c078bd9c88e3c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/竜騎士/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cc57031d9152653f70f7431af502278752657559fa9d0ffc3915a5259175ab1a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "179978dc16b9aaafd4a2de1c47c7789d6d9dcc254b8117c70df96c2bf11a3c6d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "56fd76d6aa2d58378292dbaa7c4250880593781a0f013c545a6b660610477f47",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6097d316d1d5420c1e158bf15fb127bf4ebf14da87ee788272b2cbe2d9134f95",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "4f4f0bfeaf37a34d35211df1194bcc22105a7337c90aebc9443229c75256d88d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8a56c63c823e8635c6f0f9241eb4cfb7bccfa469ea52b1aa41d9a3206ff5b051",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1e079ec49a2fcfb8d62c79d62fd1a082dce73aa7efcab4f7d14af5fdb84791fa",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "64ac86967af5142ababee11cf3e99084c684733bffd5d5b5d1d5bfad2d6abae4",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6c488e6b98118314110e84dcbc84c77bc2115c711709700315a095d469844068",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "464f8698ff85d0833199d39f42fb940f8f737b9a2e42c073ff5e16e5890d658d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "68c85397666292c62b6038eb6bae1e1280888b6fcea07a5c3bb9b437a8043b64",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a307a6b084f16c919bf369ddbabcb25c4436bc37fb14a7e434caa361ebcb5b65",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7f10bad2800c34d2c214e84e9fadda19e3a814c551ff18d2d0d6789028d74513",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ee87b42717eeeb9d6acfb5a9b58107debcb5d09bb4e914a0062cadcf4a4b6cd8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9a6b4d76f8a3b31cf785f951d7046d176f3d8955048d13e61ffd4b56346f13bd",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/賢者/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9d24f9e905d64918e319f7f611565d69f2b0dd14cca1f3e1feaf8ad13bd1a94d",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b621f399b374d2148bfaf4a31915d4bebb4272435f206612af1c87a09c3b361f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f5177d668673c20f79f069a5dc63e33426184cc31bd5a97e55a2bf37884bb7bd",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "90b9f83f728f1c8688c7aba8dcd9892bbcc47f7be60c0301d22004006282e124",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "56fe5074ef73453142547face950346404499ad1524a8d78ff2d5f7330dee5eb",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "49fa51498918dfb0823a6d9720cb2e3befe1db19edad35827e6075a51d7c3a9c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ff70d0715c607932548c6fdf59669e54ffc5717635e53af7db746a3e757e0d0c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3208acb86328ab776524e9a7ca76e11c01cb3f6631a5f7f137682846bf6dd7a5",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d83091ebb00328b18026901fd0f8e106f922f83258fe48c30cbd7383b0741bf4",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cac8f41eb3abc5a8be7737d3d874e46dbe0cd7d79d01b01804fa4efdd8056397",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ba8a6e9f4b07b53f81c83092ccfa24da0e265e90716e6bc48ca58e3971b213ad",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "261ec6ab4a252e942beb36ddf0f19633d6cf0aae335c142e891cdca85d8e7bed",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e7383a1f920636c4ee3406c9c31d1a1b664a713625b85fc381f5d22887033e49",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1c9469385e12285b24a8a612dc98d9fa970fcc0a5a0ee9a2b036260e570c4ed6",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6b9eea580c6132b19a10ad3b6d9950a7f2c9ee1e611b09d6236a465423cbb0bd",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/盗賊/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1f8e2157c21e3d725a02909fbff56a45274b947be7f6b4eaa23f5184232fe375",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/1-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f2198197f153ab0c6eb4b07cded148b5a113be5124ed34fce2489eaafb711ee8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/1-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6bd04be25af305704b369129de92a1cf950cafd038c47b6987766d4a8bc1c375",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/1-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "67c89e6675855e887ab8b1bfc2e3e85885b99b5702ce7bd712124cea3bea4cd9",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/1-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d2f6d6efc3d49b0828a24fc0ba1c5128b50822c94a2e3a51c122cc250468d875",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/1-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "682a30ada978923ae7b4dee49f2c1a23541edb423268ac5c282bb0e4d14f7882",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/2-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "929bfd73a9a8bbc8e7b4db2c78badb4b2bf2fbe19a84442f00ee39cbf65c73a1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/2-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "648bfbf4f9f3289358109984c6163ddf37ed0e23d03c186fe904cba7a8f960f8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/2-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1d0ccb5e85caaff4ca7b7ffa1113d9ec34217c79af0c67f6a338ae3b779ac6a4",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/2-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8fd9e0773b369dd865f7d6036e1395617acd182770f1207cd865d6b21cf607c8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/2-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9a5b48db784586ae332238fa657eab8a471fe40a5feed0a91d5e8e11fa8a6a3c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/3-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cf1df37815442d2b693c918d4e13ddc16fda6b0d5d61cbfa8eb7f5be31472c0f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/3-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0085452812223aac0bf9d1a40af590ec9e65bd0991dfe3f8919ad9f03387af0a",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/3-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9b018b3653b44b257a35402959426d2bb1deb5f7a215835b40db8f29c011c2d7",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/3-4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7543c6a9ff5126acac9790accf438a3df2db9fbaeefea5b1e5c3f9da9e13c7c8",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔物使い/3-5.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1d37d8c999844defe96d0502563d4a26ed2c88424edb147aeb7306905b5d4921",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/1-1.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/1d37d8c999844defe96d0502563d4a26ed2c88424edb147aeb7306905b5d4921.png",
+    "width": 200,
+    "height": 398,
+    "alphaBounds": [
+      11,
+      11,
+      188,
+      388
+    ],
+    "solidBounds": [
+      13,
+      12,
+      187,
+      385
+    ]
+  },
+  {
+    "sha256": "cbd6158504797f3a4d2b45c7771060f1f602d819a59fd647a31fec93caa3d8ef",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/1-2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/cbd6158504797f3a4d2b45c7771060f1f602d819a59fd647a31fec93caa3d8ef.png",
+    "width": 200,
+    "height": 398,
+    "alphaBounds": [
+      12,
+      12,
+      188,
+      388
+    ],
+    "solidBounds": [
+      12,
+      12,
+      188,
+      385
+    ]
+  },
+  {
+    "sha256": "26d72a2a04837de5c87a95e12de527d3dba622a32720dcfe8b74cadd9543cff0",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/1-3.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/26d72a2a04837de5c87a95e12de527d3dba622a32720dcfe8b74cadd9543cff0.png",
+    "width": 202,
+    "height": 398,
+    "alphaBounds": [
+      11,
+      12,
+      190,
+      387
+    ],
+    "solidBounds": [
+      13,
+      12,
+      189,
+      385
+    ]
+  },
+  {
+    "sha256": "4ec0bef8fbea719cefe50e49f77923dc19f7c9bc13847694258d76b430e22e21",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/1-4.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/4ec0bef8fbea719cefe50e49f77923dc19f7c9bc13847694258d76b430e22e21.png",
+    "width": 202,
+    "height": 398,
+    "alphaBounds": [
+      12,
+      11,
+      190,
+      387
+    ],
+    "solidBounds": [
+      13,
+      12,
+      189,
+      385
+    ]
+  },
+  {
+    "sha256": "6097fbdb10e07e0330d20c746138b3aea463ef11d2306c483a3dcb9db24dc94f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/1-5.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/6097fbdb10e07e0330d20c746138b3aea463ef11d2306c483a3dcb9db24dc94f.png",
+    "width": 201,
+    "height": 398,
+    "alphaBounds": [
+      11,
+      12,
+      189,
+      388
+    ],
+    "solidBounds": [
+      12,
+      13,
+      188,
+      385
+    ]
+  },
+  {
+    "sha256": "12a1cf7b4a2520c28d44b490449eb3ff10425b5c1a1030920064180fca613676",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/2-1.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/12a1cf7b4a2520c28d44b490449eb3ff10425b5c1a1030920064180fca613676.png",
+    "width": 223,
+    "height": 394,
+    "alphaBounds": [
+      11,
+      11,
+      212,
+      382
+    ],
+    "solidBounds": [
+      12,
+      13,
+      211,
+      381
+    ]
+  },
+  {
+    "sha256": "7f667d8fed95cbf4b3d068100dd4741277e4038acc16253fc993bb04b6d37c8c",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/2-2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/7f667d8fed95cbf4b3d068100dd4741277e4038acc16253fc993bb04b6d37c8c.png",
+    "width": 235,
+    "height": 394,
+    "alphaBounds": [
+      11,
+      11,
+      224,
+      382
+    ],
+    "solidBounds": [
+      13,
+      13,
+      222,
+      381
+    ]
+  },
+  {
+    "sha256": "09a57d9e90fba9a3025841d733f781d05d763b00d6633cd9bb76c7ff1d111f71",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/2-3.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/09a57d9e90fba9a3025841d733f781d05d763b00d6633cd9bb76c7ff1d111f71.png",
+    "width": 230,
+    "height": 394,
+    "alphaBounds": [
+      12,
+      11,
+      219,
+      382
+    ],
+    "solidBounds": [
+      13,
+      13,
+      217,
+      381
+    ]
+  },
+  {
+    "sha256": "1198868a203315e2c8f3b9dc28e396de8bb3317ea3030177061661af6a1fc657",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/2-4.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/1198868a203315e2c8f3b9dc28e396de8bb3317ea3030177061661af6a1fc657.png",
+    "width": 235,
+    "height": 394,
+    "alphaBounds": [
+      11,
+      12,
+      223,
+      382
+    ],
+    "solidBounds": [
+      13,
+      13,
+      222,
+      381
+    ]
+  },
+  {
+    "sha256": "9652e75bdd6457a9cfadcf0eade02404e1edfbe7bb32d0964405ce1365db7c16",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/2-5.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/9652e75bdd6457a9cfadcf0eade02404e1edfbe7bb32d0964405ce1365db7c16.png",
+    "width": 232,
+    "height": 394,
+    "alphaBounds": [
+      12,
+      11,
+      221,
+      382
+    ],
+    "solidBounds": [
+      13,
+      13,
+      220,
+      381
+    ]
+  },
+  {
+    "sha256": "3a1a7af30823d7faa532f1e84e92884c7cb50caff8531e0c46c4e277b2e1f723",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/3-1.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/3a1a7af30823d7faa532f1e84e92884c7cb50caff8531e0c46c4e277b2e1f723.png",
+    "width": 255,
+    "height": 418,
+    "alphaBounds": [
+      12,
+      12,
+      243,
+      406
+    ],
+    "solidBounds": [
+      13,
+      13,
+      243,
+      405
+    ]
+  },
+  {
+    "sha256": "715a85869b9d48ab6cd1182f876275af2bd34ce27c6f7b87838a51ec454f4dbb",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/3-2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/715a85869b9d48ab6cd1182f876275af2bd34ce27c6f7b87838a51ec454f4dbb.png",
+    "width": 258,
+    "height": 418,
+    "alphaBounds": [
+      12,
+      12,
+      246,
+      406
+    ],
+    "solidBounds": [
+      13,
+      13,
+      245,
+      405
+    ]
+  },
+  {
+    "sha256": "46f52b553a984d187d39c33ed8043cbd01410ddfaab778805748ebab8928c9d1",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/3-3.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/46f52b553a984d187d39c33ed8043cbd01410ddfaab778805748ebab8928c9d1.png",
+    "width": 255,
+    "height": 415,
+    "alphaBounds": [
+      11,
+      11,
+      244,
+      403
+    ],
+    "solidBounds": [
+      12,
+      12,
+      243,
+      402
+    ]
+  },
+  {
+    "sha256": "2de26866454f2b46633bad62df238431d6a74f341cafbb5feb4cfedc200bf19f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/3-4.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/2de26866454f2b46633bad62df238431d6a74f341cafbb5feb4cfedc200bf19f.png",
+    "width": 253,
+    "height": 416,
+    "alphaBounds": [
+      12,
+      12,
+      242,
+      404
+    ],
+    "solidBounds": [
+      13,
+      13,
+      241,
+      403
+    ]
+  },
+  {
+    "sha256": "8a961f5a3e9928e989b0a5460a2621fc3e27efee712e2d4b839beaf2d430d57f",
+    "kind": "job-new",
+    "source": "R03-review-18",
+    "originalPath": "candidates/魔剣士/3-5.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/8a961f5a3e9928e989b0a5460a2621fc3e27efee712e2d4b839beaf2d430d57f.png",
+    "width": 256,
+    "height": 415,
+    "alphaBounds": [
+      12,
+      12,
+      244,
+      403
+    ],
+    "solidBounds": [
+      13,
+      12,
+      243,
+      402
+    ]
+  },
+  {
+    "sha256": "7890c08654f0e610c034bb377b0423fdad962d9e13311069937c125ec24f7fc7",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/1/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0fb8a5e5b49b9743aac32e144ddc49fef8a68d8dfb12c48ea2db0f4e668da469",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/1/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8a7b2ce8fad76d27c6fc943c46db047c7598e4792308bcf9503e9b12b55229e6",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/1/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d3019486cd0bb06837e36406f080458fce858977a0b9175a3153c75450716050",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/2/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c3c880a126743127bb6d31fe33658c1b9adfe58be60ceff0efc4f4b0f4109f33",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/2/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c9139717df0b60c36fb20087eedabd9326993362704e44ea0e5a25e1db2eb7d1",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/2/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e50994a86aa36f470ac5cd9957a24467357b0ef909a5324a5d8d6a4588be26a9",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/3/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3e7e9701fcb4f463182d35e1ae2468730591af9351dd2c96623f7e0389a1b78c",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/3/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9dad1ed1404a48a208bb52cd71674a3a2aee070bfb4bd93cc6e286fd4051cd76",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/3/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "047e9b5103ff04c663795e346d9d09f58f522b5f902c04b1d0c3e9ecec39cbad",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/4/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e5859da1a9a3c72d84f694301d05e19b10f8e6e5342785ca7a28815b6128c1e1",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/4/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f80fbcd934b7a1c8b107b67ebf516ea6353afc381370d6c96ec693333c7bfe04",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/4/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e68da0c0add1d145b823e7d163eb16e3815a77d493cb6ec38370b37898ff2063",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/5/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f8cbd6258bcc8b93d96855ca7a5dce4945893dfddd2e5e362a8ffa2d4541f32b",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/5/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "287a4eb948bc7aafb2a4bf5042049a8aee8089358180edf6c4fb730495c7f976",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/5/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0a7a8f2035d2c9ca3491411232a1f1eaf62834797678ff28216cc8291bc7064b",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/6/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "4c18127796932aea53ab2522273275efe97afbe8b8be7c5b830f4d450cdb79bb",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/6/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "98db12105c69fe134c7242011c0681febce6b871af04b27764658d65d9437c2f",
+    "kind": "job",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "job/6/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a393fc832e19b384326ae91c6b82a747e0935c27b34f9b39a56b1ce9261080cb",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/human/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "5b62263377c969e6cd4e47099c0bc712c4af54b6ebc3143985216108aeeffee8",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/human/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "62d36b54fb199703d638296c68bc28dbf1dcf41abe70090d1d6d56d71bde95d8",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/human/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "eb3da7c6079923c4e7c3955723d67a37afb079c1ada2e077363b0614944b7060",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/elf/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a3a1ea77fd77242f4dfe029645b9ed50651eb1fbf37ec026d868ee8518f594f3",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/elf/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "4bfbf283aae21e87359c69ec1bf97212e6b0ef25f6d4af2d8f686a3c8dcbd117",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/elf/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "320c0a30dd0b64b563bc1b769b2cc27b02fa0db3d22999af20cbb8543825f31f",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/highelf/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "83004c05f1174cd9dcce61d9f3acb636eddcd49ef3498d4f51386d47f9529f07",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/highelf/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d37738952ffa3b8da55acf86ba6313c76c47faeab30d683abacdcbb9dcbb2e5e",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/highelf/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7a5232fc261e8e87ca8d3015f20555935e7196da727bc9e2fdaa8b136bb72150",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/darkelf/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "438823463fb5560180ec00e57265fa7febd3ae812ea165ef9ad187c67d3837a3",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/darkelf/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e4e5b17c52c366f407bec658b67216783cc3f4cc2fce1c53a3fea620db484128",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/darkelf/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "623158b960f22d357a85c5b8c3c112f5772c6809485463bdf6e2531d1e0eb069",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dwarf/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "66446be74d04d783623655970d5b07fb47f1269d4f5423f81a1c3fad4449f1ef",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dwarf/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "180f80d250f605548bad4163aaa7bbb24684ee6f42db8bae6230a45dba27158a",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dwarf/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6bc90bfaca0da597f7ee4b07ca0a34408c73c4e49d897da15a1f41e339214d77",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/beast/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6716d288fea062125e6b9f335c4fd72c2ff4aaa03eb0c7eee3144f26b116c004",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/beast/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "455c83f99bd02c93fb23c476ab26db36654e531310869b555f33e77967d1ceea",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/beast/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "cfbad34822438988cb35c8d93fd140120331b10741fb20f04b8dd3068169e86f",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dragonkin/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "ec2bd4bbb9ef24b8473d82c280caf28c5372f8cb285e87d8ddb467820cce398b",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dragonkin/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "505ae9989a5e19497ac23a49b310f8590f4c206dbc9b26ec5ae9c180c70913f7",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/dragonkin/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3c1bf36e78c8dfe485df55ed4ed94f833cc7ddd1d8fca3e64a6acc3bc6cecdc5",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/demon/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b8d6667ac3101b1b2eec73422c8054a4e78bf4299e60f2ef69c6755fb6945603",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/demon/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7bfd519159530e6881b735fec4bdcecbc7122f6c598426a77c64612660205ee1",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/demon/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "721f3833d8d4e6baac0c2caad2318b52f1729f99f73911e588b2f3fd106ac8ea",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/angel/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1fff024ea49aae5db17a67462674dcb274304b7150de4180b599773dd57b1164",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/angel/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "5d5139f09b76c892dcb82608e414a189bb8ef689e6be1eaf99de4e1ba9e7a78a",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/angel/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0c6e6137a10c294bfbf339d7857182a991ba09a4973ab816597ba57cc18fa591",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fallen/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "940121f27c97709170bce58a8fdc0edd67369dade133d6a87978c6ceb98b1b71",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fallen/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "405a0dcc830d39b520979f22b1b7a5d8b26a417bc8c3f4aef6c0a1a24a8e0e75",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fallen/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3765c75b85cda3fdb7439d544257c152b472e837e884022d0d880932a3cc6c00",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fox/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a540637a5338b9d49d1c4869fbbb042b79f82e6d2b622caef41c1eb1acf0e4b3",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fox/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "83c549391302b2a51529dd3241b271f88a40db332b260b9ffe8ae5cc88b46e2f",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/fox/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "760ae7012da412660548ce0e8634ea763c8eabb88eab376d95083eb346953206",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/oni/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9feb56a7e55d1a31f21b718ee38428c59651fba16f579c837b5071c89b5f0700",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/oni/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b53d25907f122a2b02571b00083e8d092364947bcc7e031b410ebc7dd0fecad9",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/oni/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8726f4bd181ee3906232b6783a9c32613a5afc838a224fedab385a0d620bc780",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/spirit/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "61edbd57029c79f34ce0b0097155f825b35404c2f3a2d38e0e821d56a291d7d9",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/spirit/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3947bb009f6d95a2416ca27697b609ad51803d717063df408143aed5a0c8586f",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/spirit/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c088ff9dca1a21916da6a2628aec0c79ac498700f3e5e73e68ab3b627ba62c8e",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/vampire/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "1ad8e447e90d12993c20a7f839e0ae62d77c5d3fdd59d0686c9de474b2db012e",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/vampire/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "795157c66a6bfe28351f67bcb1a7f801fb14b241588704e7bfead10690240d83",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/vampire/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "5c8e893ae8d07243c8467ec3a412f8baf33ca94c60c6f2572cfc297ed73fef1d",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/slime/stage-1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "6a3e3a16d74f9a71b7c7c6db03798169971c94fda4d6419f78422f653879f287",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/slime/stage-2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d2511ecadaed5f1930fe7f4d91fe3a88647f35cc7071cd6a046ec053d5571006",
+    "kind": "race",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "race/candidates/slime/stage-3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a97511c08f89656a996f396dcb78e58130d65ed8d49888720280aca6000d004d",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/human/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "52f322f2996f30bcf1c14c7920364d6f644d1c42a6ed90cfa472c5d06517c69d",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/human/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "147cf93e0b7bb729bb23231dcddbdbbace7ef15dc85c30be2789569940816c91",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/human/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7770d90f455fdfc534be51fa8027d1c1bfdfa45bf0eac22e8e4aacbafebfbca9",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/human/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "7498a0ded959227d3558e1e470685f5fcd13736f10d62310340cd1eebb09ab0f",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/elf/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "5cedcba3c951a8a53c3cfb14a2c5f3a62712e193d6eb9e0a63e57b5b3458ec5a",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/elf/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f3d542d89fff64623d762696e70e9858eebff3a53193372065e3877a2d9b4364",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/elf/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b69b8d23a3c9218850e6092c9bfbede84492361d661e88df5bb8ef96f0a7c1af",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/elf/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8998fd3136dc00c5c5518ef00b005e0fe0150fd8e00210e46fe0c875465deb0f",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/highelf/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "9e15ae143a2f796839744c49e6b9e2675eade1fdcfb43c2a07b9746977ffba04",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/highelf/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f4d2366d7e19d1330407bfff0fcdea08b20f2139ce17dd23462380fba8f65b39",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/highelf/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e5b9feed6a791a0cecbf1b1cc219049a6806b5e6424691676ec2caf6e46ef608",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/highelf/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b3c1b77763d4707c028dfa44df175029d25b1df36db4e200e7833df8a54c4da7",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/darkelf/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "37301c33967a8f12ea3297566595415246b8c1c39ba62171f36073739ffb9789",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/darkelf/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a90448961a08276ff04c593bfb168271b3c42e247e929363b45c693c772ed0cd",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/darkelf/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "653bc3287178b6753cbe75059cd1a68d1c63c0cff556462a4162da21513bcc45",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/darkelf/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "997fce5b031d6f3da3a6771e1663ee6573b38e99643e3c0101a1e4822988a99c",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dwarf/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "62c60830e213268435e6067ff0cf46a3ae42edd00155140e83b84fa048e4f1f0",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dwarf/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "8564175814410f0375aec120b4ff3db8a30458ce0bddbd8d677bc9a4996741c7",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dwarf/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "adfe4a42beb71fac8e3988c5329f958eff2b74e1043fd47873d8546932e15640",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dwarf/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "91510757ed53e6821b1b996955d564267dfd6a3809b7d2d93b7808de982cacaa",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/beast/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a67af4c602e1e3846644cbd4f97c7e53255e2992a9e30540189d8ac04d4bb432",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/beast/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "75e44193d503fa27a9017ee2ca1f048fe699c55ed9f892e6f99234cc14028374",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/beast/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3d5d81d825e66e173b0bec9497a6d3db465b945d01414acf26f76f30d1285a6c",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/beast/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "bfb24a234874e9d58e539b5e9018984a019ad66eb7b79ebe6c596bb523fd9ea8",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dragonkin/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "920b4057bf74806a02c5e4c37f0e89198a47576798a120ae176d939187877d78",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dragonkin/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2a7531132a1a81229ae2d7695798b3beb572e008b41e46359a4bd9fce95d4825",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dragonkin/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d1ead455fc7014b77aa9a1a74a09d2c8ebf6163c5e32be0d6943ec8074114574",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/dragonkin/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e99f32efd2fa0fbcef20633db0840df9888ba83878b823f9416f8e9fff5c15b5",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/demon/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "fc000ef141bc2760bf594fe8464778c416298c0f729281e0fa80b338c2a9bf6f",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/demon/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d1319d069e07f655113328055cfd17ba05ce208410dfc5acd4650eb8fca34ca6",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/demon/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "3db86bb40ab392e863383971cd6224b14dc2fae3310f4726e2b2f0a79c6316c8",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/demon/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "65893ff8663726050aab0e8b9a6e2c0124c328a29307624e935f8bab3b56a1fd",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/angel/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "43b8783ec40185d4ba8607b771980f5ffaee1f9c4fe1b431dd06bc111a0fa3e0",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/angel/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "c8420767c3e697595cc4b7caa4b7e3137e16a645cf60baf443bec6372ad16300",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/angel/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "69359baed6f31952ac497dd26792a561e0f65e94bb733c9ea594d5e6d96a6017",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/angel/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b274a33af0795386b8415a102864fb62e753b83b32f460b72c48103af3f507d7",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fallen/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "e8fba8a7681432440f65cd1456efb160a7519d09f0b6f1462822a725baef45e0",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fallen/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "963004feee676902afbc9f77207dd6aaf7fd01a9cc39681f8053b18a3a61e1d7",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fallen/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "fbdc3471719db34528b1c156ba7536331055189d346f8ce298c6e10c57b86cac",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fallen/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "795580bdb8c64b60dcb3d0d6a4ee5dd99ceccf0f78acf1068379dbcf88a0d3cf",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fox/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "df5c3a8b5a49bbd600f27820a7dfa4779e77a9c5c14fb22296d5a6b4d2015499",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fox/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "32f39f1d87bf2aa0f9fd6c7ac0b28d13f181917a17d434d38a6476a5271c4e33",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fox/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "80ed7ea6faf7291ebe4077f3071d25a7ded46485117b48948a58c6332696422a",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/fox/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "693c9689a0f67427a212a3dcffb8d646fd48e04fb8bfe0bf1cca477531bed992",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/oni/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "834bd2718739db69378bb443dc3f20d991fddcd4dfb0df01b96015bac9d34125",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/oni/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "d68148313aac56389a497bff8eb5dca6550ccef4f84d3fa8348056c1214e4de5",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/oni/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "82fb09f296c528200800d66729c5867ec8a1ba81ab2d8cc659558a22f01e1159",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/oni/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "a66837dced66dcf2d4c3f0dde5dc906561b266dd9090c604b6a38134c4ac1e30",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/spirit/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "faca6b6b87631686bf890c0964dfeb14d8d16f742880cd2dcd7660910c28fcf6",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/spirit/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "09acdb795ea2b467d0c7a4d49c7d52945079b38c27c9ec7972e42c7f28154421",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/spirit/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "74118a7dff1752328c59524c4a641e18766c5d8176b4cd2614b9bc6bb03dc16f",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/spirit/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "086d8103b8c9a7d8877cc554be339f6e2fa288db5fcd51fe129a108d8fda2e83",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/vampire/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "09265b59120f9c4c480915cca4dabdc16f1f5b8eedecef2e7e227c4a93296786",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/vampire/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "19586ec2545da704710c155fe9fa08919bb3130a143962363707f8124f45c105",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/vampire/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "2e511c479b1982f429ede7dcd1fb39ddac0473b2275695bd11df335b887a714f",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/vampire/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "0064101ba3f3a6d9416564d5424a178117fa57cbd8c63855b8497eeccf782363",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/slime/A1.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "aaf188ad72adee303d5630fc4291bb597d638095c4220710fe58cffb56c0c151",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/slime/A2.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "b28425ef966c9f0cc79597c8d25ef39912e004f3a5ce5c78e6a9400093120f96",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/slime/A3.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f282f077526180bcfe9bf39c4c651b4bab39c369e8d9964f7216c46383b50de9",
+    "kind": "awakening",
+    "source": "R03-existing-evolution-04",
+    "originalPath": "awakening/candidates/slime/A4.png",
+    "available": false,
+    "approved": false
+  },
+  {
+    "sha256": "f82715a49d415107be55a145400d7661ecbbf8ece3eddf0ddfb8375b53c6f315",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/f82715a49d415107be55a145400d7661ecbbf8ece3eddf0ddfb8375b53c6f315.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/f82715a49d415107be55a145400d7661ecbbf8ece3eddf0ddfb8375b53c6f315.png",
+    "width": 454,
+    "height": 724,
+    "alphaBounds": [
+      0,
+      9,
+      454,
+      710
+    ],
+    "solidBounds": [
+      107,
+      94,
+      372,
+      578
+    ]
+  },
+  {
+    "sha256": "c0563259f4aaa03527a12d1629fb2cd1b629803d8bc84737f25386b763153d78",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/c0563259f4aaa03527a12d1629fb2cd1b629803d8bc84737f25386b763153d78.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/c0563259f4aaa03527a12d1629fb2cd1b629803d8bc84737f25386b763153d78.png",
+    "width": 427,
+    "height": 724,
+    "alphaBounds": [
+      0,
+      17,
+      427,
+      708
+    ],
+    "solidBounds": [
+      82,
+      93,
+      345,
+      578
+    ]
+  },
+  {
+    "sha256": "cb85716ffafa87c110b6a31533c1d3787ba20bbc3013c972bb8a0c3b7e818024",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/cb85716ffafa87c110b6a31533c1d3787ba20bbc3013c972bb8a0c3b7e818024.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/cb85716ffafa87c110b6a31533c1d3787ba20bbc3013c972bb8a0c3b7e818024.png",
+    "width": 435,
+    "height": 724,
+    "alphaBounds": [
+      3,
+      23,
+      435,
+      708
+    ],
+    "solidBounds": [
+      82,
+      94,
+      364,
+      578
+    ]
+  },
+  {
+    "sha256": "12ab4f87ece2e6a545c9a9f6bbd1ce06449d046b386ce2bb38b8278ca208ceb2",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/12ab4f87ece2e6a545c9a9f6bbd1ce06449d046b386ce2bb38b8278ca208ceb2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/12ab4f87ece2e6a545c9a9f6bbd1ce06449d046b386ce2bb38b8278ca208ceb2.png",
+    "width": 417,
+    "height": 724,
+    "alphaBounds": [
+      0,
+      23,
+      417,
+      724
+    ],
+    "solidBounds": [
+      72,
+      93,
+      335,
+      578
+    ]
+  },
+  {
+    "sha256": "4bd78c5d7d9c6dd9de8ed320cb824953e119842bfbe7ead5d47c7a9a803f4980",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/4bd78c5d7d9c6dd9de8ed320cb824953e119842bfbe7ead5d47c7a9a803f4980.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/4bd78c5d7d9c6dd9de8ed320cb824953e119842bfbe7ead5d47c7a9a803f4980.png",
+    "width": 439,
+    "height": 724,
+    "alphaBounds": [
+      0,
+      23,
+      423,
+      724
+    ],
+    "solidBounds": [
+      82,
+      94,
+      345,
+      578
+    ]
+  },
+  {
+    "sha256": "2e37a5e607be229828c6d10ee1032d5aac967cc3cfcedef9125fce9be11c7396",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/2e37a5e607be229828c6d10ee1032d5aac967cc3cfcedef9125fce9be11c7396.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/2e37a5e607be229828c6d10ee1032d5aac967cc3cfcedef9125fce9be11c7396.png",
+    "width": 355,
+    "height": 446,
+    "alphaBounds": [
+      25,
+      0,
+      354,
+      424
+    ],
+    "solidBounds": [
+      98,
+      10,
+      292,
+      409
+    ]
+  },
+  {
+    "sha256": "c375d21efa55d17c50390b7f336743e1e0e4f1176887e6a42c2062066964f5c0",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/c375d21efa55d17c50390b7f336743e1e0e4f1176887e6a42c2062066964f5c0.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/c375d21efa55d17c50390b7f336743e1e0e4f1176887e6a42c2062066964f5c0.png",
+    "width": 328,
+    "height": 446,
+    "alphaBounds": [
+      0,
+      0,
+      328,
+      446
+    ],
+    "solidBounds": [
+      62,
+      10,
+      268,
+      409
+    ]
+  },
+  {
+    "sha256": "0262e00c930a61b69bb9cdf32ee271c125a6264e93834bea212adf45cf51bd5c",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/0262e00c930a61b69bb9cdf32ee271c125a6264e93834bea212adf45cf51bd5c.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/0262e00c930a61b69bb9cdf32ee271c125a6264e93834bea212adf45cf51bd5c.png",
+    "width": 331,
+    "height": 446,
+    "alphaBounds": [
+      1,
+      0,
+      330,
+      446
+    ],
+    "solidBounds": [
+      60,
+      10,
+      288,
+      409
+    ]
+  },
+  {
+    "sha256": "33afdda980967597e9cafebe0192849d9d357f48c667eca391df7dffdb4c0c98",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/33afdda980967597e9cafebe0192849d9d357f48c667eca391df7dffdb4c0c98.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/33afdda980967597e9cafebe0192849d9d357f48c667eca391df7dffdb4c0c98.png",
+    "width": 312,
+    "height": 446,
+    "alphaBounds": [
+      0,
+      0,
+      312,
+      446
+    ],
+    "solidBounds": [
+      44,
+      10,
+      253,
+      409
+    ]
+  },
+  {
+    "sha256": "cc6b79aefff3f9fb93c5877d4e5bd81211621528b7f0a3bba2b6f8d8a03ba047",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/cc6b79aefff3f9fb93c5877d4e5bd81211621528b7f0a3bba2b6f8d8a03ba047.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/cc6b79aefff3f9fb93c5877d4e5bd81211621528b7f0a3bba2b6f8d8a03ba047.png",
+    "width": 346,
+    "height": 446,
+    "alphaBounds": [
+      0,
+      0,
+      332,
+      417
+    ],
+    "solidBounds": [
+      60,
+      10,
+      254,
+      409
+    ]
+  },
+  {
+    "sha256": "d10319a918b513b7cea4984275c64599718b149c63b3efb21f43d2bf1ac05aa5",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/d10319a918b513b7cea4984275c64599718b149c63b3efb21f43d2bf1ac05aa5.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/d10319a918b513b7cea4984275c64599718b149c63b3efb21f43d2bf1ac05aa5.png",
+    "width": 360,
+    "height": 495,
+    "alphaBounds": [
+      39,
+      25,
+      354,
+      495
+    ],
+    "solidBounds": [
+      48,
+      38,
+      331,
+      476
+    ]
+  },
+  {
+    "sha256": "d0cc30926f10e43c5fa09f53402c78f5cf3aa647ae5e373c81f149fb40ad33cb",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/d0cc30926f10e43c5fa09f53402c78f5cf3aa647ae5e373c81f149fb40ad33cb.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/d0cc30926f10e43c5fa09f53402c78f5cf3aa647ae5e373c81f149fb40ad33cb.png",
+    "width": 309,
+    "height": 495,
+    "alphaBounds": [
+      23,
+      32,
+      309,
+      495
+    ],
+    "solidBounds": [
+      30,
+      38,
+      283,
+      476
+    ]
+  },
+  {
+    "sha256": "35b8dd56d06fe6a7e3c9d4be1daca0d6f1be06bf43ce344c85366db10de5ae1a",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/35b8dd56d06fe6a7e3c9d4be1daca0d6f1be06bf43ce344c85366db10de5ae1a.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/35b8dd56d06fe6a7e3c9d4be1daca0d6f1be06bf43ce344c85366db10de5ae1a.png",
+    "width": 333,
+    "height": 495,
+    "alphaBounds": [
+      1,
+      1,
+      332,
+      481
+    ],
+    "solidBounds": [
+      25,
+      38,
+      310,
+      476
+    ]
+  },
+  {
+    "sha256": "fc74ab2cefc11538e7cc5ae91dba8dd6f212be8bf704a5efb8f2d23c54b7aafb",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/fc74ab2cefc11538e7cc5ae91dba8dd6f212be8bf704a5efb8f2d23c54b7aafb.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/fc74ab2cefc11538e7cc5ae91dba8dd6f212be8bf704a5efb8f2d23c54b7aafb.png",
+    "width": 322,
+    "height": 495,
+    "alphaBounds": [
+      0,
+      1,
+      322,
+      481
+    ],
+    "solidBounds": [
+      23,
+      38,
+      292,
+      476
+    ]
+  },
+  {
+    "sha256": "87ce4188398b6cd54226948f391c147b1285c76a24219bb6662e9c471c9ee13f",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/87ce4188398b6cd54226948f391c147b1285c76a24219bb6662e9c471c9ee13f.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/87ce4188398b6cd54226948f391c147b1285c76a24219bb6662e9c471c9ee13f.png",
+    "width": 348,
+    "height": 495,
+    "alphaBounds": [
+      1,
+      1,
+      328,
+      481
+    ],
+    "solidBounds": [
+      31,
+      38,
+      293,
+      476
+    ]
+  },
+  {
+    "sha256": "3bc8b6b926819be598911f5a46aae6e42413eb04972eaaf31a4ca92372386824",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/3bc8b6b926819be598911f5a46aae6e42413eb04972eaaf31a4ca92372386824.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/3bc8b6b926819be598911f5a46aae6e42413eb04972eaaf31a4ca92372386824.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      15,
+      252,
+      416
+    ],
+    "solidBounds": [
+      58,
+      19,
+      226,
+      393
+    ]
+  },
+  {
+    "sha256": "049d8b21df2febd464bff2e11bac13a72b7c708c25f04884d96be74bf6a413c1",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/049d8b21df2febd464bff2e11bac13a72b7c708c25f04884d96be74bf6a413c1.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/049d8b21df2febd464bff2e11bac13a72b7c708c25f04884d96be74bf6a413c1.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      15,
+      252,
+      415
+    ],
+    "solidBounds": [
+      55,
+      19,
+      225,
+      393
+    ]
+  },
+  {
+    "sha256": "5e2d2138fc856d33e193cdf01ae3b342c8593706d73dfaa42cb9b57e11e9fb71",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/5e2d2138fc856d33e193cdf01ae3b342c8593706d73dfaa42cb9b57e11e9fb71.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/5e2d2138fc856d33e193cdf01ae3b342c8593706d73dfaa42cb9b57e11e9fb71.png",
+    "width": 253,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      15,
+      253,
+      415
+    ],
+    "solidBounds": [
+      53,
+      19,
+      222,
+      393
+    ]
+  },
+  {
+    "sha256": "427bb091aa120ad95af818fe56c63fa1fafde7711f2750f25617f17c5e18d174",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/427bb091aa120ad95af818fe56c63fa1fafde7711f2750f25617f17c5e18d174.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/427bb091aa120ad95af818fe56c63fa1fafde7711f2750f25617f17c5e18d174.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      16,
+      252,
+      416
+    ],
+    "solidBounds": [
+      49,
+      19,
+      219,
+      393
+    ]
+  },
+  {
+    "sha256": "90ddc9a1464db1c96e39be9368f278ae732737a3ae9b5ca99aa70fa0c7de6686",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/90ddc9a1464db1c96e39be9368f278ae732737a3ae9b5ca99aa70fa0c7de6686.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/90ddc9a1464db1c96e39be9368f278ae732737a3ae9b5ca99aa70fa0c7de6686.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      15,
+      238,
+      416
+    ],
+    "solidBounds": [
+      47,
+      19,
+      216,
+      393
+    ]
+  },
+  {
+    "sha256": "c23cea9f7528f4c66a4af8c53ad6d067ad328093d2aa99f1add984de12fa6b79",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/c23cea9f7528f4c66a4af8c53ad6d067ad328093d2aa99f1add984de12fa6b79.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/c23cea9f7528f4c66a4af8c53ad6d067ad328093d2aa99f1add984de12fa6b79.png",
+    "width": 250,
+    "height": 415,
+    "alphaBounds": [
+      0,
+      0,
+      249,
+      415
+    ],
+    "solidBounds": [
+      55,
+      18,
+      228,
+      391
+    ]
+  },
+  {
+    "sha256": "f08a16ccfd2640595a2c2f0dda39054f6cdb07d53be7302a1c165986ee279f5e",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/f08a16ccfd2640595a2c2f0dda39054f6cdb07d53be7302a1c165986ee279f5e.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/f08a16ccfd2640595a2c2f0dda39054f6cdb07d53be7302a1c165986ee279f5e.png",
+    "width": 254,
+    "height": 415,
+    "alphaBounds": [
+      1,
+      0,
+      254,
+      415
+    ],
+    "solidBounds": [
+      54,
+      18,
+      230,
+      391
+    ]
+  },
+  {
+    "sha256": "0cedebb6db9602709fcf43f83d57a06ffe247bb4ad8d84ab3703c37c15bf0d4a",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/0cedebb6db9602709fcf43f83d57a06ffe247bb4ad8d84ab3703c37c15bf0d4a.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/0cedebb6db9602709fcf43f83d57a06ffe247bb4ad8d84ab3703c37c15bf0d4a.png",
+    "width": 253,
+    "height": 415,
+    "alphaBounds": [
+      0,
+      0,
+      253,
+      415
+    ],
+    "solidBounds": [
+      50,
+      18,
+      223,
+      391
+    ]
+  },
+  {
+    "sha256": "fcdc5d16b6f309f9fb8293b413610a911cfe12dfe82b4281afd3a9757b1432ae",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/fcdc5d16b6f309f9fb8293b413610a911cfe12dfe82b4281afd3a9757b1432ae.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/fcdc5d16b6f309f9fb8293b413610a911cfe12dfe82b4281afd3a9757b1432ae.png",
+    "width": 252,
+    "height": 415,
+    "alphaBounds": [
+      0,
+      0,
+      252,
+      415
+    ],
+    "solidBounds": [
+      47,
+      18,
+      222,
+      391
+    ]
+  },
+  {
+    "sha256": "9cf6164adde2bdf38e61d1b31ca58e894bbac39c1714a054747391948c508c69",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/9cf6164adde2bdf38e61d1b31ca58e894bbac39c1714a054747391948c508c69.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/9cf6164adde2bdf38e61d1b31ca58e894bbac39c1714a054747391948c508c69.png",
+    "width": 252,
+    "height": 415,
+    "alphaBounds": [
+      0,
+      0,
+      234,
+      410
+    ],
+    "solidBounds": [
+      45,
+      18,
+      218,
+      391
+    ]
+  },
+  {
+    "sha256": "20a51aa0f14405fa3d686ac32a4ebf2cb6994da2c5c110f7c4d3615c30f165b7",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/20a51aa0f14405fa3d686ac32a4ebf2cb6994da2c5c110f7c4d3615c30f165b7.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/20a51aa0f14405fa3d686ac32a4ebf2cb6994da2c5c110f7c4d3615c30f165b7.png",
+    "width": 259,
+    "height": 416,
+    "alphaBounds": [
+      18,
+      0,
+      259,
+      402
+    ],
+    "solidBounds": [
+      22,
+      18,
+      255,
+      395
+    ]
+  },
+  {
+    "sha256": "76aa7e9ef14e51b135e218f25b2dcbc66a563a6b1b4b4b2238eeab160838398b",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/76aa7e9ef14e51b135e218f25b2dcbc66a563a6b1b4b4b2238eeab160838398b.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/76aa7e9ef14e51b135e218f25b2dcbc66a563a6b1b4b4b2238eeab160838398b.png",
+    "width": 245,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      0,
+      245,
+      416
+    ],
+    "solidBounds": [
+      18,
+      18,
+      240,
+      395
+    ]
+  },
+  {
+    "sha256": "742843f3a311c1ea81ccec7862d0edace3a1a506330a9b278f1346ebe306a43c",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/742843f3a311c1ea81ccec7862d0edace3a1a506330a9b278f1346ebe306a43c.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/742843f3a311c1ea81ccec7862d0edace3a1a506330a9b278f1346ebe306a43c.png",
+    "width": 253,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      0,
+      253,
+      403
+    ],
+    "solidBounds": [
+      24,
+      18,
+      242,
+      395
+    ]
+  },
+  {
+    "sha256": "720aab16a239e7bb58d751f45b60caa3648350ad7a83faddbe11f23723472324",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/720aab16a239e7bb58d751f45b60caa3648350ad7a83faddbe11f23723472324.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/720aab16a239e7bb58d751f45b60caa3648350ad7a83faddbe11f23723472324.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      0,
+      252,
+      416
+    ],
+    "solidBounds": [
+      18,
+      18,
+      246,
+      395
+    ]
+  },
+  {
+    "sha256": "ed6bde01a986e68313d571d7a48586c978f790b539c09e8d73f2eeca166bbebb",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/ed6bde01a986e68313d571d7a48586c978f790b539c09e8d73f2eeca166bbebb.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/ed6bde01a986e68313d571d7a48586c978f790b539c09e8d73f2eeca166bbebb.png",
+    "width": 252,
+    "height": 416,
+    "alphaBounds": [
+      0,
+      10,
+      252,
+      416
+    ],
+    "solidBounds": [
+      17,
+      18,
+      241,
+      395
+    ]
+  },
+  {
+    "sha256": "58718a3625ef4bba043dd3d332e30a6cdb08050dd9eb0fb53a361aed671f5fc0",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/58718a3625ef4bba043dd3d332e30a6cdb08050dd9eb0fb53a361aed671f5fc0.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/58718a3625ef4bba043dd3d332e30a6cdb08050dd9eb0fb53a361aed671f5fc0.png",
+    "width": 245,
+    "height": 418,
+    "alphaBounds": [
+      17,
+      14,
+      241,
+      418
+    ],
+    "solidBounds": [
+      54,
+      17,
+      231,
+      389
+    ]
+  },
+  {
+    "sha256": "193292718d17a10a798257a57f2a23b4d025e99471fdb9dceb02f9a7baa901fe",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/193292718d17a10a798257a57f2a23b4d025e99471fdb9dceb02f9a7baa901fe.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/193292718d17a10a798257a57f2a23b4d025e99471fdb9dceb02f9a7baa901fe.png",
+    "width": 257,
+    "height": 418,
+    "alphaBounds": [
+      1,
+      14,
+      257,
+      418
+    ],
+    "solidBounds": [
+      61,
+      18,
+      238,
+      389
+    ]
+  },
+  {
+    "sha256": "89db633f03174747eec20f3c56a3a185062d10bb8716c03cf6c74325dd1e01cb",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/89db633f03174747eec20f3c56a3a185062d10bb8716c03cf6c74325dd1e01cb.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/89db633f03174747eec20f3c56a3a185062d10bb8716c03cf6c74325dd1e01cb.png",
+    "width": 250,
+    "height": 418,
+    "alphaBounds": [
+      1,
+      14,
+      250,
+      418
+    ],
+    "solidBounds": [
+      42,
+      18,
+      221,
+      389
+    ]
+  },
+  {
+    "sha256": "dbca07854a65ef84d2aeabb655e017bb027006426800b6decfcd3dbcc70f6681",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/dbca07854a65ef84d2aeabb655e017bb027006426800b6decfcd3dbcc70f6681.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/dbca07854a65ef84d2aeabb655e017bb027006426800b6decfcd3dbcc70f6681.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      14,
+      251,
+      418
+    ],
+    "solidBounds": [
+      30,
+      18,
+      210,
+      389
+    ]
+  },
+  {
+    "sha256": "c579d49882170701c1950ee52623451495a21dcf9927469aa464898afbd3aa62",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/c579d49882170701c1950ee52623451495a21dcf9927469aa464898afbd3aa62.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/c579d49882170701c1950ee52623451495a21dcf9927469aa464898afbd3aa62.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      14,
+      233,
+      418
+    ],
+    "solidBounds": [
+      21,
+      18,
+      201,
+      389
+    ]
+  },
+  {
+    "sha256": "f7e91abbfec0dc58f9702639613b9c974a2a5a9f3827bb0b7eb8591dc83b327f",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/f7e91abbfec0dc58f9702639613b9c974a2a5a9f3827bb0b7eb8591dc83b327f.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/f7e91abbfec0dc58f9702639613b9c974a2a5a9f3827bb0b7eb8591dc83b327f.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      251,
+      418
+    ],
+    "solidBounds": [
+      49,
+      5,
+      238,
+      391
+    ]
+  },
+  {
+    "sha256": "bb2f42b32b733798d4b16ea751330a03530031c308e72971de609f3b90285631",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/bb2f42b32b733798d4b16ea751330a03530031c308e72971de609f3b90285631.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/bb2f42b32b733798d4b16ea751330a03530031c308e72971de609f3b90285631.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      1,
+      251,
+      418
+    ],
+    "solidBounds": [
+      46,
+      7,
+      237,
+      391
+    ]
+  },
+  {
+    "sha256": "33fc19e19c21774876691f9678064bf7722dd7990dad26e738c07372c65d7986",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/33fc19e19c21774876691f9678064bf7722dd7990dad26e738c07372c65d7986.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/33fc19e19c21774876691f9678064bf7722dd7990dad26e738c07372c65d7986.png",
+    "width": 250,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      250,
+      418
+    ],
+    "solidBounds": [
+      30,
+      7,
+      232,
+      391
+    ]
+  },
+  {
+    "sha256": "f49a7c0643470ad05ac1300eba3530887e379f444b1a01dd64be85cb6745108d",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/f49a7c0643470ad05ac1300eba3530887e379f444b1a01dd64be85cb6745108d.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/f49a7c0643470ad05ac1300eba3530887e379f444b1a01dd64be85cb6745108d.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      1,
+      251,
+      418
+    ],
+    "solidBounds": [
+      26,
+      7,
+      221,
+      391
+    ]
+  },
+  {
+    "sha256": "e59c44adb9dc2552d22a36b811e1cc4a5ca83de9dfd61959e342835838572492",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/e59c44adb9dc2552d22a36b811e1cc4a5ca83de9dfd61959e342835838572492.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/e59c44adb9dc2552d22a36b811e1cc4a5ca83de9dfd61959e342835838572492.png",
+    "width": 251,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      229,
+      418
+    ],
+    "solidBounds": [
+      21,
+      7,
+      211,
+      391
+    ]
+  },
+  {
+    "sha256": "e6f2efeb4bce456e9c0057a6f6fc3dfe3005b6e1c34ad43b42e648a8a783bb51",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/e6f2efeb4bce456e9c0057a6f6fc3dfe3005b6e1c34ad43b42e648a8a783bb51.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/e6f2efeb4bce456e9c0057a6f6fc3dfe3005b6e1c34ad43b42e648a8a783bb51.png",
+    "width": 270,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      270,
+      418
+    ],
+    "solidBounds": [
+      15,
+      7,
+      266,
+      403
+    ]
+  },
+  {
+    "sha256": "d3dc76c46f1c78fabc91b6c8280a1528a7ff8f6d6168352ed00c13c5ab915193",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/d3dc76c46f1c78fabc91b6c8280a1528a7ff8f6d6168352ed00c13c5ab915193.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/d3dc76c46f1c78fabc91b6c8280a1528a7ff8f6d6168352ed00c13c5ab915193.png",
+    "width": 244,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      244,
+      418
+    ],
+    "solidBounds": [
+      4,
+      8,
+      241,
+      403
+    ]
+  },
+  {
+    "sha256": "51340c760b1be26fa11fbdf0e1d8c9e9019ff163910a5cb48b6e66b6a419a02c",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/51340c760b1be26fa11fbdf0e1d8c9e9019ff163910a5cb48b6e66b6a419a02c.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/51340c760b1be26fa11fbdf0e1d8c9e9019ff163910a5cb48b6e66b6a419a02c.png",
+    "width": 242,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      242,
+      418
+    ],
+    "solidBounds": [
+      6,
+      8,
+      238,
+      404
+    ]
+  },
+  {
+    "sha256": "b424107d2fc0ecfc12587da285cc679f246c1ea34438fb1034ae9687cdf0d5dd",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/b424107d2fc0ecfc12587da285cc679f246c1ea34438fb1034ae9687cdf0d5dd.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/b424107d2fc0ecfc12587da285cc679f246c1ea34438fb1034ae9687cdf0d5dd.png",
+    "width": 242,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      242,
+      418
+    ],
+    "solidBounds": [
+      6,
+      8,
+      236,
+      404
+    ]
+  },
+  {
+    "sha256": "206b09caa0ec4ca8365ae8ee6cf01e95edf2c0da448212e7b127269882927f1e",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/206b09caa0ec4ca8365ae8ee6cf01e95edf2c0da448212e7b127269882927f1e.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/206b09caa0ec4ca8365ae8ee6cf01e95edf2c0da448212e7b127269882927f1e.png",
+    "width": 256,
+    "height": 418,
+    "alphaBounds": [
+      0,
+      0,
+      244,
+      418
+    ],
+    "solidBounds": [
+      4,
+      8,
+      241,
+      404
+    ]
+  },
+  {
+    "sha256": "a7c6747664e5db8dc68b2190f24afa0b3f35dcca73cdc8704947a4735bfe9f74",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/a7c6747664e5db8dc68b2190f24afa0b3f35dcca73cdc8704947a4735bfe9f74.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/a7c6747664e5db8dc68b2190f24afa0b3f35dcca73cdc8704947a4735bfe9f74.png",
+    "width": 315,
+    "height": 345,
+    "alphaBounds": [
+      29,
+      0,
+      314,
+      339
+    ],
+    "solidBounds": [
+      101,
+      10,
+      253,
+      336
+    ]
+  },
+  {
+    "sha256": "ef4734033b2a97b607a5cda952e17c4a939dd4cd5f5fca98ae07e62cd6e5df44",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/ef4734033b2a97b607a5cda952e17c4a939dd4cd5f5fca98ae07e62cd6e5df44.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/ef4734033b2a97b607a5cda952e17c4a939dd4cd5f5fca98ae07e62cd6e5df44.png",
+    "width": 320,
+    "height": 345,
+    "alphaBounds": [
+      26,
+      0,
+      319,
+      339
+    ],
+    "solidBounds": [
+      85,
+      10,
+      237,
+      336
+    ]
+  },
+  {
+    "sha256": "66282d5f621a5c7b54795f744ccea799f1f78f1936917629faa57b8b7db01bef",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/66282d5f621a5c7b54795f744ccea799f1f78f1936917629faa57b8b7db01bef.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/66282d5f621a5c7b54795f744ccea799f1f78f1936917629faa57b8b7db01bef.png",
+    "width": 287,
+    "height": 345,
+    "alphaBounds": [
+      2,
+      0,
+      285,
+      339
+    ],
+    "solidBounds": [
+      63,
+      10,
+      212,
+      336
+    ]
+  },
+  {
+    "sha256": "fb7c46e290c964a327f7e678e427bb5e2f374386652f2bc0b5f0cf90b3855803",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/fb7c46e290c964a327f7e678e427bb5e2f374386652f2bc0b5f0cf90b3855803.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/fb7c46e290c964a327f7e678e427bb5e2f374386652f2bc0b5f0cf90b3855803.png",
+    "width": 302,
+    "height": 345,
+    "alphaBounds": [
+      3,
+      0,
+      294,
+      339
+    ],
+    "solidBounds": [
+      73,
+      10,
+      223,
+      336
+    ]
+  },
+  {
+    "sha256": "7b5842c1ed965c2db4cf1f982adb4e8602f2b7803afa04ae7d0f01bcf1a55ed2",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/7b5842c1ed965c2db4cf1f982adb4e8602f2b7803afa04ae7d0f01bcf1a55ed2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/7b5842c1ed965c2db4cf1f982adb4e8602f2b7803afa04ae7d0f01bcf1a55ed2.png",
+    "width": 312,
+    "height": 345,
+    "alphaBounds": [
+      1,
+      0,
+      266,
+      344
+    ],
+    "solidBounds": [
+      70,
+      10,
+      218,
+      336
+    ]
+  },
+  {
+    "sha256": "df48196921f9617935f1da9a3910e4bc2d3d7f47ca2a37512a180c9fe38304b2",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/df48196921f9617935f1da9a3910e4bc2d3d7f47ca2a37512a180c9fe38304b2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/df48196921f9617935f1da9a3910e4bc2d3d7f47ca2a37512a180c9fe38304b2.png",
+    "width": 307,
+    "height": 335,
+    "alphaBounds": [
+      0,
+      3,
+      290,
+      335
+    ],
+    "solidBounds": [
+      87,
+      6,
+      265,
+      331
+    ]
+  },
+  {
+    "sha256": "da8e26f9cf541a0c5ee79ac6888a39d109fe3ca19ac9d8ab66897d6a42f35a4f",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/da8e26f9cf541a0c5ee79ac6888a39d109fe3ca19ac9d8ab66897d6a42f35a4f.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/da8e26f9cf541a0c5ee79ac6888a39d109fe3ca19ac9d8ab66897d6a42f35a4f.png",
+    "width": 305,
+    "height": 335,
+    "alphaBounds": [
+      2,
+      3,
+      301,
+      335
+    ],
+    "solidBounds": [
+      74,
+      6,
+      259,
+      331
+    ]
+  },
+  {
+    "sha256": "64583a35b92aac36289104fd5ab795cd248aa006067a37b141796de6b7ac0ac4",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/64583a35b92aac36289104fd5ab795cd248aa006067a37b141796de6b7ac0ac4.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/64583a35b92aac36289104fd5ab795cd248aa006067a37b141796de6b7ac0ac4.png",
+    "width": 321,
+    "height": 335,
+    "alphaBounds": [
+      1,
+      2,
+      320,
+      335
+    ],
+    "solidBounds": [
+      69,
+      6,
+      250,
+      331
+    ]
+  },
+  {
+    "sha256": "42a52187558092237c07a88616b1732fdabc250d4ef78d0db19cca213442930b",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/42a52187558092237c07a88616b1732fdabc250d4ef78d0db19cca213442930b.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/42a52187558092237c07a88616b1732fdabc250d4ef78d0db19cca213442930b.png",
+    "width": 296,
+    "height": 335,
+    "alphaBounds": [
+      16,
+      3,
+      289,
+      335
+    ],
+    "solidBounds": [
+      47,
+      6,
+      228,
+      331
+    ]
+  },
+  {
+    "sha256": "6499a9105e7868800f5c70a256db0110bda3e927812585c75ee05481868eaa86",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/6499a9105e7868800f5c70a256db0110bda3e927812585c75ee05481868eaa86.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/6499a9105e7868800f5c70a256db0110bda3e927812585c75ee05481868eaa86.png",
+    "width": 307,
+    "height": 335,
+    "alphaBounds": [
+      2,
+      3,
+      291,
+      335
+    ],
+    "solidBounds": [
+      51,
+      6,
+      223,
+      331
+    ]
+  },
+  {
+    "sha256": "369f3cab2472f3a873bce9ed7c34793b65821468514d7a6ddc7bb51ddf540ab9",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/369f3cab2472f3a873bce9ed7c34793b65821468514d7a6ddc7bb51ddf540ab9.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/369f3cab2472f3a873bce9ed7c34793b65821468514d7a6ddc7bb51ddf540ab9.png",
+    "width": 319,
+    "height": 344,
+    "alphaBounds": [
+      0,
+      0,
+      318,
+      344
+    ],
+    "solidBounds": [
+      60,
+      8,
+      290,
+      336
+    ]
+  },
+  {
+    "sha256": "8f637b096f16611f53b99409ffb83e996196abc66b81dbe646ebd516d0400077",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/8f637b096f16611f53b99409ffb83e996196abc66b81dbe646ebd516d0400077.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/8f637b096f16611f53b99409ffb83e996196abc66b81dbe646ebd516d0400077.png",
+    "width": 295,
+    "height": 344,
+    "alphaBounds": [
+      38,
+      0,
+      275,
+      344
+    ],
+    "solidBounds": [
+      43,
+      8,
+      268,
+      336
+    ]
+  },
+  {
+    "sha256": "5ce39433bacde5840200e243a1314ce1f0e1583104b2b04e338bd08e4636493d",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/5ce39433bacde5840200e243a1314ce1f0e1583104b2b04e338bd08e4636493d.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/5ce39433bacde5840200e243a1314ce1f0e1583104b2b04e338bd08e4636493d.png",
+    "width": 309,
+    "height": 344,
+    "alphaBounds": [
+      29,
+      0,
+      308,
+      344
+    ],
+    "solidBounds": [
+      35,
+      8,
+      275,
+      336
+    ]
+  },
+  {
+    "sha256": "ac462094f141ca040c4da8acc999f6d12d3a42d448b515b92ae05c667877c0a2",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/ac462094f141ca040c4da8acc999f6d12d3a42d448b515b92ae05c667877c0a2.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/ac462094f141ca040c4da8acc999f6d12d3a42d448b515b92ae05c667877c0a2.png",
+    "width": 306,
+    "height": 344,
+    "alphaBounds": [
+      2,
+      0,
+      305,
+      344
+    ],
+    "solidBounds": [
+      26,
+      9,
+      273,
+      336
+    ]
+  },
+  {
+    "sha256": "bd4ac7a7613600e5f1c52cb01cd35b55bb34fe8e5304d15e0a5ca95486d1a004",
+    "kind": "work-crop",
+    "source": "R03-Work-Part35-60(1)",
+    "originalPath": "review/bd4ac7a7613600e5f1c52cb01cd35b55bb34fe8e5304d15e0a5ca95486d1a004.png",
+    "available": true,
+    "approved": false,
+    "path": "recovered/bd4ac7a7613600e5f1c52cb01cd35b55bb34fe8e5304d15e0a5ca95486d1a004.png",
+    "width": 307,
+    "height": 344,
+    "alphaBounds": [
+      18,
+      0,
+      279,
+      344
+    ],
+    "solidBounds": [
+      25,
+      9,
+      265,
+      336
+    ]
+  }
+]
