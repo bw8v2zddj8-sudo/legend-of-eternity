@@ -1,4 +1,5 @@
 const Slime41=require('./slime41');
+const normalArt=require('./normal-art');
 const O=require('./online');
 const tickets=require('./tickets-h');
 const operations=require('./battle-operations');
@@ -10,7 +11,9 @@ const ROOT=path.join(__dirname,'..','public');const PORT=process.env.PORT||3000;
 const reviewArt=!prod&&!process.env.DATABASE_URL&&['isolated','reference'].includes(process.env.LOE_ART_REVIEW);
 const figureRoot=path.join(ROOT,'../assets-source/fullbody');
 const figures=require('./figure-catalog').open(figureRoot,reviewArt,reviewArt&&process.env.LOE_ART_REVIEW==='reference');
-const localPlay=process.env.NODE_ENV==='test'&&process.env.LOE_LOCAL_PLAY==='isolated';
+const stagingPlay=process.env.NODE_ENV==='development'&&process.env.LOE_LOCAL_PLAY==='staging';
+if(stagingPlay&&process.env.DATABASE_URL)throw Error('Staging play requires isolated JSON storage');
+const localPlay=(process.env.NODE_ENV==='test'&&process.env.LOE_LOCAL_PLAY==='isolated')||stagingPlay;
 const lab=localPlay?require('./local44/integration'):null;
 figures.catalog.localPlay=localPlay;
 const MIME={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.webp':'image/webp','.png':'image/png','.mp3':'audio/mpeg'};
@@ -32,6 +35,16 @@ const hash=(p,s)=>crypto.scryptSync(p,s,64).toString('hex');
 function userFor(req,db){const token=cookies(req).sid;if(!token)return null;const generation=tickets.control().generation;const sess=db.sessions.find(s=>s.generation===generation&&s.token===token&&s.expires>Date.now());return sess?db.users.find(u=>u.id===sess.userId):null;}
 async function api(req,res,url){
  const method=req.method;
+ if(method==='GET'&&url.pathname==='/api/ready'){
+   res.setHeader('Cache-Control','no-store');
+   try{
+     const cfg=tickets.control(), snapshot=await read();
+     if((snapshot.hGeneration??cfg.generation)!==cfg.generation||
+        tickets.control().generation!==cfg.generation||
+        !Array.isArray(snapshot.users)||!Array.isArray(snapshot.sessions))throw Error();
+     return send(res,200,{ready:true,battleContract:'H1'});
+   }catch{return send(res,503,{ready:false});}
+ }
  // Validate the snapshot under the write lock, including indirect market transfers.
  const update=fn=>commit(async d=>{
    const ctl=tickets.control();
@@ -56,7 +69,7 @@ async function api(req,res,url){
    if(tickets.control().generation!==ctl.generation)throw Object.assign(Error('復旧確認中です。'),{status:503});
    return result;
  });
- if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'4.4',revision:'R03-RC1',battleContract:'H1',reviewArt,localPlay});
+ if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'4.4',revision:'R03-RC3',battleContract:'H1',reviewArt,localPlay});
  const db=await read();
  if(method==='POST'&&req.headers.origin){try{if(new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'不正なリクエストです。'});}catch{return send(res,403,{error:'不正なリクエストです。'});}}
  if(method==='POST'&&url.pathname==='/api/register'){if(limited(registrationAttempts,req.socket.remoteAddress||'unknown',10))return send(res,429,{error:'登録試行が多すぎます。'});const b=await body(req);const username=String(b.username||'').trim();const password=String(b.password||'');if(!/^[\p{L}\p{N}_-]{3,16}$/u.test(username))return send(res,400,{error:'ユーザー名は3〜16文字（文字・数字・_・-）です。'});if(password.length<8||password.length>72)return send(res,400,{error:'パスワードは8〜72文字にしてください。'});if(db.users.some(u=>u.username.toLowerCase()===username.toLowerCase()))return send(res,409,{error:'そのユーザー名は既に使われています。'});const salt=crypto.randomBytes(16).toString('hex');const passwordHash=hash(password,salt);const token=crypto.randomBytes(32).toString('hex');const user=await update(d=>{if(d.users.some(x=>x.username.toLowerCase()===username.toLowerCase()))throw Object.assign(new Error('そのユーザー名は既に使われています。'),{status:409});const created={id:d.nextId++,username,passwordHash,salt,character:null,updatedAt:Date.now()};d.users.push(created);d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({generation:tickets.control().generation,token,userId:created.id,expires:Date.now()+30*86400000});return created;});return send(res,201,{user:profile(user)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
@@ -175,5 +188,6 @@ async function api(req,res,url){
  return send(res,404,{error:'APIが見つかりません。'});
 }
 const server=http.createServer(async(req,res)=>{try{const url=new URL(req.url,'http://localhost');if(/^\/genesis\/[a-z0-9-]{1,64}\/(monster|material|potion|main|off|head|body|hands|waist|legs|feet|cloak|neck|ring1|ring2|ear|relic)\.svg$/.test(url.pathname)){const [, ,id,kind]=url.pathname.split('/');res.writeHead(200,{'Content-Type':'image/svg+xml','Cache-Control':'public, max-age=86400'});return res.end(X.svg(id,kind.slice(0,-4)));}if(url.pathname.startsWith('/api/'))return await api(req,res,url);if(req.method!=='GET'&&req.method!=='HEAD')return send(res,405,{error:'Method Not Allowed'});let p=decodeURIComponent(url.pathname);if(figures.serve(req,res,p))return;if(p==='/')p='/index.html';const file=path.resolve(ROOT,'.'+p);if(!file.startsWith(ROOT+path.sep)&&file!==path.join(ROOT,'index.html'))return send(res,403,{error:'Forbidden'});const art=path.relative(path.join(ROOT,'art'),file).split(path.sep)[0];
-if(art==='aspects'||(!figures.catalog.reference&&/^(angel|beast|darkelf|demon|dragonkin|dwarf|elf|fallen|fox|highelf|human|oni|slime|spirit|vampire)44$/.test(art)))return send(res,404,{error:'Not Found'});let data;try{data=await fs.readFile(file);}catch{return send(res,404,{error:'Not Found'});}res.writeHead(200,{'Content-Type':MIME[path.extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; script-src 'self' https://esm.sh; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://esm.sh; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",'Cache-Control':'no-store'});res.end(req.method==='HEAD'?undefined:data);}catch(e){fail(res,e);}});
+const relative=path.relative(ROOT,file).split(path.sep).join('/');if(!normalArt.permits(art,relative,figures.catalog.reference))return send(res,404,{error:'Not Found'});let data;try{data=await fs.readFile(file);}catch{return send(res,404,{error:'Not Found'});}if(!normalArt.verified(relative,data))return send(res,409,{error:'Art integrity mismatch'});res.writeHead(200,{'Content-Type':MIME[path.extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; script-src 'self' https://esm.sh; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://esm.sh; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",'Cache-Control':'no-store'});res.end(req.method==='HEAD'?undefined:data);}catch(e){fail(res,e);}});
+if(prod){try{tickets.control()}catch{console.error('External session control is missing or invalid');process.exit(1)}}
 initialize().then(()=>server.listen(PORT,(reviewArt||localPlay)?'127.0.0.1':'0.0.0.0',()=>console.log(`神創の覇道 Web server listening on ${PORT}`))).catch(()=>{console.error('Storage unavailable');process.exit(1)});
