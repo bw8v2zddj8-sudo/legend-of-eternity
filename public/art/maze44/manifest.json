@@ -3,10 +3,10 @@
   "encounter": "/art/maze44/encounter.webp",
   "treasure": "/art/maze44/treasure.webp",
   "altar": "/art/maze44/altar.webp",
-  "hidden": "/art/maze44/hidden.webp",
+  "hidden": "/art/maze44/room-hidden.webp",
   "corridor": "/art/maze44/corridor.webp",
-  "boss": "/art/maze44/encounter.webp",
-  "trap": "/art/maze44/encounter.webp",
-  "puzzle": "/art/maze44/encounter.webp",
-  "stairs": "/art/maze44/encounter.webp"
+  "boss": "/art/maze44/room-boss.webp",
+  "trap": "/art/maze44/room-trap.webp",
+  "puzzle": "/art/maze44/room-puzzle.webp",
+  "stairs": "/art/maze44/room-stairs.webp"
 }
