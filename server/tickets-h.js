@@ -5,10 +5,50 @@ const limits={ttl:86400000,count:1000,bytes:32*1024*1024,perMinute:120};
 function fail(status=409){throw Object.assign(Error(status===426?'画面を更新してください。':'操作を確定できません。状態を再確認してください。'),{status})}
 function control(){
  let cfg;
- try{cfg=JSON.parse(fs.readFileSync(process.env.H_CONTROL,'utf8'))}catch{fail(503)}
- if(cfg?.mode!=='isolated-open'||!Number.isSafeInteger(cfg.generation)||cfg.generation<1||cfg.reconciled!==true||!cfg.keys||typeof cfg.current!=='string'||!Object.hasOwn(cfg.keys,cfg.current)||!/^[a-f0-9]{64}$/.test(cfg.keys[cfg.current]))fail(503);
+
+ function reject(reason){
+  console.error('[H_CONTROL]', reason);
+  fail(503);
+ }
+
+ if(!process.env.H_CONTROL){
+  reject('Environment variable is missing');
+ }
+
+ let raw;
+ try{
+  raw=fs.readFileSync(process.env.H_CONTROL,'utf8');
+ }catch(e){
+  reject('File read failed: '+(e.code||'UNKNOWN'));
+ }
+
+ try{
+  cfg=JSON.parse(raw.replace(/^\uFEFF/,''));
+ }catch{
+  reject('Invalid JSON');
+ }
+
+ if(cfg?.mode!=='isolated-open')
+  reject('Invalid mode');
+
+ if(!Number.isSafeInteger(cfg.generation)||cfg.generation<1)
+  reject('Invalid generation');
+
+ if(cfg.reconciled!==true)
+  reject('Reconciliation required');
+
+ if(!cfg.keys||typeof cfg.current!=='string')
+  reject('Invalid key configuration');
+
+ if(!Object.hasOwn(cfg.keys,cfg.current))
+  reject('Current key not found');
+
+ if(!/^[a-f0-9]{64}$/.test(cfg.keys[cfg.current]))
+  reject('Invalid signing key format');
+
  return cfg;
 }
+
 function canon(v){
  if(Array.isArray(v))return v.map(canon);
  if(v&&typeof v==='object')return Object.fromEntries(Object.keys(v).sort().map(k=>[k,canon(v[k])]));
