@@ -1,0 +1,1 @@
+Stage 02: 675 processed PNGs routed in production portrait renderer; originals preserved. 190 tests passed including HTTP integrity. Dedicated fullbody redraw and browser gameplay validation remain incomplete.

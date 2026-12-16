@@ -1,0 +1,1 @@
+Stage 02 minimum: 675 exact static normal appearances served from a hash-pinned catalog. Existing 160px assets preserved. Dedicated articulated figures, clipping restoration, evolution and equipment motion are NOT approved; existing approval gates remain. Static fallback label remains.
