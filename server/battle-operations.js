@@ -57,7 +57,8 @@ function run(db,u,b,start){
   }
   // Replacing an unused reservation invalidates its revision and cannot award anything.
   u.activeBattle={battleId:randomUUID(),turn:1,target:t};
-  result={};
+  if(mode==='dungeon'){const map=maze.explore(c,u.id);const room=maze.generate(u.id,c.floor).rooms[map.current];c.maze44.active={room:room.id,boss:room.type==='boss'?require('./maze-boss44').profile(c.floor,map.terrain):null};}
+  result=world.beginEncounter(c,floor,mode,db,generatedId);
  }else{
   if(!active||active.battleId!==b.battleId||active.turn!==b.turn||
      JSON.stringify(canonical(active.target))!==JSON.stringify(fields))fail();
@@ -73,6 +74,6 @@ function run(db,u,b,start){
  result.operation=state(u);
  // Freeze the response by value. No expiry or automatic eviction.
  receipts[key]={input,result:JSON.parse(JSON.stringify(result))};
- return result;
+ return receipts[key].result;
 }
 module.exports={run,state};

@@ -417,3 +417,11 @@ button.maze23room.here:disabled{opacity:1!important;cursor:default}
 .maze23scroll.terrain-ruins,.battle-stage.terrain-ruins{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-ruins.webp") center/cover;}
 .maze23scroll.terrain-forest,.battle-stage.terrain-forest{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-forest.webp") center/cover;}
 .maze23scroll.terrain-volcanic,.battle-stage.terrain-volcanic{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-volcanic.webp") center/cover;}
+
+/* RC2: explicit preview height prevents the percentage-height rig collapsing. */
+#lookCreate .look-preview .sd-wrap.normal-reference,.look44-layout .look-preview .sd-wrap.normal-reference{height:clamp(180px,34vh,360px);min-height:180px;display:flex;justify-content:center;align-items:center}
+.look-preview .normal-reference .stage04-rig{height:100%;width:100%;min-height:0;aspect-ratio:auto}
+#lookCreate .look-preview .normal-reference img.portrait,.look-preview .normal-reference img.portrait{width:100%;height:100%;max-width:none;max-height:100%;object-fit:contain}
+.game-layout .battle-stage{height:clamp(280px,52vh,580px);align-items:flex-end;padding:12px 8px 20px;box-sizing:border-box;overflow:hidden}
+.game-layout .battle-stage .battle-player{height:88%;max-height:88%;min-height:0}
+.game-layout .battle-stage .enemy38{height:88%;max-height:88%;object-fit:contain}
