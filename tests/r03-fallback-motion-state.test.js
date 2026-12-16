@@ -1,0 +1,3 @@
+const test=require('node:test'),a=require('node:assert/strict'),F=require('../public/js/fullbody');
+test('fallback frame reports idle rather than falsely reporting dedicated action',()=>{const idle=[{body:'idle',ms:100}],poses={idle};for(const name of F.sequence){const {frames,fallback}=F.resolvePose({poses},name);for(const still of [true,false])a.equal(F.displayFrame(poses,frames,F.playbackMotion(name,fallback),0,still,false).motion,'idle');}});
+test('dedicated action retains its identity when reduced motion is enabled',()=>{const idle=[{body:'idle'}],attack=[{body:'attack'}];const {frames,fallback}=F.resolvePose({poses:{idle,attack}},'attack');a.equal(F.displayFrame({idle,attack},frames,F.playbackMotion('attack',fallback),0,true,false).frame,attack[0]);});

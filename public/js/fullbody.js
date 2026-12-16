@@ -94,11 +94,14 @@ const FullBody=(()=>{
   if(target.some((n,i)=>n<0||n>[guide.width,guide.height][i])||pivot.some((n,i)=>n<0||n>layer.size[i]))return null;
   return {left:target[0]-pivot[0],top:target[1]-pivot[1],width:layer.size[0],height:layer.size[1]};
  }
+ function gearKeys(item){return [...new Set([item?.templateId,item?.id,item?.name].filter(x=>typeof x==='string'&&x))];}
  function composition(frame,gear={},selector){
   const embedded=new Set(frame.embeddedSlots||[]);
   const usedParts=new Set([frame.body]),occupied=new Set();
-  const chosen=(frame.parts||[]).filter(p=>{
-   if(!Object.hasOwn(slots,p.slot)||gear[p.slot]!==p.asset||embedded.has(p.slot)||usedParts.has(p.image)||!['behind','front'].includes(p.plane))return false;
+  // Prefer the most specific equipped identity consistently, regardless of manifest order.
+  const candidates=(frame.parts||[]).map((p,index)=>({p,index,rank:(Array.isArray(gear[p.slot])?gear[p.slot]:[gear[p.slot]]).indexOf(p.asset)})).filter(x=>x.rank>=0).sort((a,b)=>a.rank-b.rank||a.index-b.index).map(x=>x.p);
+  const chosen=candidates.filter(p=>{
+   if(!Object.hasOwn(slots,p.slot)||!(Array.isArray(gear[p.slot])?gear[p.slot]:[gear[p.slot]]).includes(p.asset)||embedded.has(p.slot)||usedParts.has(p.image)||!['behind','front'].includes(p.plane))return false;
    const k=JSON.stringify([p.slot,p.plane]);if(occupied.has(k))return false;occupied.add(k);usedParts.add(p.image);return true;
   });
   const effects=selector?aspectParts(frame,selector).filter(p=>!p.feature||(['wing','tail','aura'].includes(p.feature)&&p.embedded===false&&!frame.embeddedFeatures?.includes(p.feature))):[];
@@ -143,10 +146,26 @@ const FullBody=(()=>{
  function resolvePose(entry,name,review=false){
   const poses=entry?.poses||{};
   if(poses[name]?.length)return {frames:poses[name],fallback:false};
-  if(review&&entry?.reviewOnly===true&&poses.idle?.length)return {frames:poses.idle,fallback:true};
+  if(name!=='idle'&&poses.idle?.length&&(entry?.reviewOnly!==true||review))return {frames:poses.idle,fallback:true};
   return {frames:null,fallback:false};
  }
- const api={resolvePose,minimum,loops,links,distance,lookFields,joints,slots,sequence,look,selector,key,placement,validate,compose,geometry,independentPlacement,renderLayers,envelope,expandGeometry};
+ function normalReferenceAllowed(c,d,html){return d.active===0&&d.race===0&&d.job===0&&!Number(c.form||0)&&typeof html==='string'&&html.includes('class="sd-wrap figure-empty"');}
+ // A missing evolved figure may show the unchanged base portrait, explicitly labelled.
+ // Never present a candidate or a cosmetic mismatch as an approved evolved figure.
+ function evolvedReferenceAllowed(c,d,html){return [d.active,d.race,d.job].every((n,i)=>Number.isInteger(n)&&n>=0&&n<=(i?3:4))&&[d.active,d.race,d.job].some(n=>n>0)&&typeof html==='string'&&html.includes('class="sd-wrap figure-empty"');}
+ function playbackMotion(name,fallback){return fallback?'idle':name;}
+ // A frame event must describe the actual displayed image, including static and fallback poses.
+ function frameEvent(shown,frames,still,fallback,requested){return {motion:shown.motion,index:shown.index,count:still?1:frames.length,hash:shown.frame.body,fallback,requested};}
+ function displayFrame(poses,frames,name,index,still,hidden){
+  if(!still)return {frame:frames[index],index,motion:name};
+  const action=!hidden&&!loops.includes(name)&&frames.length>0;
+  return {frame:action?frames[0]:poses.idle?.[0],index:0,motion:action?name:"idle"};
+ }
+ function staticActionHold(name,frames,still,hidden,fallback){
+  if(!still||hidden||fallback||loops.includes(name)||!frames.length)return 0;
+  return Math.min(2000,Math.max(250,frames.reduce((sum,f)=>sum+f.ms,0)));
+ }
+ const api={frameEvent,playbackMotion,staticActionHold,displayFrame,evolvedReferenceAllowed,normalReferenceAllowed,gearKeys,resolvePose,minimum,loops,links,distance,lookFields,joints,slots,sequence,look,selector,key,placement,validate,compose,geometry,independentPlacement,renderLayers,envelope,expandGeometry};
  if(typeof document==='undefined')return api;
  const data=window.figureCatalog||{entries:[]};
  const catalog=new Map(data.entries.map(e=>[key(e.selector),e]));
@@ -213,7 +232,8 @@ const FullBody=(()=>{
     if(!this.isConnected||serial!==this.serial)return;
     const still=!this.paused&&(document.hidden||document.body.dataset.motion43==='off'||document.body.dataset.lowLoad==='on'||matchMedia('(prefers-reduced-motion: reduce)').matches);
     if(still&&!poses.idle){this.dataset.pose='pending';delete this.dataset.frame;this.textContent='待機画の準備中';return}
-    const frame=still?poses.idle[0]:frames[i];
+    const shown=displayFrame(poses,frames,playbackMotion(name,fallback),i,still,document.hidden);
+    const frame=shown.frame;
     const bounds=trial?(this.overview&&frame.overview||frame.bounds):geometry(this.entry.guide);
     let layers=renderLayers(frame,this.gear,this.entry.selector,this.entry.guide);
     const e=this.layerEnvelope||(this.layerEnvelope=envelope(this.entry,this.gear));
@@ -225,7 +245,7 @@ const FullBody=(()=>{
      if(serial===this.serial&&this.isConnected){this.dataset.pose='pending';delete this.dataset.frame;this.textContent='全身画を読み込めませんでした'}return;
     }
     if(serial!==this.serial||!this.isConnected)return;
-    const stack=this.firstElementChild||document.createElement('span');
+    const stack=this.firstElementChild?.classList.contains('figure-stack')?this.firstElementChild:document.createElement('span');
     stack.className='figure-stack';
     Object.assign(stack.style,{left:x,top:y,width:w,height:h});
     while(stack.childElementCount>hashes.length)stack.lastElementChild.remove();
@@ -236,11 +256,18 @@ const FullBody=(()=>{
      if(img.style.setProperty){img.style.setProperty('width',layers[j].style.width,'important');img.style.setProperty('height',layers[j].style.height,'important');}
      if(!img.parentNode){img.alt='';stack.append(img)}
     });
-    this.dataset.pose=still||fallback?'idle':name;
-    this.dataset.frame=String(still?0:i);
-    if(!stack.parentNode)this.replaceChildren(stack);
-    this.dispatchEvent(new CustomEvent('figure-frame',{detail:{motion:this.dataset.pose,index:still?0:i,count:still?1:frames.length,hash:frame.body,fallback,requested:name}}));
-    if(serial!==this.serial||!this.isConnected||this.paused||still||fallback||frames.length===1&&name==='idle')return;
+    this.dataset.pose=shown.motion;
+    this.dataset.frame=String(shown.index);
+    if(stack.parentNode!==this)this.replaceChildren(stack);
+    this.dispatchEvent(new CustomEvent('figure-frame',{detail:frameEvent(shown,frames,still,fallback,name)}));
+    if(serial!==this.serial||!this.isConnected||this.paused)return;
+    if(still){
+     const hold=fallback&&!document.hidden&&!loops.includes(name)?250:staticActionHold(name,frames,still,document.hidden,fallback);
+     if(hold)this.timer=setTimeout(()=>{if(this.isConnected&&serial===this.serial)this.play('idle')},hold);
+     return;
+    }
+    if(fallback){if(!loops.includes(name))this.timer=setTimeout(()=>{if(this.isConnected&&serial===this.serial)this.play('idle')},250);return;}
+    if(frames.length===1&&loops.includes(name))return;
     this.timer=setTimeout(()=>{
      if(++i===frames.length){
       if(!loops.includes(name)&&!(trial&&this.repeatTrial))return this.play('idle');
@@ -269,7 +296,7 @@ const FullBody=(()=>{
   const k=key(selector(c,d)),entry=catalog.get(k);
   if(!entry)return data.reference?null:'<div class="sd-wrap figure-empty" role="status">全身画の準備中</div>';
   const el=document.createElement('loe-figure');el.dataset.key=k;
-  el.dataset.gear=JSON.stringify(Object.fromEntries(Equipment44.worn(c).map(({slot,item})=>[slot,item.templateId||item.name])));
+  el.dataset.gear=JSON.stringify(Object.fromEntries(Equipment44.worn(c).map(({slot,item})=>[slot,gearKeys(item)])));
   el.setAttribute('role','img');el.setAttribute('aria-label',c.race+' '+c.job);
   return '<div class="sd-wrap figure-frame">'+el.outerHTML+'</div>';
  };

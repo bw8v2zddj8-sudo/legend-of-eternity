@@ -1,0 +1,4 @@
+const test=require('node:test'),a=require('node:assert/strict'),{staticActionHold}=require('../public/js/fullbody');
+const frames=[{ms:100},{ms:150},{ms:200}];
+test('static action returns to idle after a bounded display duration',()=>{a.equal(staticActionHold('attack',frames,true,false,false),450);a.equal(staticActionHold('magic',[{ms:10}],true,false,false),250);a.equal(staticActionHold('awaken',[{ms:9000}],true,false,false),2000);});
+test('no static action timer for loops, hidden documents, fallback or animated playback',()=>{for(const name of ['idle','walk','run'])a.equal(staticActionHold(name,frames,true,false,false),0);a.equal(staticActionHold('attack',frames,true,true,false),0);a.equal(staticActionHold('attack',frames,true,false,true),0);a.equal(staticActionHold('attack',frames,false,false,false),0);});

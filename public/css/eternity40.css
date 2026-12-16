@@ -384,5 +384,36 @@ button.maze23room.here:disabled{opacity:1!important;cursor:default}
   margin-inline:-6px;padding-inline:6px;
 }
 .gallery-art>.figure-frame:has(loe-figure[data-overhang]){overflow:visible}
-/* Isolated review: preserve the character while clearly flagging absent motion. */
-.figure-frame loe-figure[data-motion-fallback]::after{content:'動作未実装・待機画';position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:.65rem;color:#fff;background:#253044d9;pointer-events:none}
+
+/* Existing normal reference, never an approved motion. */
+.sd-wrap.normal-reference{position:relative;width:100%;height:clamp(160px,34vh,360px);overflow:hidden;align-items:flex-end;padding-bottom:1.4em;box-sizing:border-box}
+.normal-reference .sd-sprite{width:100%;height:100%;max-height:100%;object-fit:contain;object-position:center bottom;animation:none!important;transform:none!important}
+.normal-reference-label{position:absolute;bottom:0;left:0;right:0;text-align:center;font-size:10px;line-height:1.2;background:#101827d9;color:#fff}
+.avatar .sd-wrap.normal-reference,.maze23hero .sd-wrap.normal-reference,.battle-player .sd-wrap.normal-reference,.gallery-art>.sd-wrap.normal-reference{height:100%;min-width:0}
+.avatar .normal-reference-label,.maze23hero .normal-reference-label{font-size:7px}
+
+/* Reference-only effects: original character art remains unchanged. */
+.evolved-reference{isolation:isolate}
+.evolved-reference .aspect-layer.aura{z-index:-1;opacity:.35}
+.evolved-reference .aspect-layer.ring{z-index:0;opacity:.45}
+.evolved-reference .sd-sprite{position:relative;z-index:1}
+.evolved-reference .normal-reference-label{z-index:8}
+
+/* Stage 02: preserve source pixel edges on normal race art only. */
+.sd-wrap .sd-sprite.normal-pixel-art { image-rendering: pixelated; }
+
+/* Stage 03 minimum: preserve the original appearance, show independent progression. */
+.evolved-reference .stage03-badges{position:absolute;top:4%;right:4%;z-index:8;color:var(--aspect);background:#101322dd;border:1px solid currentColor;border-radius:4px;padding:2px 5px;font-size:10px;pointer-events:none}
+.evolved-reference[data-race-stage="3"] .ring{border-width:3px;box-shadow:0 0 14px var(--aspect)}
+.evolved-reference[data-job-stage="3"] .sparks{filter:drop-shadow(0 0 7px var(--aspect))}
+
+.normal-reference .stage04-rig{position:relative;width:100%;height:100%;max-width:100%;aspect-ratio:1;align-self:center;display:grid;place-items:center;container-type:size}
+.normal-reference .stage04-rig .sd-sprite{width:min(100cqw,100cqh);height:min(100cqw,100cqh)}
+.stage04-gear{position:absolute;object-fit:contain;aspect-ratio:1;transform:translate(-50%,-50%);max-height:30%;pointer-events:none;image-rendering:pixelated;z-index:2}
+.normal-reference .stage04-rig{width:auto;max-width:100%;height:100%;aspect-ratio:1;flex-shrink:1}
+
+/* Stage 05: terrain variants of existing dungeon art */
+.maze23scroll.terrain-crystal,.battle-stage.terrain-crystal{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-crystal.webp") center/cover;}
+.maze23scroll.terrain-ruins,.battle-stage.terrain-ruins{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-ruins.webp") center/cover;}
+.maze23scroll.terrain-forest,.battle-stage.terrain-forest{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-forest.webp") center/cover;}
+.maze23scroll.terrain-volcanic,.battle-stage.terrain-volcanic{background:linear-gradient(#080e2040,#080e2080),url("/art/maze44/terrain-volcanic.webp") center/cover;}

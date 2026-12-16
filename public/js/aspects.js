@@ -189,6 +189,9 @@ const jobs={
  弓使い:['上級射手','弓聖','天弓神'],格闘家:['上級拳闘士','武聖','武神'],
  召喚士:['上級召喚士','幻獣召喚王','創界召喚神'],騎士:['上級聖騎士','聖騎士王','神聖騎士']
 };
+Object.assign(jobs,{
+ 戦士:['上級戦士','戦王','戦神'],暗殺者:['上級暗殺者','影王','影神'],槍使い:['上級槍士','槍聖','槍神'],僧侶:['上級僧侶','聖者','聖導神'],魔物使い:['上級魔物使い','魔獣王','魔獣神'],精霊術師:['上級精霊術師','精霊王','精霊神'],死霊術師:['上級死霊術師','冥霊王','冥霊神'],魔剣士:['上級魔剣士','魔剣聖','魔剣神'],竜騎士:['上級竜騎士','竜騎王','竜騎神'],盗賊:['上級盗賊','盗賊王','影盗神'],錬金術師:['上級錬金術師','錬金王','創錬神'],結界術師:['上級結界術師','結界王','結界神'],呪術師:['上級呪術師','呪術王','呪術神'],賢者:['上級賢者','大賢者','叡智神'],守護騎士:['上級守護騎士','守護聖騎士','守護神騎士'],斥候:['上級斥候','探索王','探索神']
+});
 const colors={金:'#ffd66b',緑:'#73efaf',白金:'#fff2ce',紫紺:'#9983ff',橙金:'#ffa844',琥珀:'#ecad52',深紅:'#ff4262',黒紫:'#b16aff',黒藍:'#6f8bfd',朱:'#ff6442',水色:'#82eaff',金紫:'#e79cff'};
 const slots=['human','elf','high-elf','dark-elf','dwarf','beast','dragon','demon','angel','fallen','vampire','oni','spirit','fox','slime'];
 const key=Object.fromEntries(Object.keys(races).map((r,i)=>[r,slots[i]]));
@@ -244,6 +247,10 @@ function layers(c,d=describe(c),available=registered,options={}){
  if(d.active>=2)add('sparks');
  return out;
 }
-return {races,names,describe,progress,layers,tailClear,embeddedWing:key=>bakedWings.has(key)};
+function referenceEffects(d){
+ if(!d.spec||![d.active,d.race,d.job].every((n,i)=>Number.isInteger(n)&&n>=0&&n<=(i?3:4)))return [];
+ const out=[];if(d.active||d.race||d.job)out.push("aura");if(d.active>=2||d.race>=2)out.push("ring");if(d.active>=3||d.job>=2)out.push("sparks");return out;
+}
+return {referenceEffects,races,jobs,names,describe,progress,layers,tailClear,embeddedWing:key=>bakedWings.has(key)};
 })();
 if(typeof module!=='undefined')module.exports=Aspects;
