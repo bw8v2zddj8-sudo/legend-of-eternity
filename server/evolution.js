@@ -3,7 +3,7 @@ const weights=[7400,2000,450,100,30,20];
 const groups=['火炎耐性 水流耐性 氷結耐性 雷撃耐性 疾風耐性 大地耐性 神聖耐性 暗黒耐性 毒耐性 麻痺耐性 精神耐性 自然治癒 魔力循環 身体強化 硬化 魔力集中 魔力障壁 危機察知 夜目 採集術 鑑定 精密攻撃 軽業 幸運 学習','火炎操作 水流操作 氷結操作 雷電操作 疾風操作 大地操作 光明操作 暗影操作 生命吸収 魔力吸収 龍鱗 魔眼 影移動 連撃 魔法連鎖 魔力節約 闘気 守護結界 解呪 気配遮断 武具共鳴 精霊感応 魔物使役 錬金術 戦闘学習','火炎無効 氷結無効 雷撃無効 超速再生 魔力再生 魔法反射 物理反撃 能力解析 能力模倣 属性変換 空間収納 瞬間転移 分身生成 魔法融合 限界突破 龍化 精霊召喚 魔力封印 絶対集中 生命探知','完全反転 魔力捕食 万象耐性 空間支配 時間加速 時間遅延 剣域展開 聖域展開 魔王領域 能力吸収 能力統合 不死鳥の加護 絶対障壁 神速思考 武装創造','獄炎之王 氷獄之王 雷霆之王 暴風之王 深淵之王 聖光之王 万象捕食 万象解析 不滅神魂 時空統御','無限進化 因果反転 無限剣域 天魔統率 原初創造'];
 const catalog=groups.flatMap((g,r)=>g.split(' ').map((name,i)=>({id:`a${r}-${i}`,name,rarity:ranks[r],rank:r})));
 function roll(random=Math.random){let n=Math.floor(random()*10000);let r=0;while(r<5&&n>=weights[r])n-=weights[r++];const pool=catalog.filter(x=>x.rank===r);return pool[Math.floor(random()*pool.length)];}
-function init(c){c.evolution??={abilities:{},raceStage:0,jobStage:0};return c.evolution;}
+function init(c){c.evolution??={};const s=c.evolution;s.abilities??={};for(const k of ["raceStage","jobStage"])if(!Number.isSafeInteger(s[k])||s[k]<0)s[k]=0;return s;}
 function grant(c,a,source){const s=init(c);if(s.abilities[a.id])return false;s.abilities[a.id]={...a,mastery:0,enabled:true,source};return true;}
 function history(db,c,type,name){if(!db)return;db.history??=[];if(!db.history.some(x=>x.type===type&&x.name===name))db.history.push({type,name,by:c.name,at:Date.now()});}
 function victory(c,e,db,log,random=Math.random){const s=init(c);for(const a of Object.values(s.abilities))if(a.enabled)a.mastery+=Math.floor(exploration(c,null,()=>1).mastery*transcend(c,e,"victory").mastery);if(random()<.15){const a=roll(random);if(grant(c,a,e.name)){log.push('特殊能力獲得：'+a.name);history(db,c,'能力',a.name);}}if(e.species)history(db,c,'討伐',e.species.id);}
@@ -89,7 +89,7 @@ Object.assign(module.exports,{remaining,townAbilities});
 // Part 15: persistent branching titles, mastery-based ability evolution.
 const paths=[{id:'guardian',name:'守護',ability:'a0-14',stats:['def','res']},{id:'arcane',name:'魔導',ability:'a0-15',stats:['mag','res']},{id:'swift',name:'疾風',ability:'a0-22',stats:['agi','atk']}];
 const upgrades=[['a0-0','a2-0'],['a0-2','a2-1'],['a0-3','a2-2'],['a0-16','a3-12'],['a2-5','a3-0']];
-function options(c){const s=init(c),a=s.abilities;return ['race','job'].flatMap(type=>paths.map(p=>{const stage=(s[type+'Stage']||0)+1,need=s.abilities['a5-0']?.enabled?10:20;return {type,id:p.id,name:p.name+'・'+(type==='race'?c.race:c.job)+' '+stage,stage,level:10*stage,wins:20*stage,ability:catalog.find(x=>x.id===p.ability).name,mastery:need,ready:!c.battle&&c.level>=10*stage&&c.world?.wins>=20*stage&&(a[p.ability]?.mastery||0)>=need};})).concat(upgrades.filter(([from,to])=>a[from]&&!a[to]).map(([from,to])=>({type:'upgrade',id:from,name:catalog.find(x=>x.id===to).name,ability:a[from].name,mastery:s.abilities['a5-0']?.enabled?50:100,ready:!c.battle&&a[from].mastery>=(s.abilities['a5-0']?.enabled?50:100)})));}
+function options(c){const s=init(c),a=s.abilities;return ['race','job'].flatMap(type=>paths.map(p=>{const stage=(s[type+'Stage']||0)+1,need=s.abilities['a5-0']?.enabled?10:20;return {type,id:p.id,name:p.name+'・'+(type==='race'?c.race:c.job)+' '+stage,stage,level:10*stage,wins:20*stage,ability:catalog.find(x=>x.id===p.ability).name,mastery:need,currentMastery:a[p.ability]?.mastery||0,currentLevel:c.level,currentWins:c.world?.wins||0,ready:!c.battle&&c.level>=10*stage&&c.world?.wins>=20*stage&&(a[p.ability]?.mastery||0)>=need};})).concat(upgrades.filter(([from,to])=>a[from]&&!a[to]).map(([from,to])=>({type:'upgrade',id:from,name:catalog.find(x=>x.id===to).name,ability:a[from].name,mastery:s.abilities['a5-0']?.enabled?50:100,currentMastery:a[from].mastery,ready:!c.battle&&a[from].mastery>=(s.abilities['a5-0']?.enabled?50:100)})));}
 const oldAction=module.exports.action;
 function branchAction(c,b,db){if(!['race','job','upgrade'].includes(b.action))return oldAction(c,b,db);const s=init(c),o=options(c).find(x=>x.type===b.action&&x.id===b.id);if(!o?.ready)throw Object.assign(new Error('進化条件を満たしていません'),{status:400});if(b.action==='upgrade'){const to=upgrades.find(x=>x[0]===b.id)[1];grant(c,catalog.find(x=>x.id===to),'能力進化');}else{const p=paths.find(x=>x.id===b.id);s[b.action+'Stage']=o.stage;s[b.action+'Title']=o.name;for(const k of p.stats)c[k]+=Math.round(100*(c.aptitude?.growth?.[k]||1));}s.records??=[];s.records.push({type:b.action,name:o.name,at:Date.now()});history(db,c,'進化',o.name);return c;}
 Object.assign(module.exports,{action:branchAction,options});
@@ -124,3 +124,13 @@ function bond53(c,e,log,random=Math.random){const s=init(c),had=!!s.bonded;oldBo
 function research53(c,action,log){let sum=0;for(const a of Object.values(init(c).abilities)){if(a.enabled&&a.generated?.kind===action){sum+=a.generated.power*(1+Math.min(1,a.mastery/100));}}if(sum>0)log.push('創造能力共鳴');return researchAttack(c,action,log)*(1+Math.min(.6,sum));}
 paths.push({id:'spirit',name:'精霊',ability:'a1-21',stats:['mag','res']},{id:'dragon',name:'竜鱗',ability:'a1-10',stats:['def','atk']});
 Object.assign(module.exports,{action:action53,generatedOptions,fusionOptions,bondVictory:bond53,researchAttack:research53});
+
+// U04: reject stale or invalid progression requests before mutating a character.
+const actionU03=module.exports.action;
+module.exports.action=function(c,b,db){
+ const bad=()=>{throw Object.assign(new Error('進化操作の条件を確認してください。'),{status:400});};
+ if(!c||!b||typeof b.action!=='string'||c.battle)bad();
+ if(b.action==='toggle'&&(!Object.hasOwn(init(c).abilities,b.id)||typeof b.id!=='string'))bad();
+ if(['race','job'].includes(b.action)&&b.stage!==undefined&&b.stage!==init(c)[b.action+'Stage']+1)bad();
+ return actionU03(c,b,db);
+};

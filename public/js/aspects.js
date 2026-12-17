@@ -216,7 +216,7 @@ function progress(c){
  const {unlocked,spec}=describe(c);
  if(!spec||unlocked>=4)return null;
  const stage=unlocked+1, trial=c.awakening?.trial;
- const started=trial?.stage===stage&&Number.isSafeInteger(trial.startWins);
+ const started=trial?.stage===stage&&Number.isSafeInteger(trial.startWins)&&trial.startWins>=0&&trial.startWins<=step(c.world?.wins);
  const wins=started?Math.min(stage,Math.max(0,step(c.world?.wins)-trial.startWins)):0;
  const title=['','種族試練','覚醒試練',spec.trial,'超越試練'][stage];
  return {stage,level:levels[stage],title,started,wins,ready:!c.battle&&c.level>=levels[stage]&&(!started||wins>=stage)};
