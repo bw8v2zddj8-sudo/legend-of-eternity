@@ -1,0 +1,10522 @@
+[
+  {
+    "file": "idle-01.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      352
+    ],
+    "size": [
+      128,
+      202
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 250,
+        "cropPoint": [
+          33,
+          147
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          93,
+          149
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          438
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          86
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          132
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 250,
+        "cropPoint": [
+          33,
+          147
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          149
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          73,
+          158
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          84,
+          187
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          467
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          467
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          93,
+          149
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 250,
+        "cropPoint": [
+          33,
+          147
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          154
+        ]
+      }
+    },
+    "sha256": "e11b89651bb95b94a613e4474b41dfefa19208f11005fcfc138c2edda3febdd9",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        467
+      ],
+      "shoulderL": [
+        661,
+        475
+      ],
+      "shoulderR": [
+        630,
+        475
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-02.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      350
+    ],
+    "size": [
+      128,
+      204
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          151
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          434
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          84
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          482
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          132
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          151
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          73,
+          160
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          84,
+          189
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          465
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          465
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          151
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          456
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          156
+        ]
+      }
+    },
+    "sha256": "6ea08f33f09fd5abbd6759f6c8df01d25535320b9e6ab740b5d485255de9a847",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        465
+      ],
+      "shoulderL": [
+        661,
+        473
+      ],
+      "shoulderR": [
+        630,
+        473
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-03.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      349
+    ],
+    "size": [
+      128,
+      205
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          93,
+          152
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          433
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          84
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          482
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          133
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          152
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          73,
+          161
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          84,
+          190
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          464
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          464
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          93,
+          152
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          157
+        ]
+      }
+    },
+    "sha256": "14329c11b028d21c7cc22827d4e71d72837118a22a4df22a41a6d05bbd7d4f14",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        464
+      ],
+      "shoulderL": [
+        661,
+        472
+      ],
+      "shoulderR": [
+        630,
+        472
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-04.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      353
+    ],
+    "size": [
+      129,
+      201
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          146
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          148
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          440
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          87
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          131
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          146
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          148
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          73,
+          157
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          84,
+          186
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          468
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          468
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          148
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          146
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          460
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          107
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          153
+        ]
+      }
+    },
+    "sha256": "e85d9bb62702ec76f66fb464ab8bd737970ba99b747ea34ae7fabb9ed3e06370",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        468
+      ],
+      "shoulderL": [
+        661,
+        476
+      ],
+      "shoulderR": [
+        630,
+        476
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-05.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      349
+    ],
+    "size": [
+      128,
+      205
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          152
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          433
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          84
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          482
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          133
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          152
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          73,
+          161
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 250,
+        "cropPoint": [
+          84,
+          190
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          464
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          464
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          152
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          150
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          157
+        ]
+      }
+    },
+    "sha256": "8f539e22a3a8e06c3812545a309dd8c380789355a812d2065f4fb996fd74bd05",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        464
+      ],
+      "shoulderL": [
+        661,
+        472
+      ],
+      "shoulderR": [
+        630,
+        472
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-06.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      351
+    ],
+    "size": [
+      129,
+      203
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          150
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          436
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          85
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          483
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          63,
+          132
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          150
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          73,
+          159
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          84,
+          188
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          466
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          466
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          150
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          457
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          68,
+          155
+        ]
+      }
+    },
+    "sha256": "e6fdd3c178e5023547dc0bd8ed7c58b8a0158226c246e96946c060a174bac30e",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        466
+      ],
+      "shoulderL": [
+        661,
+        474
+      ],
+      "shoulderR": [
+        630,
+        474
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-07.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      350
+    ],
+    "size": [
+      128,
+      204
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          93,
+          151
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          434
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          84
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          482
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          132
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          151
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          73,
+          160
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          84,
+          189
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          465
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          465
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          93,
+          151
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          149
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          456
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          68,
+          156
+        ]
+      }
+    },
+    "sha256": "b0effde07f2df403a033d792c46404aa0c4dce1d754ecc351016ab46586a8133",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        465
+      ],
+      "shoulderL": [
+        661,
+        473
+      ],
+      "shoulderR": [
+        630,
+        473
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "idle-08.png",
+    "pose": "idle",
+    "offset": [
+      582,
+      351
+    ],
+    "size": [
+      127,
+      204
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          150
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          645,
+          436
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          85
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          483
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          132
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          62,
+          150
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          73,
+          159
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          666,
+          539
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          84,
+          188
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          645,
+          466
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          645,
+          466
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          63,
+          115
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          675,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          93,
+          150
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          615,
+          499
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          33,
+          148
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          633,
+          457
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          51,
+          106
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          649,
+          505
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          67,
+          154
+        ]
+      }
+    },
+    "sha256": "b9e4ccc331e4f9466067dd150f735a955f72d951885a4a28473e2f8fe88dfb1e",
+    "bilateral": {
+      "handsR": [
+        615,
+        499
+      ],
+      "handsL": [
+        675,
+        501
+      ],
+      "feetR": [
+        624,
+        539
+      ],
+      "feetL": [
+        666,
+        539
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        645,
+        466
+      ],
+      "shoulderL": [
+        661,
+        474
+      ],
+      "shoulderR": [
+        630,
+        474
+      ],
+      "elbowL": [
+        669,
+        489
+      ],
+      "elbowR": [
+        622,
+        488
+      ],
+      "handL": [
+        675,
+        501
+      ],
+      "handR": [
+        615,
+        499
+      ],
+      "hipL": [
+        655,
+        510
+      ],
+      "hipR": [
+        634,
+        510
+      ],
+      "kneeL": [
+        660,
+        524
+      ],
+      "kneeR": [
+        630,
+        524
+      ],
+      "footL": [
+        666,
+        539
+      ],
+      "footR": [
+        624,
+        539
+      ]
+    }
+  },
+  {
+    "file": "walk-01.png",
+    "pose": "walk",
+    "offset": [
+      343,
+      138
+    ],
+    "size": [
+      613,
+      607
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          574,
+          511
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          231,
+          373
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          722,
+          511
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          379,
+          373
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          649,
+          325
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          306,
+          187
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          647,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          304,
+          320
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          574,
+          511
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          231,
+          373
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          301,
+          363
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          671,
+          548
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          328,
+          410
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          646
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          335,
+          508
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          648,
+          406
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          268
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          648,
+          406
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          268
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          722,
+          511
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          379,
+          373
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          574,
+          511
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          231,
+          373
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          613,
+          382
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          270,
+          244
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          658,
+          524
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          315,
+          386
+        ]
+      }
+    },
+    "sha256": "b3b4e4ac5ecf11f5db90a8633b4cefb4cabfab4823b9a2b9f1833fdce5eaa413",
+    "bilateral": {
+      "handsR": [
+        574,
+        511
+      ],
+      "handsL": [
+        722,
+        511
+      ],
+      "feetR": [
+        621,
+        642
+      ],
+      "feetL": [
+        678,
+        646
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        648,
+        406
+      ],
+      "shoulderL": [
+        688,
+        436
+      ],
+      "shoulderR": [
+        604,
+        436
+      ],
+      "elbowL": [
+        712,
+        480
+      ],
+      "elbowR": [
+        587,
+        477
+      ],
+      "handL": [
+        722,
+        511
+      ],
+      "handR": [
+        574,
+        511
+      ],
+      "hipL": [
+        671,
+        548
+      ],
+      "hipR": [
+        628,
+        548
+      ],
+      "kneeL": [
+        682,
+        595
+      ],
+      "kneeR": [
+        631,
+        592
+      ],
+      "footL": [
+        678,
+        646
+      ],
+      "footR": [
+        621,
+        642
+      ]
+    }
+  },
+  {
+    "file": "walk-02.png",
+    "pose": "walk",
+    "offset": [
+      335,
+      130
+    ],
+    "size": [
+      611,
+      621
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          557,
+          473
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          222,
+          343
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          734,
+          504
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          399,
+          374
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          322
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          192
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          645,
+          457
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          310,
+          327
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          557,
+          473
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          222,
+          343
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          371
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          668,
+          546
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          333,
+          416
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          685,
+          632
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          350,
+          502
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          404
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          274
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          404
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          274
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          734,
+          504
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          399,
+          374
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          557,
+          473
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          222,
+          343
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          614,
+          380
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          279,
+          250
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          656,
+          524
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          321,
+          394
+        ]
+      }
+    },
+    "sha256": "bfd4571465531a438cf8f027509b106251dd54cff4dc30571b3edd370e4b2e65",
+    "bilateral": {
+      "handsR": [
+        557,
+        473
+      ],
+      "handsL": [
+        734,
+        504
+      ],
+      "feetR": [
+        609,
+        632
+      ],
+      "feetL": [
+        685,
+        632
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        404
+      ],
+      "shoulderL": [
+        685,
+        435
+      ],
+      "shoulderR": [
+        606,
+        435
+      ],
+      "elbowL": [
+        717,
+        477
+      ],
+      "elbowR": [
+        585,
+        463
+      ],
+      "handL": [
+        734,
+        504
+      ],
+      "handR": [
+        557,
+        473
+      ],
+      "hipL": [
+        668,
+        546
+      ],
+      "hipR": [
+        623,
+        546
+      ],
+      "kneeL": [
+        692,
+        594
+      ],
+      "kneeR": [
+        623,
+        587
+      ],
+      "footL": [
+        685,
+        632
+      ],
+      "footR": [
+        609,
+        632
+      ]
+    }
+  },
+  {
+    "file": "walk-03.png",
+    "pose": "walk",
+    "offset": [
+      342,
+      143
+    ],
+    "size": [
+      621,
+      600
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          594,
+          491
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          252,
+          348
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          498
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          336,
+          355
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          647,
+          335
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          192
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          647,
+          460
+        ],
+        "alpha": 254,
+        "cropPoint": [
+          305,
+          317
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          594,
+          491
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          252,
+          348
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          302,
+          358
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          671,
+          551
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          329,
+          408
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          721,
+          632
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          379,
+          489
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          647,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          268
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          647,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          268
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          498
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          336,
+          355
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          594,
+          491
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          252,
+          348
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          615,
+          389
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          273,
+          246
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          657,
+          526
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          315,
+          383
+        ]
+      }
+    },
+    "sha256": "001020943917fbd8e969dcd5b6cec9f46ee5fbd44fc99a6565c0051468300073",
+    "bilateral": {
+      "handsR": [
+        594,
+        491
+      ],
+      "handsL": [
+        678,
+        498
+      ],
+      "feetR": [
+        611,
+        652
+      ],
+      "feetL": [
+        721,
+        632
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        647,
+        411
+      ],
+      "shoulderL": [
+        688,
+        441
+      ],
+      "shoulderR": [
+        607,
+        438
+      ],
+      "elbowL": [
+        694,
+        481
+      ],
+      "elbowR": [
+        601,
+        478
+      ],
+      "handL": [
+        678,
+        498
+      ],
+      "handR": [
+        594,
+        491
+      ],
+      "hipL": [
+        671,
+        551
+      ],
+      "hipR": [
+        624,
+        551
+      ],
+      "kneeL": [
+        708,
+        595
+      ],
+      "kneeR": [
+        621,
+        602
+      ],
+      "footL": [
+        721,
+        632
+      ],
+      "footR": [
+        611,
+        652
+      ]
+    }
+  },
+  {
+    "file": "walk-04.png",
+    "pose": "walk",
+    "offset": [
+      331,
+      129
+    ],
+    "size": [
+      599,
+      623
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          578,
+          505
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          247,
+          376
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          696,
+          512
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          365,
+          383
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          322
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          313,
+          193
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          643,
+          457
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          312,
+          328
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          578,
+          505
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          247,
+          376
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          313,
+          372
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          669,
+          550
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          338,
+          421
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          672,
+          643
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          341,
+          514
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          404
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          313,
+          275
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          404
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          313,
+          275
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          696,
+          512
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          365,
+          383
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          578,
+          505
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          247,
+          376
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          611,
+          380
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          280,
+          251
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          657,
+          526
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          326,
+          397
+        ]
+      }
+    },
+    "sha256": "73732fcc3c9e90013dcc64792b30c84d1175cf0c6ef3a2f8433e7a7d90be87cb",
+    "bilateral": {
+      "handsR": [
+        578,
+        505
+      ],
+      "handsL": [
+        696,
+        512
+      ],
+      "feetR": [
+        634,
+        619
+      ],
+      "feetL": [
+        672,
+        643
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        404
+      ],
+      "shoulderL": [
+        683,
+        435
+      ],
+      "shoulderR": [
+        603,
+        435
+      ],
+      "elbowL": [
+        693,
+        477
+      ],
+      "elbowR": [
+        589,
+        477
+      ],
+      "handL": [
+        696,
+        512
+      ],
+      "handR": [
+        578,
+        505
+      ],
+      "hipL": [
+        669,
+        550
+      ],
+      "hipR": [
+        624,
+        550
+      ],
+      "kneeL": [
+        672,
+        595
+      ],
+      "kneeR": [
+        634,
+        595
+      ],
+      "footL": [
+        672,
+        643
+      ],
+      "footR": [
+        634,
+        619
+      ]
+    }
+  },
+  {
+    "file": "run-01.png",
+    "pose": "run",
+    "offset": [
+      301,
+      83
+    ],
+    "size": [
+      629,
+      634
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          534,
+          448
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          365
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          767,
+          483
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          466,
+          400
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          628,
+          336
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          327,
+          253
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          640,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          339,
+          372
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          534,
+          448
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          365
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          343,
+          418
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          682,
+          561
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          381,
+          478
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          778,
+          589
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          477,
+          506
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          630,
+          412
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          329,
+          329
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          630,
+          412
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          329,
+          329
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          767,
+          483
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          466,
+          400
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          534,
+          448
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          365
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          593,
+          390
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          292,
+          307
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          663,
+          531
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          362,
+          448
+        ]
+      }
+    },
+    "sha256": "0dc52867d104f522b0541504de45bde34da43cda82c6c1f8e7f8b220ecac73b3",
+    "bilateral": {
+      "handsR": [
+        534,
+        448
+      ],
+      "handsL": [
+        767,
+        483
+      ],
+      "feetR": [
+        559,
+        642
+      ],
+      "feetL": [
+        778,
+        589
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        630,
+        412
+      ],
+      "shoulderL": [
+        707,
+        434
+      ],
+      "shoulderR": [
+        584,
+        430
+      ],
+      "elbowL": [
+        739,
+        455
+      ],
+      "elbowR": [
+        566,
+        458
+      ],
+      "handL": [
+        767,
+        483
+      ],
+      "handR": [
+        534,
+        448
+      ],
+      "hipL": [
+        682,
+        561
+      ],
+      "hipR": [
+        630,
+        561
+      ],
+      "kneeL": [
+        725,
+        571
+      ],
+      "kneeR": [
+        601,
+        603
+      ],
+      "footL": [
+        778,
+        589
+      ],
+      "footR": [
+        559,
+        642
+      ]
+    }
+  },
+  {
+    "file": "run-02.png",
+    "pose": "run",
+    "offset": [
+      325,
+      93
+    ],
+    "size": [
+      618,
+      630
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          554,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          229,
+          362
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          764,
+          490
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          439,
+          397
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          641,
+          338
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          316,
+          245
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          651,
+          460
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          326,
+          367
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          554,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          229,
+          362
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          319,
+          408
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          690,
+          557
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          365,
+          464
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          767,
+          596
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          442,
+          503
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          641,
+          413
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          316,
+          320
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          641,
+          413
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          316,
+          320
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          764,
+          490
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          439,
+          397
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          554,
+          455
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          229,
+          362
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          607,
+          391
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          282,
+          298
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          667,
+          529
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          342,
+          436
+        ]
+      }
+    },
+    "sha256": "3e0e61f9b1089bc6e60d7c9c50cc2d10008c1cfce9c10b57c26e27460423ff76",
+    "bilateral": {
+      "handsR": [
+        554,
+        455
+      ],
+      "handsL": [
+        764,
+        490
+      ],
+      "feetR": [
+        526,
+        610
+      ],
+      "feetL": [
+        767,
+        596
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        641,
+        413
+      ],
+      "shoulderL": [
+        714,
+        441
+      ],
+      "shoulderR": [
+        599,
+        438
+      ],
+      "elbowL": [
+        739,
+        469
+      ],
+      "elbowR": [
+        578,
+        459
+      ],
+      "handL": [
+        764,
+        490
+      ],
+      "handR": [
+        554,
+        455
+      ],
+      "hipL": [
+        690,
+        557
+      ],
+      "hipR": [
+        630,
+        557
+      ],
+      "kneeL": [
+        732,
+        582
+      ],
+      "kneeR": [
+        578,
+        575
+      ],
+      "footL": [
+        767,
+        596
+      ],
+      "footR": [
+        526,
+        610
+      ]
+    }
+  },
+  {
+    "file": "run-03.png",
+    "pose": "run",
+    "offset": [
+      310,
+      77
+    ],
+    "size": [
+      618,
+      643
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          555,
+          476
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          245,
+          399
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          705,
+          504
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          395,
+          427
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          636,
+          342
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          326,
+          265
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          647,
+          459
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          337,
+          382
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          555,
+          476
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          245,
+          399
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          334,
+          424
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          691,
+          562
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          381,
+          485
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          773,
+          590
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          463,
+          513
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          637,
+          415
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          327,
+          338
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          637,
+          415
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          327,
+          338
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          705,
+          504
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          395,
+          427
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          555,
+          476
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          245,
+          399
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          603,
+          393
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          293,
+          316
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          667,
+          531
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          357,
+          454
+        ]
+      }
+    },
+    "sha256": "a9bc10daf50cde2226e5a0da170421ed98ad11d44cdc2f0874bf53d0a00b9149",
+    "bilateral": {
+      "handsR": [
+        555,
+        476
+      ],
+      "handsL": [
+        705,
+        504
+      ],
+      "feetR": [
+        558,
+        658
+      ],
+      "feetL": [
+        773,
+        590
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        637,
+        415
+      ],
+      "shoulderL": [
+        709,
+        436
+      ],
+      "shoulderR": [
+        594,
+        440
+      ],
+      "elbowL": [
+        719,
+        476
+      ],
+      "elbowR": [
+        576,
+        465
+      ],
+      "handL": [
+        705,
+        504
+      ],
+      "handR": [
+        555,
+        476
+      ],
+      "hipL": [
+        691,
+        562
+      ],
+      "hipR": [
+        630,
+        558
+      ],
+      "kneeL": [
+        741,
+        572
+      ],
+      "kneeR": [
+        608,
+        605
+      ],
+      "footL": [
+        773,
+        590
+      ],
+      "footR": [
+        558,
+        658
+      ]
+    }
+  },
+  {
+    "file": "run-04.png",
+    "pose": "run",
+    "offset": [
+      314,
+      77
+    ],
+    "size": [
+      620,
+      643
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          533,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          219,
+          381
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          758,
+          479
+        ],
+        "alpha": 41,
+        "cropPoint": [
+          444,
+          402
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          639,
+          335
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          325,
+          258
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          649,
+          457
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          335,
+          380
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          533,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          219,
+          381
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          330,
+          424
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          694,
+          558
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          380,
+          481
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          769,
+          590
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          455,
+          513
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          640,
+          411
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          326,
+          334
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          640,
+          411
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          326,
+          334
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          758,
+          479
+        ],
+        "alpha": 41,
+        "cropPoint": [
+          444,
+          402
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          533,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          219,
+          381
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          603,
+          389
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          289,
+          312
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          669,
+          529
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          355,
+          452
+        ]
+      }
+    },
+    "sha256": "3629cea19ffeb288a7502efa01981b38d29491e493c96f8f817758155aedef8a",
+    "bilateral": {
+      "handsR": [
+        533,
+        458
+      ],
+      "handsL": [
+        758,
+        479
+      ],
+      "feetR": [
+        540,
+        644
+      ],
+      "feetL": [
+        769,
+        590
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        640,
+        411
+      ],
+      "shoulderL": [
+        712,
+        436
+      ],
+      "shoulderR": [
+        594,
+        433
+      ],
+      "elbowL": [
+        733,
+        461
+      ],
+      "elbowR": [
+        572,
+        468
+      ],
+      "handL": [
+        758,
+        479
+      ],
+      "handR": [
+        533,
+        458
+      ],
+      "hipL": [
+        694,
+        558
+      ],
+      "hipR": [
+        629,
+        558
+      ],
+      "kneeL": [
+        737,
+        576
+      ],
+      "kneeR": [
+        594,
+        601
+      ],
+      "footL": [
+        769,
+        590
+      ],
+      "footR": [
+        540,
+        644
+      ]
+    }
+  },
+  {
+    "file": "guard-01.png",
+    "pose": "guard",
+    "offset": [
+      356,
+      13
+    ],
+    "size": [
+      559,
+      731
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          546,
+          513
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          190,
+          500
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          740,
+          524
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          384,
+          511
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          624,
+          379
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          268,
+          366
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          631,
+          472
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          275,
+          459
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          546,
+          513
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          190,
+          500
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          288,
+          488
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          680,
+          551
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          324,
+          538
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          725,
+          635
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          369,
+          622
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          627,
+          435
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          271,
+          422
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          627,
+          435
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          271,
+          422
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          740,
+          524
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          384,
+          511
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          546,
+          513
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          190,
+          500
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          589,
+          418
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          405
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          662,
+          526
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          306,
+          513
+        ]
+      }
+    },
+    "sha256": "9fda31c4106d847d311a4c3e37c652de73dd7a18bb4514f9a74d3058417dd61b",
+    "bilateral": {
+      "handsR": [
+        546,
+        513
+      ],
+      "handsL": [
+        740,
+        524
+      ],
+      "feetR": [
+        561,
+        635
+      ],
+      "feetL": [
+        725,
+        635
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        627,
+        435
+      ],
+      "shoulderL": [
+        686,
+        459
+      ],
+      "shoulderR": [
+        579,
+        456
+      ],
+      "elbowL": [
+        722,
+        489
+      ],
+      "elbowR": [
+        555,
+        486
+      ],
+      "handL": [
+        740,
+        524
+      ],
+      "handR": [
+        546,
+        513
+      ],
+      "hipL": [
+        680,
+        551
+      ],
+      "hipR": [
+        600,
+        551
+      ],
+      "kneeL": [
+        707,
+        590
+      ],
+      "kneeR": [
+        582,
+        590
+      ],
+      "footL": [
+        725,
+        635
+      ],
+      "footR": [
+        561,
+        635
+      ]
+    }
+  },
+  {
+    "file": "guard-02.png",
+    "pose": "guard",
+    "offset": [
+      388,
+      43
+    ],
+    "size": [
+      559,
+      717
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          548,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          160,
+          388
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          659,
+          475
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          271,
+          432
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          628,
+          397
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          240,
+          354
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          631,
+          474
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          243,
+          431
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          548,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          160,
+          388
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          256,
+          458
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          685,
+          556
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          297,
+          513
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          761,
+          647
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          373,
+          604
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          630,
+          445
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          242,
+          402
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          630,
+          445
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          242,
+          402
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          659,
+          475
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          271,
+          432
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          548,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          160,
+          388
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          583,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          195,
+          388
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          664,
+          528
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          276,
+          485
+        ]
+      }
+    },
+    "sha256": "da6b6ffc4492537ebb12bfd93712f834201c6c50b64432531f887f255be5489b",
+    "bilateral": {
+      "handsR": [
+        548,
+        431
+      ],
+      "handsL": [
+        659,
+        475
+      ],
+      "feetR": [
+        542,
+        647
+      ],
+      "feetL": [
+        761,
+        647
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        630,
+        445
+      ],
+      "shoulderL": [
+        691,
+        463
+      ],
+      "shoulderR": [
+        571,
+        457
+      ],
+      "elbowL": [
+        708,
+        489
+      ],
+      "elbowR": [
+        533,
+        451
+      ],
+      "handL": [
+        659,
+        475
+      ],
+      "handR": [
+        548,
+        431
+      ],
+      "hipL": [
+        685,
+        556
+      ],
+      "hipR": [
+        597,
+        556
+      ],
+      "kneeL": [
+        732,
+        597
+      ],
+      "kneeR": [
+        568,
+        600
+      ],
+      "footL": [
+        761,
+        647
+      ],
+      "footR": [
+        542,
+        647
+      ]
+    }
+  },
+  {
+    "file": "guard-03.png",
+    "pose": "guard",
+    "offset": [
+      431,
+      128
+    ],
+    "size": [
+      380,
+      544
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          547,
+          433
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          116,
+          305
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          587,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          156,
+          334
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          624,
+          379
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          193,
+          251
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          624,
+          467
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          193,
+          339
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          547,
+          433
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          116,
+          305
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          213,
+          373
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          695,
+          552
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          264,
+          424
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          763,
+          640
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          332,
+          512
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          627,
+          435
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          196,
+          307
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          627,
+          435
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          196,
+          307
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          587,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          156,
+          334
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          547,
+          433
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          116,
+          305
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          576,
+          419
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          145,
+          291
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          670,
+          527
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          239,
+          399
+        ]
+      }
+    },
+    "sha256": "33e6183ebb767abf49b06a378ff9ef079a64e249d68a02dfde9c90bc49689fb8",
+    "bilateral": {
+      "handsR": [
+        547,
+        433
+      ],
+      "handsL": [
+        587,
+        462
+      ],
+      "feetR": [
+        536,
+        640
+      ],
+      "feetL": [
+        763,
+        640
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        627,
+        435
+      ],
+      "shoulderL": [
+        682,
+        455
+      ],
+      "shoulderR": [
+        563,
+        446
+      ],
+      "elbowL": [
+        690,
+        481
+      ],
+      "elbowR": [
+        527,
+        437
+      ],
+      "handL": [
+        587,
+        462
+      ],
+      "handR": [
+        547,
+        433
+      ],
+      "hipL": [
+        695,
+        552
+      ],
+      "hipR": [
+        589,
+        552
+      ],
+      "kneeL": [
+        732,
+        598
+      ],
+      "kneeR": [
+        552,
+        598
+      ],
+      "footL": [
+        763,
+        640
+      ],
+      "footR": [
+        536,
+        640
+      ]
+    }
+  },
+  {
+    "file": "guard-04.png",
+    "pose": "guard",
+    "offset": [
+      333,
+      123
+    ],
+    "size": [
+      498,
+      551
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          546,
+          439
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          213,
+          316
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          589,
+          468
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          256,
+          345
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          629,
+          381
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          296,
+          258
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          626,
+          468
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          293,
+          345
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          546,
+          439
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          213,
+          316
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          378
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          696,
+          555
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          363,
+          432
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          772,
+          641
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          439,
+          518
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          631,
+          436
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          298,
+          313
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          631,
+          436
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          298,
+          313
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          589,
+          468
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          256,
+          345
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          546,
+          439
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          213,
+          316
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          577,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          244,
+          297
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          670,
+          528
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          337,
+          405
+        ]
+      }
+    },
+    "sha256": "c4a38a946875fd03a568ae73098abd7626bfd90d1cd66bfe4203be35390489b7",
+    "bilateral": {
+      "handsR": [
+        546,
+        439
+      ],
+      "handsL": [
+        589,
+        468
+      ],
+      "feetR": [
+        535,
+        641
+      ],
+      "feetL": [
+        772,
+        641
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        631,
+        436
+      ],
+      "shoulderL": [
+        682,
+        454
+      ],
+      "shoulderR": [
+        564,
+        450
+      ],
+      "elbowL": [
+        696,
+        483
+      ],
+      "elbowR": [
+        531,
+        443
+      ],
+      "handL": [
+        589,
+        468
+      ],
+      "handR": [
+        546,
+        439
+      ],
+      "hipL": [
+        696,
+        555
+      ],
+      "hipR": [
+        595,
+        555
+      ],
+      "kneeL": [
+        738,
+        601
+      ],
+      "kneeR": [
+        555,
+        599
+      ],
+      "footL": [
+        772,
+        641
+      ],
+      "footR": [
+        535,
+        641
+      ]
+    }
+  },
+  {
+    "file": "attack-01.png",
+    "pose": "attack",
+    "offset": [
+      522,
+      296
+    ],
+    "size": [
+      301,
+      296
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          585,
+          502
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          63,
+          206
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          709,
+          512
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          187,
+          216
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          661,
+          429
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          139,
+          133
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          652,
+          486
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          130,
+          190
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          585,
+          502
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          63,
+          206
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          122,
+          205
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          667,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          145,
+          222
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          690,
+          563
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          168,
+          267
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          659,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          137,
+          166
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          659,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          137,
+          166
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          709,
+          512
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          187,
+          216
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          585,
+          502
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          63,
+          206
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          624,
+          452
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          102,
+          156
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          655,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          133,
+          214
+        ]
+      }
+    },
+    "sha256": "e45a56a62a8ce118ad3aed2cb78441951b79bea7927040144508be4953578e34",
+    "bilateral": {
+      "handsR": [
+        585,
+        502
+      ],
+      "handsL": [
+        709,
+        512
+      ],
+      "feetR": [
+        566,
+        563
+      ],
+      "feetL": [
+        690,
+        563
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        659,
+        462
+      ],
+      "shoulderL": [
+        682,
+        481
+      ],
+      "shoulderR": [
+        615,
+        476
+      ],
+      "elbowL": [
+        696,
+        499
+      ],
+      "elbowR": [
+        597,
+        490
+      ],
+      "handL": [
+        709,
+        512
+      ],
+      "handR": [
+        585,
+        502
+      ],
+      "hipL": [
+        667,
+        518
+      ],
+      "hipR": [
+        621,
+        516
+      ],
+      "kneeL": [
+        684,
+        541
+      ],
+      "kneeR": [
+        589,
+        541
+      ],
+      "footL": [
+        690,
+        563
+      ],
+      "footR": [
+        566,
+        563
+      ]
+    }
+  },
+  {
+    "file": "attack-02.png",
+    "pose": "attack",
+    "offset": [
+      500,
+      289
+    ],
+    "size": [
+      325,
+      311
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          598,
+          473
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          98,
+          184
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          635,
+          483
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          135,
+          194
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          649,
+          444
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          149,
+          155
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          647,
+          488
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          147,
+          199
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          598,
+          473
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          98,
+          184
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          144,
+          212
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          664,
+          526
+        ],
+        "alpha": 250,
+        "cropPoint": [
+          164,
+          237
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          686,
+          575
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          186,
+          286
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          648,
+          470
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          148,
+          181
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          648,
+          470
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          148,
+          181
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          635,
+          483
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          135,
+          194
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          598,
+          473
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          98,
+          184
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          625,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          125,
+          173
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          654,
+          514
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          154,
+          225
+        ]
+      }
+    },
+    "sha256": "f1c38548f76c737754ec09560a4e18c7d3622dd6e97602ee96912d7e66210595",
+    "bilateral": {
+      "handsR": [
+        598,
+        473
+      ],
+      "handsL": [
+        635,
+        483
+      ],
+      "feetR": [
+        561,
+        574
+      ],
+      "feetL": [
+        686,
+        575
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        648,
+        470
+      ],
+      "shoulderL": [
+        673,
+        483
+      ],
+      "shoulderR": [
+        619,
+        479
+      ],
+      "elbowL": [
+        670,
+        498
+      ],
+      "elbowR": [
+        605,
+        489
+      ],
+      "handL": [
+        635,
+        483
+      ],
+      "handR": [
+        598,
+        473
+      ],
+      "hipL": [
+        664,
+        526
+      ],
+      "hipR": [
+        621,
+        526
+      ],
+      "kneeL": [
+        677,
+        552
+      ],
+      "kneeR": [
+        588,
+        552
+      ],
+      "footL": [
+        686,
+        575
+      ],
+      "footR": [
+        561,
+        574
+      ]
+    }
+  },
+  {
+    "file": "attack-03.png",
+    "pose": "attack",
+    "offset": [
+      447,
+      288
+    ],
+    "size": [
+      456,
+      311
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          655,
+          490
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          208,
+          202
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          697,
+          503
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          250,
+          215
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          667,
+          420
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          220,
+          132
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          655,
+          481
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          208,
+          193
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          655,
+          490
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          208,
+          202
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          197,
+          213
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          660,
+          523
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          213,
+          235
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          677,
+          556
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          230,
+          268
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          664,
+          457
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          217,
+          169
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          664,
+          457
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          217,
+          169
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          697,
+          503
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          250,
+          215
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          655,
+          490
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          208,
+          202
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          627,
+          446
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          180,
+          158
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          512
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          205,
+          224
+        ]
+      }
+    },
+    "sha256": "9142c8d177eb7c9cc1cf8d50f4754001de3159d35d1a4d4a6ac5f8eceb493379",
+    "bilateral": {
+      "handsR": [
+        655,
+        490
+      ],
+      "handsL": [
+        697,
+        503
+      ],
+      "feetR": [
+        559,
+        547
+      ],
+      "feetL": [
+        677,
+        556
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        664,
+        457
+      ],
+      "shoulderL": [
+        684,
+        474
+      ],
+      "shoulderR": [
+        618,
+        468
+      ],
+      "elbowL": [
+        693,
+        494
+      ],
+      "elbowR": [
+        631,
+        488
+      ],
+      "handL": [
+        697,
+        503
+      ],
+      "handR": [
+        655,
+        490
+      ],
+      "hipL": [
+        660,
+        523
+      ],
+      "hipR": [
+        613,
+        518
+      ],
+      "kneeL": [
+        671,
+        543
+      ],
+      "kneeR": [
+        581,
+        538
+      ],
+      "footL": [
+        677,
+        556
+      ],
+      "footR": [
+        559,
+        547
+      ]
+    }
+  },
+  {
+    "file": "attack-04.png",
+    "pose": "attack",
+    "offset": [
+      429,
+      289
+    ],
+    "size": [
+      512,
+      334
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          652,
+          489
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          223,
+          200
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          706,
+          510
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          277,
+          221
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          665,
+          425
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          236,
+          136
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          654,
+          484
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          225,
+          195
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          652,
+          489
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          223,
+          200
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          215,
+          212
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          664,
+          528
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          235,
+          239
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          685,
+          563
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          256,
+          274
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          662,
+          460
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          171
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          662,
+          460
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          233,
+          171
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          706,
+          510
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          277,
+          221
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          652,
+          489
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          223,
+          200
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          626,
+          450
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          197,
+          161
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          654,
+          515
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          225,
+          226
+        ]
+      }
+    },
+    "sha256": "44b80966bce5c142baa4e1dce1d43f0337e00f4d56a1d34f35a0861e60a69008",
+    "bilateral": {
+      "handsR": [
+        652,
+        489
+      ],
+      "handsL": [
+        706,
+        510
+      ],
+      "feetR": [
+        553,
+        561
+      ],
+      "feetL": [
+        685,
+        563
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        662,
+        460
+      ],
+      "shoulderL": [
+        683,
+        477
+      ],
+      "shoulderR": [
+        617,
+        473
+      ],
+      "elbowL": [
+        695,
+        497
+      ],
+      "elbowR": [
+        621,
+        495
+      ],
+      "handL": [
+        706,
+        510
+      ],
+      "handR": [
+        652,
+        489
+      ],
+      "hipL": [
+        664,
+        528
+      ],
+      "hipR": [
+        611,
+        524
+      ],
+      "kneeL": [
+        681,
+        547
+      ],
+      "kneeR": [
+        580,
+        545
+      ],
+      "footL": [
+        685,
+        563
+      ],
+      "footR": [
+        553,
+        561
+      ]
+    }
+  },
+  {
+    "file": "magic-01.png",
+    "pose": "magic",
+    "offset": [
+      400,
+      51
+    ],
+    "size": [
+      452,
+      651
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          499,
+          412
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          99,
+          361
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          751,
+          514
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          351,
+          463
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          320
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          244,
+          269
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          639,
+          453
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          239,
+          402
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          499,
+          412
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          99,
+          361
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          244,
+          450
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          678,
+          544
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          278,
+          493
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          730,
+          668
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          330,
+          617
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          403
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          244,
+          352
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          403
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          244,
+          352
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          751,
+          514
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          351,
+          463
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          499,
+          412
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          99,
+          361
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          586,
+          378
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          186,
+          327
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          661,
+          522
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          261,
+          471
+        ]
+      }
+    },
+    "sha256": "a3b325ac8cb24ac4cbe41d88f2a9aac57a0fe34ec21ab2f73bf4241833319951",
+    "bilateral": {
+      "handsR": [
+        499,
+        412
+      ],
+      "handsL": [
+        751,
+        514
+      ],
+      "feetR": [
+        542,
+        668
+      ],
+      "feetL": [
+        730,
+        668
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        403
+      ],
+      "shoulderL": [
+        700,
+        429
+      ],
+      "shoulderR": [
+        572,
+        429
+      ],
+      "elbowL": [
+        725,
+        472
+      ],
+      "elbowR": [
+        542,
+        455
+      ],
+      "handL": [
+        751,
+        514
+      ],
+      "handR": [
+        499,
+        412
+      ],
+      "hipL": [
+        678,
+        544
+      ],
+      "hipR": [
+        610,
+        544
+      ],
+      "kneeL": [
+        713,
+        600
+      ],
+      "kneeR": [
+        572,
+        600
+      ],
+      "footL": [
+        730,
+        668
+      ],
+      "footR": [
+        542,
+        668
+      ]
+    }
+  },
+  {
+    "file": "magic-02.png",
+    "pose": "magic",
+    "offset": [
+      333,
+      63
+    ],
+    "size": [
+      591,
+      671
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          499,
+          420
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          166,
+          357
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          764,
+          492
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          431,
+          429
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          334
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          271
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          641,
+          458
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          308,
+          395
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          499,
+          420
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          166,
+          357
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          438
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          687,
+          552
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          354,
+          489
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          751,
+          659
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          418,
+          596
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          348
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          348
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          764,
+          492
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          431,
+          429
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          499,
+          420
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          166,
+          357
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          593,
+          388
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          260,
+          325
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          665,
+          526
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          332,
+          463
+        ]
+      }
+    },
+    "sha256": "10a97c4dc5392ef18ec7e15216545e995514502a48a269ac3a9492bfccb1f2ae",
+    "bilateral": {
+      "handsR": [
+        499,
+        420
+      ],
+      "handsL": [
+        764,
+        492
+      ],
+      "feetR": [
+        533,
+        659
+      ],
+      "feetL": [
+        751,
+        659
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        411
+      ],
+      "shoulderL": [
+        700,
+        437
+      ],
+      "shoulderR": [
+        580,
+        437
+      ],
+      "elbowL": [
+        734,
+        475
+      ],
+      "elbowR": [
+        542,
+        458
+      ],
+      "handL": [
+        764,
+        492
+      ],
+      "handR": [
+        499,
+        420
+      ],
+      "hipL": [
+        687,
+        552
+      ],
+      "hipR": [
+        602,
+        552
+      ],
+      "kneeL": [
+        721,
+        607
+      ],
+      "kneeR": [
+        572,
+        607
+      ],
+      "footL": [
+        751,
+        659
+      ],
+      "footR": [
+        533,
+        659
+      ]
+    }
+  },
+  {
+    "file": "magic-03.png",
+    "pose": "magic",
+    "offset": [
+      8,
+      55
+    ],
+    "size": [
+      833,
+      651
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          469,
+          407
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          461,
+          352
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          768,
+          497
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          760,
+          442
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          629,
+          327
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          621,
+          272
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          631,
+          454
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          623,
+          399
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          469,
+          407
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          461,
+          352
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          636,
+          446
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          682,
+          552
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          674,
+          497
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          746,
+          668
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          738,
+          613
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          631,
+          407
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          623,
+          352
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          631,
+          407
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          623,
+          352
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          768,
+          497
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          760,
+          442
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          469,
+          407
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          461,
+          352
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          580,
+          384
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          572,
+          329
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          663,
+          526
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          655,
+          471
+        ]
+      }
+    },
+    "sha256": "bb114cf98a0f54ed1fa3ab6a391632fba8d06f0d868ee2d84adf992e5dc87a44",
+    "bilateral": {
+      "handsR": [
+        469,
+        407
+      ],
+      "handsL": [
+        768,
+        497
+      ],
+      "feetR": [
+        490,
+        672
+      ],
+      "feetL": [
+        746,
+        668
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        631,
+        407
+      ],
+      "shoulderL": [
+        695,
+        433
+      ],
+      "shoulderR": [
+        567,
+        429
+      ],
+      "elbowL": [
+        729,
+        471
+      ],
+      "elbowR": [
+        516,
+        420
+      ],
+      "handL": [
+        768,
+        497
+      ],
+      "handR": [
+        469,
+        407
+      ],
+      "hipL": [
+        682,
+        552
+      ],
+      "hipR": [
+        601,
+        552
+      ],
+      "kneeL": [
+        712,
+        604
+      ],
+      "kneeR": [
+        546,
+        608
+      ],
+      "footL": [
+        746,
+        668
+      ],
+      "footR": [
+        490,
+        672
+      ]
+    }
+  },
+  {
+    "file": "potion-01.png",
+    "pose": "potion",
+    "offset": [
+      445,
+      63
+    ],
+    "size": [
+      398,
+      650
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          601,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          156,
+          400
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          691,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          246,
+          400
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          320
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          199,
+          257
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          642,
+          452
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          197,
+          389
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          601,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          156,
+          400
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          199,
+          438
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          686,
+          556
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          241,
+          493
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          729,
+          676
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          284,
+          613
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          403
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          199,
+          340
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          403
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          199,
+          340
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          691,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          246,
+          400
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          601,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          156,
+          400
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          602,
+          378
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          157,
+          315
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          665,
+          528
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          220,
+          465
+        ]
+      }
+    },
+    "sha256": "2da27cb890f34f8ec5e79ea18bde46079fc8e45297809f353a791c8e02bbef20",
+    "bilateral": {
+      "handsR": [
+        601,
+        463
+      ],
+      "handsL": [
+        691,
+        463
+      ],
+      "feetR": [
+        550,
+        676
+      ],
+      "feetL": [
+        729,
+        676
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        403
+      ],
+      "shoulderL": [
+        691,
+        428
+      ],
+      "shoulderR": [
+        592,
+        428
+      ],
+      "elbowL": [
+        725,
+        463
+      ],
+      "elbowR": [
+        563,
+        463
+      ],
+      "handL": [
+        691,
+        463
+      ],
+      "handR": [
+        601,
+        463
+      ],
+      "hipL": [
+        686,
+        556
+      ],
+      "hipR": [
+        601,
+        556
+      ],
+      "kneeL": [
+        712,
+        612
+      ],
+      "kneeR": [
+        575,
+        612
+      ],
+      "footL": [
+        729,
+        676
+      ],
+      "footR": [
+        550,
+        676
+      ]
+    }
+  },
+  {
+    "file": "potion-02.png",
+    "pose": "potion",
+    "offset": [
+      323,
+      59
+    ],
+    "size": [
+      624,
+      689
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          592,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          269,
+          404
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          703,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          380,
+          404
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          327
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          321,
+          268
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          456
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          321,
+          397
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          592,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          269,
+          404
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          321,
+          442
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          686,
+          556
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          363,
+          497
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          725,
+          663
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          402,
+          604
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          407
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          321,
+          348
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          407
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          321,
+          348
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          703,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          380,
+          404
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          592,
+          463
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          269,
+          404
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          602,
+          384
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          279,
+          325
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          665,
+          528
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          342,
+          469
+        ]
+      }
+    },
+    "sha256": "83c2517fee802226bf782b15bbd1bd488463dcc0633c032bb776940893804cba",
+    "bilateral": {
+      "handsR": [
+        592,
+        463
+      ],
+      "handsL": [
+        703,
+        463
+      ],
+      "feetR": [
+        567,
+        663
+      ],
+      "feetL": [
+        725,
+        663
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        407
+      ],
+      "shoulderL": [
+        695,
+        433
+      ],
+      "shoulderR": [
+        592,
+        433
+      ],
+      "elbowL": [
+        725,
+        463
+      ],
+      "elbowR": [
+        558,
+        463
+      ],
+      "handL": [
+        703,
+        463
+      ],
+      "handR": [
+        592,
+        463
+      ],
+      "hipL": [
+        686,
+        556
+      ],
+      "hipR": [
+        601,
+        556
+      ],
+      "kneeL": [
+        708,
+        608
+      ],
+      "kneeR": [
+        588,
+        608
+      ],
+      "footL": [
+        725,
+        663
+      ],
+      "footR": [
+        567,
+        663
+      ]
+    }
+  },
+  {
+    "file": "potion-03.png",
+    "pose": "potion",
+    "offset": [
+      294,
+      8
+    ],
+    "size": [
+      735,
+      731
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          507,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          213,
+          412
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          785,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          491,
+          412
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          310
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          350,
+          302
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          450
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          350,
+          442
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          507,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          213,
+          412
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          350,
+          493
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          691,
+          548
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          397,
+          540
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          750,
+          654
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          456,
+          646
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          398
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          350,
+          390
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          398
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          350,
+          390
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          785,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          491,
+          412
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          507,
+          420
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          213,
+          412
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          603,
+          372
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          364
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          668,
+          525
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          374,
+          517
+        ]
+      }
+    },
+    "sha256": "0ccf9aecdfb39fad7cfc62d9b328137fe4bd75258e0de6e3ab3e4c110e2c179b",
+    "bilateral": {
+      "handsR": [
+        507,
+        420
+      ],
+      "handsL": [
+        785,
+        420
+      ],
+      "feetR": [
+        554,
+        654
+      ],
+      "feetL": [
+        750,
+        654
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        398
+      ],
+      "shoulderL": [
+        695,
+        424
+      ],
+      "shoulderR": [
+        593,
+        424
+      ],
+      "elbowL": [
+        746,
+        450
+      ],
+      "elbowR": [
+        546,
+        450
+      ],
+      "handL": [
+        785,
+        420
+      ],
+      "handR": [
+        507,
+        420
+      ],
+      "hipL": [
+        691,
+        548
+      ],
+      "hipR": [
+        605,
+        548
+      ],
+      "kneeL": [
+        729,
+        599
+      ],
+      "kneeR": [
+        571,
+        599
+      ],
+      "footL": [
+        750,
+        654
+      ],
+      "footR": [
+        554,
+        654
+      ]
+    }
+  },
+  {
+    "file": "skill-01.png",
+    "pose": "skill",
+    "offset": [
+      380,
+      196
+    ],
+    "size": [
+      455,
+      384
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          567,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          314
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          699,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          319,
+          322
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          698,
+          392
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          318,
+          196
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          684,
+          470
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          304,
+          274
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          567,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          314
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          264,
+          305
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          657,
+          523
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          277,
+          327
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          691,
+          557
+        ],
+        "alpha": 194,
+        "cropPoint": [
+          311,
+          361
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          691,
+          442
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          246
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          691,
+          442
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          311,
+          246
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          699,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          319,
+          322
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          567,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          314
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          650,
+          427
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          270,
+          231
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          650,
+          512
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          270,
+          316
+        ]
+      }
+    },
+    "sha256": "d9997013047e6dfc0990313cb26d8d1b2b1ff428a3b61cd0d1e882d2b297c83d",
+    "bilateral": {
+      "handsR": [
+        567,
+        510
+      ],
+      "handsL": [
+        699,
+        518
+      ],
+      "feetR": [
+        503,
+        557
+      ],
+      "feetL": [
+        691,
+        557
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        691,
+        442
+      ],
+      "shoulderL": [
+        721,
+        454
+      ],
+      "shoulderR": [
+        640,
+        454
+      ],
+      "elbowL": [
+        721,
+        497
+      ],
+      "elbowR": [
+        597,
+        484
+      ],
+      "handL": [
+        699,
+        518
+      ],
+      "handR": [
+        567,
+        510
+      ],
+      "hipL": [
+        657,
+        523
+      ],
+      "hipR": [
+        605,
+        523
+      ],
+      "kneeL": [
+        669,
+        548
+      ],
+      "kneeR": [
+        550,
+        536
+      ],
+      "footL": [
+        691,
+        557
+      ],
+      "footR": [
+        503,
+        557
+      ]
+    }
+  },
+  {
+    "file": "skill-02.png",
+    "pose": "skill",
+    "offset": [
+      355,
+      204
+    ],
+    "size": [
+      556,
+      393
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          542,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          207
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          759,
+          514
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          404,
+          310
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          708,
+          397
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          353,
+          193
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          690,
+          472
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          335,
+          268
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          542,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          207
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          289,
+          297
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          670,
+          531
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          315,
+          327
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          721,
+          569
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          366,
+          365
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          700,
+          445
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          345,
+          241
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          700,
+          445
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          345,
+          241
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          759,
+          514
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          404,
+          310
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          542,
+          411
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          187,
+          207
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          652,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          297,
+          227
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          657,
+          516
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          302,
+          312
+        ]
+      }
+    },
+    "sha256": "272f2dde754dbd5191d0938d3d9dd456c28dbc03db87aecf395f15a24cb0fe1c",
+    "bilateral": {
+      "handsR": [
+        542,
+        411
+      ],
+      "handsL": [
+        759,
+        514
+      ],
+      "feetR": [
+        508,
+        569
+      ],
+      "feetL": [
+        721,
+        569
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        700,
+        445
+      ],
+      "shoulderL": [
+        729,
+        458
+      ],
+      "shoulderR": [
+        640,
+        458
+      ],
+      "elbowL": [
+        742,
+        492
+      ],
+      "elbowR": [
+        589,
+        433
+      ],
+      "handL": [
+        759,
+        514
+      ],
+      "handR": [
+        542,
+        411
+      ],
+      "hipL": [
+        670,
+        531
+      ],
+      "hipR": [
+        610,
+        531
+      ],
+      "kneeL": [
+        700,
+        561
+      ],
+      "kneeR": [
+        554,
+        552
+      ],
+      "footL": [
+        721,
+        569
+      ],
+      "footR": [
+        508,
+        569
+      ]
+    }
+  },
+  {
+    "file": "skill-03.png",
+    "pose": "skill",
+    "offset": [
+      332,
+      203
+    ],
+    "size": [
+      556,
+      395
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          529,
+          437
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          197,
+          234
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          704,
+          522
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          372,
+          319
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          689,
+          397
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          357,
+          194
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          677,
+          472
+        ],
+        "alpha": 245,
+        "cropPoint": [
+          345,
+          269
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          529,
+          437
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          197,
+          234
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          312,
+          298
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          531
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          329,
+          328
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          717,
+          573
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          385,
+          370
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          683,
+          445
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          351,
+          242
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          683,
+          445
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          351,
+          242
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          704,
+          522
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          372,
+          319
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          529,
+          437
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          197,
+          234
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          638,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          306,
+          228
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          516
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          320,
+          313
+        ]
+      }
+    },
+    "sha256": "b32cbc6e8749d5e7e7cfc165d498af47465263734cdb1c4031d43c78daab937d",
+    "bilateral": {
+      "handsR": [
+        529,
+        437
+      ],
+      "handsL": [
+        704,
+        522
+      ],
+      "feetR": [
+        542,
+        569
+      ],
+      "feetL": [
+        717,
+        573
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        683,
+        445
+      ],
+      "shoulderL": [
+        721,
+        458
+      ],
+      "shoulderR": [
+        627,
+        458
+      ],
+      "elbowL": [
+        721,
+        501
+      ],
+      "elbowR": [
+        572,
+        450
+      ],
+      "handL": [
+        704,
+        522
+      ],
+      "handR": [
+        529,
+        437
+      ],
+      "hipL": [
+        661,
+        531
+      ],
+      "hipR": [
+        610,
+        531
+      ],
+      "kneeL": [
+        687,
+        565
+      ],
+      "kneeR": [
+        567,
+        552
+      ],
+      "footL": [
+        717,
+        573
+      ],
+      "footR": [
+        542,
+        569
+      ]
+    }
+  },
+  {
+    "file": "skill-04.png",
+    "pose": "skill",
+    "offset": [
+      365,
+      200
+    ],
+    "size": [
+      495,
+      393
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          542,
+          493
+        ],
+        "alpha": 229,
+        "cropPoint": [
+          177,
+          293
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          712,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          347,
+          318
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          678,
+          399
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          313,
+          199
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          670,
+          472
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          305,
+          272
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          542,
+          493
+        ],
+        "alpha": 229,
+        "cropPoint": [
+          177,
+          293
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          279,
+          301
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          683,
+          531
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          318,
+          331
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          721,
+          574
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          356,
+          374
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          674,
+          446
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          246
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          674,
+          446
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          309,
+          246
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          712,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          347,
+          318
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          542,
+          493
+        ],
+        "alpha": 229,
+        "cropPoint": [
+          177,
+          293
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          630,
+          432
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          265,
+          232
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          664,
+          516
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          299,
+          316
+        ]
+      }
+    },
+    "sha256": "2c40e3ecc54a45bba95c94aa1c24713f10fb655f6c2ac1570fce5e947389305c",
+    "bilateral": {
+      "handsR": [
+        542,
+        493
+      ],
+      "handsL": [
+        712,
+        518
+      ],
+      "feetR": [
+        499,
+        574
+      ],
+      "feetL": [
+        721,
+        574
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        674,
+        446
+      ],
+      "shoulderL": [
+        717,
+        458
+      ],
+      "shoulderR": [
+        619,
+        458
+      ],
+      "elbowL": [
+        734,
+        497
+      ],
+      "elbowR": [
+        572,
+        480
+      ],
+      "handL": [
+        712,
+        518
+      ],
+      "handR": [
+        542,
+        493
+      ],
+      "hipL": [
+        683,
+        531
+      ],
+      "hipR": [
+        606,
+        531
+      ],
+      "kneeL": [
+        700,
+        557
+      ],
+      "kneeR": [
+        559,
+        557
+      ],
+      "footL": [
+        721,
+        574
+      ],
+      "footR": [
+        499,
+        574
+      ]
+    }
+  },
+  {
+    "file": "awaken-01.png",
+    "pose": "awaken",
+    "offset": [
+      548,
+      326
+    ],
+    "size": [
+      191,
+      286
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 1,
+        "cropPoint": [
+          62,
+          179
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          130,
+          179
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          429
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          96,
+          103
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          96,
+          158
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 1,
+        "cropPoint": [
+          62,
+          179
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          96,
+          175
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          518
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          113,
+          192
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          569
+        ],
+        "alpha": 251,
+        "cropPoint": [
+          130,
+          243
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          96,
+          136
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          96,
+          136
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          130,
+          179
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 1,
+        "cropPoint": [
+          62,
+          179
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          627,
+          452
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          79,
+          126
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          104,
+          184
+        ]
+      }
+    },
+    "sha256": "39f71dd44cc003cd8e94b0174b7756bc402cbaa428f68330fe8f68d252eb1947",
+    "bilateral": {
+      "handsR": [
+        610,
+        505
+      ],
+      "handsL": [
+        678,
+        505
+      ],
+      "feetR": [
+        610,
+        569
+      ],
+      "feetL": [
+        678,
+        569
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        462
+      ],
+      "shoulderL": [
+        665,
+        475
+      ],
+      "shoulderR": [
+        623,
+        475
+      ],
+      "elbowL": [
+        674,
+        492
+      ],
+      "elbowR": [
+        614,
+        492
+      ],
+      "handL": [
+        678,
+        505
+      ],
+      "handR": [
+        610,
+        505
+      ],
+      "hipL": [
+        661,
+        518
+      ],
+      "hipR": [
+        627,
+        518
+      ],
+      "kneeL": [
+        670,
+        543
+      ],
+      "kneeR": [
+        618,
+        543
+      ],
+      "footL": [
+        678,
+        569
+      ],
+      "footR": [
+        610,
+        569
+      ]
+    }
+  },
+  {
+    "file": "awaken-02.png",
+    "pose": "awaken",
+    "offset": [
+      517,
+      322
+    ],
+    "size": [
+      261,
+      290
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          93,
+          183
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 247,
+        "cropPoint": [
+          161,
+          183
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          429
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          127,
+          107
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          127,
+          162
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          93,
+          183
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          127,
+          179
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          144,
+          196
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          569
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          161,
+          247
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          127,
+          140
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          127,
+          140
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 247,
+        "cropPoint": [
+          161,
+          183
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 249,
+        "cropPoint": [
+          93,
+          183
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          626,
+          452
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          109,
+          130
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          510
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          135,
+          188
+        ]
+      }
+    },
+    "sha256": "5c304db0761a919c605c9eeb4bfbf2497e068bfca4c5240cca067507ca2cf5f3",
+    "bilateral": {
+      "handsR": [
+        610,
+        505
+      ],
+      "handsL": [
+        678,
+        505
+      ],
+      "feetR": [
+        610,
+        569
+      ],
+      "feetL": [
+        678,
+        569
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        462
+      ],
+      "shoulderL": [
+        665,
+        475
+      ],
+      "shoulderR": [
+        622,
+        475
+      ],
+      "elbowL": [
+        674,
+        492
+      ],
+      "elbowR": [
+        614,
+        492
+      ],
+      "handL": [
+        678,
+        505
+      ],
+      "handR": [
+        610,
+        505
+      ],
+      "hipL": [
+        661,
+        518
+      ],
+      "hipR": [
+        627,
+        518
+      ],
+      "kneeL": [
+        669,
+        543
+      ],
+      "kneeR": [
+        618,
+        543
+      ],
+      "footL": [
+        678,
+        569
+      ],
+      "footR": [
+        610,
+        569
+      ]
+    }
+  },
+  {
+    "file": "awaken-03.png",
+    "pose": "awaken",
+    "offset": [
+      487,
+      327
+    ],
+    "size": [
+      296,
+      285
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          609,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          122,
+          178
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          191,
+          178
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          429
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          157,
+          102
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          157,
+          157
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          609,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          122,
+          178
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          157,
+          174
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          518
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          174,
+          191
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          569
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          191,
+          242
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          157,
+          135
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          157,
+          135
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          191,
+          178
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          609,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          122,
+          178
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          626,
+          452
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          139,
+          125
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          653,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          166,
+          183
+        ]
+      }
+    },
+    "sha256": "6ae742e9093817e7aee0ce635c7b561698e248096e62ae012de838f3f22c3398",
+    "bilateral": {
+      "handsR": [
+        609,
+        505
+      ],
+      "handsL": [
+        678,
+        505
+      ],
+      "feetR": [
+        609,
+        569
+      ],
+      "feetL": [
+        678,
+        569
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        462
+      ],
+      "shoulderL": [
+        665,
+        475
+      ],
+      "shoulderR": [
+        622,
+        475
+      ],
+      "elbowL": [
+        673,
+        492
+      ],
+      "elbowR": [
+        614,
+        492
+      ],
+      "handL": [
+        678,
+        505
+      ],
+      "handR": [
+        609,
+        505
+      ],
+      "hipL": [
+        661,
+        518
+      ],
+      "hipR": [
+        626,
+        518
+      ],
+      "kneeL": [
+        669,
+        543
+      ],
+      "kneeR": [
+        618,
+        543
+      ],
+      "footL": [
+        678,
+        569
+      ],
+      "footR": [
+        609,
+        569
+      ]
+    }
+  },
+  {
+    "file": "awaken-04.png",
+    "pose": "awaken",
+    "offset": [
+      501,
+      342
+    ],
+    "size": [
+      285,
+      274
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          109,
+          163
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          177,
+          163
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          429
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          143,
+          87
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          143,
+          142
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          109,
+          163
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          143,
+          159
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          518
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          160,
+          176
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          569
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          177,
+          227
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          143,
+          120
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          462
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          143,
+          120
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          177,
+          163
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          610,
+          505
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          109,
+          163
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          627,
+          452
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          126,
+          110
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          151,
+          168
+        ]
+      }
+    },
+    "sha256": "1cd65ca9ae86689f6ff50e588f4de172bf18460787e37f571973548cd44d92c8",
+    "bilateral": {
+      "handsR": [
+        610,
+        505
+      ],
+      "handsL": [
+        678,
+        505
+      ],
+      "feetR": [
+        610,
+        569
+      ],
+      "feetL": [
+        678,
+        569
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        462
+      ],
+      "shoulderL": [
+        665,
+        475
+      ],
+      "shoulderR": [
+        623,
+        475
+      ],
+      "elbowL": [
+        674,
+        492
+      ],
+      "elbowR": [
+        614,
+        492
+      ],
+      "handL": [
+        678,
+        505
+      ],
+      "handR": [
+        610,
+        505
+      ],
+      "hipL": [
+        661,
+        518
+      ],
+      "hipR": [
+        627,
+        518
+      ],
+      "kneeL": [
+        670,
+        543
+      ],
+      "kneeR": [
+        618,
+        543
+      ],
+      "footL": [
+        678,
+        569
+      ],
+      "footR": [
+        610,
+        569
+      ]
+    }
+  },
+  {
+    "file": "awaken-05.png",
+    "pose": "awaken",
+    "offset": [
+      476,
+      321
+    ],
+    "size": [
+      336,
+      300
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          134,
+          185
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          202,
+          185
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          168,
+          110
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          168,
+          163
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          134,
+          185
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          168,
+          180
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          518
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          185,
+          197
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          570
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          202,
+          249
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          463
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          168,
+          142
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          463
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          168,
+          142
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          202,
+          185
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          134,
+          185
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          627,
+          453
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          151,
+          132
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          509
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          176,
+          188
+        ]
+      }
+    },
+    "sha256": "8939e11b6b136905dbf80867f36c532f4b0c030db0fa3bbc2ae0af4c4f85d625",
+    "bilateral": {
+      "handsR": [
+        610,
+        506
+      ],
+      "handsL": [
+        678,
+        506
+      ],
+      "feetR": [
+        610,
+        570
+      ],
+      "feetL": [
+        678,
+        570
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        463
+      ],
+      "shoulderL": [
+        665,
+        476
+      ],
+      "shoulderR": [
+        623,
+        476
+      ],
+      "elbowL": [
+        674,
+        493
+      ],
+      "elbowR": [
+        614,
+        493
+      ],
+      "handL": [
+        678,
+        506
+      ],
+      "handR": [
+        610,
+        506
+      ],
+      "hipL": [
+        661,
+        518
+      ],
+      "hipR": [
+        627,
+        518
+      ],
+      "kneeL": [
+        670,
+        544
+      ],
+      "kneeR": [
+        618,
+        544
+      ],
+      "footL": [
+        678,
+        570
+      ],
+      "footR": [
+        610,
+        570
+      ]
+    }
+  },
+  {
+    "file": "awaken-06.png",
+    "pose": "awaken",
+    "offset": [
+      430,
+      321
+    ],
+    "size": [
+      427,
+      313
+    ],
+    "canvas": [
+      1037,
+      768
+    ],
+    "slots": {
+      "main": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          180,
+          185
+        ]
+      },
+      "off": {
+        "anchor": "handL",
+        "point": [
+          678,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          248,
+          185
+        ]
+      },
+      "head": {
+        "anchor": "head",
+        "point": [
+          644,
+          431
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          214,
+          110
+        ]
+      },
+      "body": {
+        "anchor": "chest",
+        "point": [
+          644,
+          484
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          214,
+          163
+        ]
+      },
+      "hands": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          180,
+          185
+        ]
+      },
+      "waist": {
+        "anchor": "root",
+        "point": [
+          644,
+          501
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          214,
+          180
+        ]
+      },
+      "legs": {
+        "anchor": "hipL",
+        "point": [
+          661,
+          519
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          231,
+          198
+        ]
+      },
+      "feet": {
+        "anchor": "footL",
+        "point": [
+          678,
+          570
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          248,
+          249
+        ]
+      },
+      "cloak": {
+        "anchor": "neck",
+        "point": [
+          644,
+          463
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          214,
+          142
+        ]
+      },
+      "neck": {
+        "anchor": "neck",
+        "point": [
+          644,
+          463
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          214,
+          142
+        ]
+      },
+      "ring1": {
+        "anchor": "handL",
+        "point": [
+          678,
+          506
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          248,
+          185
+        ]
+      },
+      "ring2": {
+        "anchor": "handR",
+        "point": [
+          610,
+          506
+        ],
+        "alpha": 252,
+        "cropPoint": [
+          180,
+          185
+        ]
+      },
+      "ear": {
+        "anchor": "ear",
+        "point": [
+          627,
+          454
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          197,
+          133
+        ]
+      },
+      "relic": {
+        "anchor": "relic",
+        "point": [
+          652,
+          510
+        ],
+        "alpha": 253,
+        "cropPoint": [
+          222,
+          189
+        ]
+      }
+    },
+    "sha256": "0df9e186872cf61be13c4cf2807aeca6554ede912b7d245248e593ece0b1aff4",
+    "bilateral": {
+      "handsR": [
+        610,
+        506
+      ],
+      "handsL": [
+        678,
+        506
+      ],
+      "feetR": [
+        610,
+        570
+      ],
+      "feetL": [
+        678,
+        570
+      ]
+    },
+    "joints": {
+      "root": [
+        644,
+        501
+      ],
+      "neck": [
+        644,
+        463
+      ],
+      "shoulderL": [
+        665,
+        476
+      ],
+      "shoulderR": [
+        623,
+        476
+      ],
+      "elbowL": [
+        674,
+        493
+      ],
+      "elbowR": [
+        614,
+        493
+      ],
+      "handL": [
+        678,
+        506
+      ],
+      "handR": [
+        610,
+        506
+      ],
+      "hipL": [
+        661,
+        519
+      ],
+      "hipR": [
+        627,
+        519
+      ],
+      "kneeL": [
+        670,
+        544
+      ],
+      "kneeR": [
+        618,
+        544
+      ],
+      "footL": [
+        678,
+        570
+      ],
+      "footR": [
+        610,
+        570
+      ]
+    }
+  }
+]
