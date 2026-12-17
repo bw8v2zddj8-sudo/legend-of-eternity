@@ -40,6 +40,7 @@ function explore(c,userId,target){
    floor:m.floor,terrain:m.terrain,current:p.current,visited:[...visited],total:m.rooms.length,
    boss:current.type==='boss'?require('./maze-boss44').profile(m.floor,m.terrain):null,
    eventDone:!!p.events?.[p.current],remaining,canSearch,
+   eventsTotal:m.rooms.filter(r=>eventTypes.includes(r.type)).length,eventsDone:m.rooms.filter(r=>eventTypes.includes(r.type)&&p.events?.[r.id]).length,
    floorRemaining:m.rooms.reduce((sum,r)=>sum+left(r),0),
    canMove:!c.battle&&!remaining,canAdvance:!c.battle&&ready25(m,p),
    puzzleHint:current.type==='puzzle'?m.floor+p.current:null,
