@@ -1,0 +1,15 @@
+/* U02: bounded, responsive presentation; no new artwork or animation files. */
+.origin-lore{margin:12px 0;padding:12px 15px;border-left:2px solid #d9b76e;background:#151b2a;color:#e7dfcf;line-height:1.65;font-size:.9rem}
+.auth-layout .hero{background:linear-gradient(110deg,#101321e8,#10132177),url('/art/city.webp') center/cover;border-radius:16px;padding:clamp(20px,5vw,52px);min-width:0}
+.auth-layout .hero-rune{opacity:.55}
+.journey-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.journey-grid button{text-align:left;display:flex;flex-direction:column;gap:5px;min-height:64px;padding:12px;white-space:normal;border:1px solid #57516b;background:#1b2233;color:#f3e5c8;border-radius:9px}
+.journey-grid small{color:#bfc7d8;line-height:1.4}
+#lookCreate .look-preview{min-width:0;overflow:hidden;background:linear-gradient(#10182766,#101827cc),url('/art/guild.webp') center/cover;border-radius:12px}
+#lookCreate .look-preview>strong{display:block;text-align:center;padding:8px;overflow-wrap:anywhere}
+#lookCreate .look-preview .sd-wrap.normal-reference{height:clamp(200px,36vh,340px)}
+#lookCreate .look-preview .stage04-rig{width:100%;min-height:0;flex:1 1 0}
+#lookCreate .look-preview .stage04-rig img{object-fit:contain;max-width:100%;max-height:100%}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid #f3d28b;outline-offset:3px}
+@media(max-width:480px){.auth-layout .hero{padding:20px}.journey-grid{gap:7px}.journey-grid button{padding:9px}.origin-lore{font-size:.82rem}.look44-layout{min-width:0}.look44-layout>*{min-width:0}}
+@media(prefers-reduced-motion:reduce){.journey-grid button,.auth-layout .hero{animation:none;transition:none}}

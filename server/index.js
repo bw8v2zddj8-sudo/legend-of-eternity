@@ -29,7 +29,7 @@ function profile(user){
 }
 const send=(res,status,data,headers={})=>{res.writeHead(status,{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store',...headers});res.end(JSON.stringify(data));};
 const fail=(res,e)=>send(res,e.status||500,{error:e.status?e.message:'サーバーエラーが発生しました。'});
-function cookies(req){return Object.fromEntries((req.headers.cookie||'').split(';').map(x=>x.trim().split('=').map(decodeURIComponent)).filter(x=>x.length===2));}
+function cookies(req){const entries=[];for(const part of (req.headers.cookie||'').split(';')){const i=part.indexOf('=');if(i<1)continue;try{entries.push([decodeURIComponent(part.slice(0,i).trim()),decodeURIComponent(part.slice(i+1).trim())]);}catch{continue;}}return Object.fromEntries(entries);}
 function body(req){return new Promise((resolve,reject)=>{let s='';req.on('data',c=>{s+=c;if(s.length>20000){reject(Object.assign(new Error('送信データが大きすぎます。'),{status:413}));req.destroy();}});req.on('end',()=>{try{resolve(s?JSON.parse(s):{});}catch{reject(Object.assign(new Error('JSON形式が正しくありません。'),{status:400}));}});});}
 const hash=(p,s)=>crypto.scryptSync(p,s,64).toString('hex');
 function userFor(req,db){const token=cookies(req).sid;if(!token)return null;const generation=tickets.control().generation;const sess=db.sessions.find(s=>s.generation===generation&&s.token===token&&s.expires>Date.now());return sess?db.users.find(u=>u.id===sess.userId):null;}
@@ -69,7 +69,7 @@ async function api(req,res,url){
    if(tickets.control().generation!==ctl.generation)throw Object.assign(Error('復旧確認中です。'),{status:503});
    return result;
  });
- if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'4.4',revision:'R03-RC3',battleContract:'H1',reviewArt,localPlay});
+ if(method==='GET'&&url.pathname==='/api/version')return send(res,200,{version:'4.4',revision:'R03-RC3-U02',battleContract:'H1',reviewArt,localPlay});
  const db=await read();
  if(method==='POST'&&req.headers.origin){try{if(new URL(req.headers.origin).host!==req.headers.host)return send(res,403,{error:'不正なリクエストです。'});}catch{return send(res,403,{error:'不正なリクエストです。'});}}
  if(method==='POST'&&url.pathname==='/api/register'){if(limited(registrationAttempts,req.socket.remoteAddress||'unknown',10))return send(res,429,{error:'登録試行が多すぎます。'});const b=await body(req);const username=String(b.username||'').trim();const password=String(b.password||'');if(!/^[\p{L}\p{N}_-]{3,16}$/u.test(username))return send(res,400,{error:'ユーザー名は3〜16文字（文字・数字・_・-）です。'});if(password.length<8||password.length>72)return send(res,400,{error:'パスワードは8〜72文字にしてください。'});if(db.users.some(u=>u.username.toLowerCase()===username.toLowerCase()))return send(res,409,{error:'そのユーザー名は既に使われています。'});const salt=crypto.randomBytes(16).toString('hex');const passwordHash=hash(password,salt);const token=crypto.randomBytes(32).toString('hex');const user=await update(d=>{if(d.users.some(x=>x.username.toLowerCase()===username.toLowerCase()))throw Object.assign(new Error('そのユーザー名は既に使われています。'),{status:409});const created={id:d.nextId++,username,passwordHash,salt,character:null,updatedAt:Date.now()};d.users.push(created);d.sessions=d.sessions.filter(s=>s.expires>Date.now());d.sessions.push({generation:tickets.control().generation,token,userId:created.id,expires:Date.now()+30*86400000});return created;});return send(res,201,{user:profile(user)},{'Set-Cookie':`sid=${token}; HttpOnly; SameSite=Lax; Path=/; Max-Age=2592000${prod?'; Secure':''}`});}
